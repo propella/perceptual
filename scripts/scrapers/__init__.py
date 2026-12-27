@@ -9,7 +9,6 @@ from scripts.scrapers.icc import ICCScraper
 from scripts.scrapers.kanazawa21 import Kanazawa21Scraper
 from scripts.scrapers.maker_faire import MakerFaireScraper
 from scripts.scrapers.mori_art_museum import MoriArtMuseumScraper
-from scripts.scrapers.mot import MOTScraper
 from scripts.scrapers.nmao import NMAOScraper
 from scripts.scrapers.nt import NTScraper
 from scripts.scrapers.tokyo_art_beat import TokyoArtBeatScraper
@@ -23,7 +22,6 @@ __all__ = [
     "ICCScraper",
     "DesignSightScraper",
     "MoriArtMuseumScraper",
-    "MOTScraper",
     "ArtscapeScraper",
     "ArtagendaScraper",
     "Kanazawa21Scraper",

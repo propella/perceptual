@@ -11,6 +11,6 @@
 
 ## 開発プラン
 
-- [ ] `mot` スクレイパーとテストを削除し、`main` の情報源から外す
-- [ ] 経緯をバックログに記録する
-- [ ] lint・テスト・`uv run python -m scripts.main` で動作確認
+- [x] `mot` スクレイパーとテストを削除し、`main` の情報源から外す
+- [x] 経緯をバックログに記録する
+- [x] lint・テスト・`uv run python -m scripts.main` で動作確認
