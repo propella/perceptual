@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T11:02:29.976314+00:00",
+  "lastUpdated": "2026-12-27T11:03:59.564494+00:00",
   "exhibitions": [
     {
       "id": "ac127980653ec7a2",
@@ -84,22 +84,6 @@
       "sourceUrl": "https://www.artagenda.jp/exhibition/detail/13062",
       "source": "artagenda",
       "tags": []
-    },
-    {
-      "id": "a5868f178432aee3",
-      "title": "作ることで 楽しむ、つながる、学ぶ Maker Faire Tokyo 2025 2025/10/4-5 SAT-SUN メイカーフェアトウキョウ2025 [東京ビッグサイト]",
-      "description": null,
-      "venue": "東京ビッグサイト　西4ホール東京都江東区有明3-11-1",
-      "address": null,
-      "startDate": "2025-10-04",
-      "endDate": "2025-10-05",
-      "imageUrl": "https://makezine.jp/wp-content/themes/makerfairetokyo/mft2025/img/top/image.png",
-      "sourceUrl": "https://makezine.jp/event/mft2025/",
-      "source": "maker_faire",
-      "tags": [
-        "メイカー",
-        "ものづくり"
-      ]
     },
     {
       "id": "0244a8a75e72ea24",
@@ -195,23 +179,6 @@
       "tags": [
         "メイカー",
         "ものづくり"
-      ]
-    },
-    {
-      "id": "00a4abf97d62bad9",
-      "title": "博物ふぇすてぃばる！12",
-      "description": null,
-      "venue": "東京都立産業貿易センター台東館7階",
-      "address": "東京都立産業貿易センター台東館7階〒111-0033 東京都台東区花川戸2-6-5",
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-06",
-      "imageUrl": "https://image.jimcdn.com/app/cms/image/transf/none/path/s7a4bc3c032178296/backgroundarea/i715fc815de485a48/version/1791014475/image.jpg",
-      "sourceUrl": "https://www.hakubutufes.info/",
-      "source": "hakubutsu_fes",
-      "tags": [
-        "メイカー",
-        "ものづくり",
-        "博物"
       ]
     }
   ]
