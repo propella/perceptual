@@ -85,6 +85,15 @@ class TestLoadExistingExhibitions:
         result = load_existing_exhibitions(Path("/nonexistent/path.json"))
         assert result == []
 
+    def test_skips_manual_entries_so_that_removed_ones_disappear(self, tmp_path):
+        manual = make_exhibition("https://example.com/manual")
+        manual.source = "manual"
+        scraped = make_exhibition("https://example.com/scraped")
+        path = tmp_path / "exhibitions.json"
+        generate_json([manual, scraped], path)
+        result = load_existing_exhibitions(path)
+        assert [ex.source_url for ex in result] == ["https://example.com/scraped"]
+
     def test_loads_exhibitions_from_json(self):
         data = {
             "lastUpdated": "2026-03-01T00:00:00+00:00",

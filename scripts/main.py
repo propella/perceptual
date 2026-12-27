@@ -19,6 +19,7 @@ from scripts.scrapers import (
     ICCScraper,
     Kanazawa21Scraper,
     MakerFaireScraper,
+    ManualScraper,
     MoriArtMuseumScraper,
     NMAOScraper,
     NTScraper,
@@ -45,6 +46,7 @@ SCRAPERS = [
     MakerFaireScraper,
     NTScraper,
     HakubutsuFesScraper,
+    ManualScraper,
 ]
 
 OUTPUT_DIR = Path(__file__).parent.parent / "docs" / "data"
@@ -63,6 +65,9 @@ def load_existing_exhibitions(json_path: Path) -> list[Exhibition]:
         data = json.load(f)
     exhibitions = []
     for item in data.get("exhibitions", []):
+        # Read from its file every time, so that removed entries do not stay published
+        if item.get("source") == ManualScraper.source_name:
+            continue
         try:
             exhibitions.append(
                 Exhibition(

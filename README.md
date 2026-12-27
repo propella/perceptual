@@ -18,6 +18,12 @@ uv run python -m scripts.main
 - `docs/data/exhibitions.json`
 - `docs/data/exhibitions.ics`
 
+## 展覧会を手で登録する
+
+会期がかなり先の展覧会は、美術館の公式ページで会期を確認して `scripts/manual_exhibitions.json` に書きます。
+題名にキーワード(`scripts/filters.py`)が含まれる必要があります。作家名は `ARTIST_KEYWORDS` に追加できます。
+ほかの情報源に同じ展覧会が載ったら、重複を避けるためファイルから消します。
+
 ## テスト
 
 ```bash
