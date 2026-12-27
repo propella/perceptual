@@ -8,6 +8,7 @@ from datetime import date, datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from scripts.descriptions import add_descriptions, shorten_descriptions
 from scripts.filters import filter_exhibitions
 from scripts.generator import generate_ics, generate_json
 from scripts.scrapers import (
@@ -80,6 +81,8 @@ def load_existing_exhibitions(json_path: Path) -> list[Exhibition]:
                     address=item.get("address"),
                     image_url=item.get("imageUrl"),
                     tags=item.get("tags") or None,
+                    matched_keywords=item.get("matchedKeywords") or None,
+                    is_excerpt=True,
                 )
             )
         except (KeyError, ValueError):
@@ -173,12 +176,20 @@ def main():
     json_path = OUTPUT_DIR / "exhibitions.json"
     existing = drop_invalid_date_ranges(load_existing_exhibitions(json_path))
     logger.info(f"Loaded {len(existing)} existing exhibitions")
-    all_exhibitions = merge_exhibitions(existing, all_exhibitions, today_in_japan())
+    today = today_in_japan()
+
+    # Descriptions are needed to find exhibitions whose titles have no keywords
+    add_descriptions(all_exhibitions, existing, today)
+
+    all_exhibitions = merge_exhibitions(existing, all_exhibitions, today)
     logger.info(f"After merge: {len(all_exhibitions)} exhibitions")
 
     # Filter by keywords
     filtered = filter_exhibitions(all_exhibitions)
     logger.info(f"After filtering: {len(filtered)} exhibitions")
+
+    # The full text was only needed for filtering
+    shorten_descriptions(filtered)
 
     # Generate output files
     ics_path = OUTPUT_DIR / "exhibitions.ics"
