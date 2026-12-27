@@ -2,7 +2,7 @@ import json
 import re
 from datetime import datetime
 
-from scripts.scrapers.base import BaseScraper, Exhibition
+from scripts.scrapers.base import JST, BaseScraper, Exhibition
 
 
 class BijutsuTechoScraper(BaseScraper):
@@ -94,8 +94,9 @@ class BijutsuTechoScraper(BaseScraper):
         if not start_ts or not end_ts:
             return None
 
-        start_date = datetime.fromtimestamp(start_ts).date()
-        end_date = datetime.fromtimestamp(end_ts).date()
+        # Timestamps mean midnight in Japan, while GitHub Actions runs in UTC
+        start_date = datetime.fromtimestamp(start_ts, JST).date()
+        end_date = datetime.fromtimestamp(end_ts, JST).date()
 
         return Exhibition(
             title=title,

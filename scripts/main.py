@@ -6,7 +6,6 @@ import logging
 import os
 from datetime import date, datetime
 from pathlib import Path
-from zoneinfo import ZoneInfo
 
 from scripts.descriptions import add_descriptions, shorten_descriptions
 from scripts.filters import filter_exhibitions
@@ -25,7 +24,7 @@ from scripts.scrapers import (
     NTScraper,
     TokyoArtBeatScraper,
 )
-from scripts.scrapers.base import Exhibition
+from scripts.scrapers.base import JST, Exhibition
 
 logging.basicConfig(
     level=logging.INFO,
@@ -49,8 +48,6 @@ SCRAPERS = [
 ]
 
 OUTPUT_DIR = Path(__file__).parent.parent / "docs" / "data"
-
-JST = ZoneInfo("Asia/Tokyo")
 
 
 def today_in_japan() -> date:
