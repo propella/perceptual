@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T11:23:51.524670+00:00",
+  "lastUpdated": "2026-12-27T11:47:50.679118+00:00",
   "exhibitions": [
     {
       "id": "ac127980653ec7a2",
@@ -3925,6 +3925,22 @@
       "tags": [],
       "matchedKeywords": [
         "ジャン・ティンゲリー"
+      ]
+    },
+    {
+      "id": "04928d1962ec0a32",
+      "title": "ブライアン・イーノ展（仮称）",
+      "description": null,
+      "venue": "東京都現代美術館",
+      "address": "東京都江東区三好4-1-1",
+      "startDate": "2027-11-03",
+      "endDate": "2028-03-05",
+      "imageUrl": null,
+      "sourceUrl": "https://www.mot-art-museum.jp/exhibitions/ENO/",
+      "source": "manual",
+      "tags": [],
+      "matchedKeywords": [
+        "ブライアン・イーノ"
       ]
     }
   ]
