@@ -2,12 +2,13 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:perceptual-exhibition-collector
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261108
-DESCRIPTION:会場: NTいわて\n\nhttps://wiki.nicotech.jp/nico_tech/?NT%E3%81%84%E3%82%8F%E3%81%A62026
-LOCATION:NTいわて
-SUMMARY:NTいわて2026
-UID:52ee69eb-5fdf-448d-b55b-5041414ab942@52ee.org
-URL:https://wiki.nicotech.jp/nico_tech/?NT%E3%81%84%E3%82%8F%E3%81%A62026
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270308
+DESCRIPTION:会場: NTTインターコミュニケーション・センター [ICC]\n\nhttps://www.ntticc.or.jp/ja/exhibitions/2026/who-decides-what-this-body-is/
+LOCATION:東京都新宿区西新宿3-20-2 東京オペラシティタワー4F
+SUMMARY:わたしの身体はだれのもの？
+UID:4f571861-d283-4b4c-b352-2a0d35b05be2@4f57.org
+URL:https://www.ntticc.or.jp/ja/exhibitions/2026/who-decides-what-this-body-is/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261205
@@ -15,52 +16,77 @@ DTEND;VALUE=DATE:20261207
 DESCRIPTION:会場: 東京都立産業貿易センター台東館7階\n\nhttps://www.hakubutufes.info/
 LOCATION:東京都立産業貿易センター台東館7階〒111-0033 東京都台東区花川戸2-6-5
 SUMMARY:博物ふぇすてぃばる！12
-UID:c3cd83bb-edb2-4634-b0a1-dac4b4ba8f37@c3cd.org
+UID:93cc25be-f878-4e75-95f1-2c10e1fbe5ac@93cc.org
 URL:https://www.hakubutufes.info/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260828
-DTEND;VALUE=DATE:20261206
-DESCRIPTION:会場: 東京都現代美術館\n\nhttps://bijutsutecho.com/exhibitions/18497
-LOCATION:東京都現代美術館
-SUMMARY:多田美波―光、凛と ゆれる
-UID:dff7b1b9-4799-4c18-842a-adfde6207b90@dff7.org
-URL:https://bijutsutecho.com/exhibitions/18497
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270329
+DESCRIPTION:会場: NTTインターコミュニケーション・センター [ICC]\n\nhttps://www.ntticc.or.jp/ja/exhibitions/2026/beyond-embodiment-from-dec-05-2026/
+LOCATION:東京都新宿区西新宿3-20-2 東京オペラシティタワー4F
+SUMMARY:リサーチ・コンプレックス NTT R＆D @ICC「身体性BEYOND」
+UID:05c3421c-578f-4e95-8caf-8434eab380e0@05c3.org
+URL:https://www.ntticc.or.jp/ja/exhibitions/2026/beyond-embodiment-from-dec-05-2026/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261107
-DESCRIPTION:会場: NT湘南\n\nhttps://wiki.nicotech.jp/nico_tech/?NT%E6%B9%98%E5%8D%972026
-LOCATION:NT湘南
-SUMMARY:NT湘南2026
-UID:cad50f42-16a0-48f9-ab52-b9a7814c2279@cad5.org
-URL:https://wiki.nicotech.jp/nico_tech/?NT%E6%B9%98%E5%8D%972026
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270504
+DESCRIPTION:会場: NT函館\n\nhttps://wiki.nicotech.jp/nico_tech/?NT%E5%87%BD%E9%A4%A82027
+LOCATION:NT函館
+SUMMARY:NT函館2027
+UID:22421057-34bf-418f-8f8a-9a21f84218ce@2242.org
+URL:https://wiki.nicotech.jp/nico_tech/?NT%E5%87%BD%E9%A4%A82027
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261106
-DTEND;VALUE=DATE:20261121
-DESCRIPTION:会場: 四季彩舎\n\nhttps://bijutsutecho.com/exhibitions/18945
-LOCATION:四季彩舎
-SUMMARY:平良光子「老犬は夢を見る」
-UID:e61a988a-015d-40fe-9336-3e4a2b489439@e61a.org
-URL:https://bijutsutecho.com/exhibitions/18945
+DTSTART;VALUE=DATE:20270206
+DESCRIPTION:会場: NT松戸\n\nhttps://wiki.nicotech.jp/nico_tech/?NT%E6%9D%BE%E6%88%B82027
+LOCATION:NT松戸
+SUMMARY:NT松戸2027
+UID:b41235b3-2e2b-4575-8a9f-e82604cf095d@b412.org
+URL:https://wiki.nicotech.jp/nico_tech/?NT%E6%9D%BE%E6%88%B82027
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261221
-DESCRIPTION:会場: NT山城\n\nhttps://wiki.nicotech.jp/nico_tech/?NT%E5%B1%B1%E5%9F%8E2026
-LOCATION:NT山城
-SUMMARY:NT山城2026
-UID:8d55bde3-2af0-4715-8b1a-ddb9d6fdbeef@8d55.org
-URL:https://wiki.nicotech.jp/nico_tech/?NT%E5%B1%B1%E5%9F%8E2026
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270329
+DESCRIPTION:会場: NTTインターコミュニケーション・センター [ICC]\n\nhttps://www.ntticc.or.jp/ja/exhibitions/2026/5th-floor-lobby-from-dec-05-2026/
+LOCATION:東京都新宿区西新宿3-20-2 東京オペラシティタワー4F
+SUMMARY:5Fロビー 無料展示エリア
+UID:1e790d93-445f-481e-9ce9-da34ea63a94b@1e79.org
+URL:https://www.ntticc.or.jp/ja/exhibitions/2026/5th-floor-lobby-from-dec-05-2026/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261214
-DESCRIPTION:会場: NTShenzhen\n\nhttps://wiki.nicotech.jp/nico_tech/?NTShenzhen2026
-LOCATION:NTShenzhen
-SUMMARY:NTShenzhen2026
-UID:afc34070-7ae9-4f2d-be77-6043e8dea580@afc3.org
-URL:https://wiki.nicotech.jp/nico_tech/?NTShenzhen2026
+DTSTART;VALUE=DATE:20270912
+DESCRIPTION:会場: 2027VR学会\n\nhttps://wiki.nicotech.jp/nico_tech/?2027VR%E5%AD%A6%E4%BC%9A
+LOCATION:2027VR学会
+SUMMARY:2027VR学会
+UID:33d75bf0-7545-428f-adb1-725dedff76b7@33d7.org
+URL:https://wiki.nicotech.jp/nico_tech/?2027VR%E5%AD%A6%E4%BC%9A
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20270329
+DESCRIPTION:会場: アートアジェンダ\n\nhttps://www.artagenda.jp/exhibition/detail/13062
+LOCATION:アートアジェンダ
+SUMMARY:1920-30 モダン楽譜イラストレーション　―音楽を表現する女性・東京・アールデコの美―
+UID:8f91570b-ae08-4de7-9b4b-1825ad112648@8f91.org
+URL:https://www.artagenda.jp/exhibition/detail/13062
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270222
+DESCRIPTION:会場: NT加賀\n\nhttps://wiki.nicotech.jp/nico_tech/?NT%E5%8A%A0%E8%B3%802027
+LOCATION:NT加賀
+SUMMARY:NT加賀2027
+UID:fe89fac2-4507-40b1-be33-132ffdce2c73@fe89.org
+URL:https://wiki.nicotech.jp/nico_tech/?NT%E5%8A%A0%E8%B3%802027
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270228
+DESCRIPTION:会場: NT広島\n\nhttps://wiki.nicotech.jp/nico_tech/?NT%E5%BA%83%E5%B3%B62027
+LOCATION:NT広島
+SUMMARY:NT広島2027
+UID:832f6f51-e22b-4494-b5dc-3aafcfe3d552@832f.org
+URL:https://wiki.nicotech.jp/nico_tech/?NT%E5%BA%83%E5%B3%B62027
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20251004
@@ -68,16 +94,33 @@ DTEND;VALUE=DATE:20251006
 DESCRIPTION:会場: 東京ビッグサイト　西4ホール東京都江東区有明3-11-1\n\nhttps://makezine.jp/event/mft2025/
 LOCATION:東京ビッグサイト　西4ホール東京都江東区有明3-11-1
 SUMMARY:作ることで 楽しむ、つながる、学ぶ Maker Faire Tokyo 2025 2025/10/4-5 SAT-SUN メイカーフェアトウキョウ2025 [東京ビッグサイト]
-UID:81ef71e7-ab2b-434e-b5ad-a350dd98f804@81ef.org
+UID:7365a6ec-2457-4edb-9efc-52abd4024605@7365.org
 URL:https://makezine.jp/event/mft2025/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20261116
-DESCRIPTION:会場: NT名古屋\n\nhttps://wiki.nicotech.jp/nico_tech/?NT%E5%90%8D%E5%8F%A4%E5%B1%8B2026
-LOCATION:NT名古屋
-SUMMARY:NT名古屋2026
-UID:89f43a71-f609-4d5e-b423-8c29ca1b5d59@89f4.org
-URL:https://wiki.nicotech.jp/nico_tech/?NT%E5%90%8D%E5%8F%A4%E5%B1%8B2026
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270328
+DESCRIPTION:会場: 竹久夢二美術館\n\nhttps://bijutsutecho.com/exhibitions/19267
+LOCATION:竹久夢二美術館
+SUMMARY:1920-30 モダン楽譜イラストレーション　―音楽を表現する女性・東京・アールデコの美―
+UID:fbefad83-41b3-45b8-afa8-1e4e13c7dae3@fbef.org
+URL:https://bijutsutecho.com/exhibitions/19267
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20270124
+DESCRIPTION:会場: 東京都江戸東京博物館\n\nhttps://bijutsutecho.com/exhibitions/19137
+LOCATION:東京都江戸東京博物館
+SUMMARY:円山応挙　リアルの先へ 空間革命
+UID:c9867f10-a9b8-4bba-97d7-b3a643eace37@c986.org
+URL:https://bijutsutecho.com/exhibitions/19137
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270801
+DESCRIPTION:会場: NT札幌\n\nhttps://wiki.nicotech.jp/nico_tech/?NT%E6%9C%AD%E5%B9%8C2027
+LOCATION:NT札幌
+SUMMARY:NT札幌2027
+UID:8a21472a-5e06-4901-9bcb-d7617bd3dee2@8a21.org
+URL:https://wiki.nicotech.jp/nico_tech/?NT%E6%9C%AD%E5%B9%8C2027
 END:VEVENT
 END:VCALENDAR
