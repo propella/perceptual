@@ -48,3 +48,4 @@ uv run python -m http.server 8000 -d docs
 - PR 作成時: CI が自動でテスト実行
 - main マージ: 自動デプロイ (GitHub Pages)
 - 毎日 18:00 JST にスクレイピング自動実行
+- 自動実行では前回の公開データ (`gh-pages`) を引き継ぎ、会期中の展示を残して終了した展示を除く

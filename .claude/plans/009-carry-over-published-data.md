@@ -18,8 +18,9 @@
 
 ## 開発プラン
 
-- [ ] `scripts/restore_published_data.sh` を追加し、`deploy.yml` の収集前に実行する
-- [ ] `merge_exhibitions`: 新規データも含めて終了分を除く
-- [ ] `main`: 判定日を日本時間にし、不正期間の除外を統合前に移す
-- [ ] テスト追加 (公開データの復元、`main` 全体での引き継ぎと終了分の除外)
-- [ ] lint・テスト・`uv run python -m scripts.main` で動作確認
+- [x] `scripts/restore_published_data.sh` を追加し、`deploy.yml` の収集前に実行する
+- [x] `merge_exhibitions`: 新規データも含めて終了分を除く
+- [x] `main`: 判定日を日本時間にし、不正期間の除外を統合前に移す
+- [x] テスト追加 (公開データの復元、`main` 全体での引き継ぎと終了分の除外)
+- [x] lint・テスト・`uv run python -m scripts.main` で動作確認
+- [ ] 実サイトからの収集と公開の確認: 作業環境から展覧会サイトに接続できず未確認。マージ後の Deploy で確認する
