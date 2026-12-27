@@ -60,7 +60,7 @@ class TestMOTScraper:
     def test_scrape_skips_broken_items(self):
         exhibitions = scrape(
             [
-                make_item("broken", TODAY, TODAY, start=""),
+                {**make_item("broken", TODAY, TODAY), "start": ""},
                 make_item("ok", TODAY, TODAY),
             ]
         )
