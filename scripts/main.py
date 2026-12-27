@@ -3,8 +3,9 @@
 
 import json
 import logging
-from datetime import date
+from datetime import date, datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 from scripts.filters import filter_exhibitions
 from scripts.generator import generate_ics, generate_json
@@ -49,6 +50,13 @@ SCRAPERS = [
 
 OUTPUT_DIR = Path(__file__).parent.parent / "docs" / "data"
 
+JST = ZoneInfo("Asia/Tokyo")
+
+
+def today_in_japan() -> date:
+    """Return today's date in Japan, regardless of the runner's time zone."""
+    return datetime.now(JST).date()
+
 
 def load_existing_exhibitions(json_path: Path) -> list[Exhibition]:
     """Load exhibitions from existing JSON file. Returns empty list if file doesn't exist."""
@@ -85,15 +93,10 @@ def merge_exhibitions(
 
     - Existing active exhibitions (end_date >= today) are preserved.
     - New exhibitions overwrite existing ones with the same source_url.
-    - Expired exhibitions (end_date < today) are dropped.
+    - Expired exhibitions (end_date < today) are dropped, whether existing or new.
     """
-    merged: dict[str, Exhibition] = {}
-    for ex in existing:
-        if ex.end_date >= today:
-            merged[ex.source_url] = ex
-    for ex in new:
-        merged[ex.source_url] = ex
-    return list(merged.values())
+    merged = {ex.source_url: ex for ex in [*existing, *new]}
+    return [ex for ex in merged.values() if ex.end_date >= today]
 
 
 def deduplicate_exhibitions(exhibitions: list) -> list:
@@ -135,19 +138,20 @@ def main():
         except Exception as e:
             logger.error(f"  Error: {e}")
 
+    # Drop broken data first so that it neither breaks ICS generation nor
+    # overwrites a valid existing exhibition with the same URL
+    all_exhibitions = drop_invalid_date_ranges(all_exhibitions)
+
     # Remove duplicates across all sources
     all_exhibitions = deduplicate_exhibitions(all_exhibitions)
     logger.info(f"Total exhibitions (after dedup): {len(all_exhibitions)}")
 
     # Merge with existing exhibitions to preserve ongoing events
     json_path = OUTPUT_DIR / "exhibitions.json"
-    existing = load_existing_exhibitions(json_path)
+    existing = drop_invalid_date_ranges(load_existing_exhibitions(json_path))
     logger.info(f"Loaded {len(existing)} existing exhibitions")
-    all_exhibitions = merge_exhibitions(existing, all_exhibitions, date.today())
+    all_exhibitions = merge_exhibitions(existing, all_exhibitions, today_in_japan())
     logger.info(f"After merge: {len(all_exhibitions)} exhibitions")
-
-    # Drop broken data so that a single bad item does not break ICS generation
-    all_exhibitions = drop_invalid_date_ranges(all_exhibitions)
 
     # Filter by keywords
     filtered = filter_exhibitions(all_exhibitions)

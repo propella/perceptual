@@ -1,8 +1,12 @@
 import json
 import tempfile
-from datetime import date
+from datetime import date, datetime, timezone
 from pathlib import Path
 
+import pytest
+
+from scripts import main as main_module
+from scripts.generator import generate_json
 from scripts.main import (
     deduplicate_exhibitions,
     drop_invalid_date_ranges,
@@ -49,6 +53,17 @@ class TestMergeExhibitions:
         urls = {ex.source_url for ex in result}
         assert "https://example.com/old" not in urls
         assert "https://example.com/active" in urls
+
+    def test_expired_new_exhibitions_are_dropped(self):
+        expired = make_exhibition("https://example.com/old", end_date=date(2026, 3, 6))
+        last_day = make_exhibition("https://example.com/last-day", end_date=TODAY)
+        result = merge_exhibitions([], [expired, last_day], TODAY)
+        assert [ex.source_url for ex in result] == ["https://example.com/last-day"]
+
+    def test_new_scrape_can_end_existing_exhibition(self):
+        existing = [make_exhibition("https://example.com/1")]
+        new = [make_exhibition("https://example.com/1", end_date=date(2026, 3, 6))]
+        assert merge_exhibitions(existing, new, TODAY) == []
 
     def test_new_overwrites_existing_same_url(self):
         existing = [make_exhibition("https://example.com/1", "旧タイトル")]
@@ -164,3 +179,64 @@ class TestDropInvalidDateRanges:
     def test_keeps_single_day(self):
         exhibitions = [make_exhibition("https://example.com/1", end_date=date(2026, 3, 1))]
         assert len(drop_invalid_date_ranges(exhibitions)) == 1
+
+
+class TestMain:
+    """main() 全体で、前回の公開データの引き継ぎと終了分の除外を確認する。"""
+
+    @pytest.fixture
+    def run_main(self, tmp_path, monkeypatch):
+        def run(published, scraped):
+            class FakeScraper:
+                source_name = "fake"
+
+                def scrape(self):
+                    if isinstance(scraped, Exception):
+                        raise scraped
+                    return scraped
+
+            generate_json(published, tmp_path / "exhibitions.json")
+            monkeypatch.setattr(main_module, "OUTPUT_DIR", tmp_path)
+            monkeypatch.setattr(main_module, "SCRAPERS", [FakeScraper])
+            monkeypatch.setattr(main_module, "today_in_japan", lambda: TODAY)
+            main_module.main()
+            data = json.loads((tmp_path / "exhibitions.json").read_text())
+            ics = (tmp_path / "exhibitions.ics").read_text()
+            assert ics.count("BEGIN:VEVENT") == len(data["exhibitions"])
+            return [e["title"] for e in data["exhibitions"]]
+
+        return run
+
+    def test_keeps_ongoing_and_drops_ended(self, run_main):
+        titles = run_main(
+            published=[
+                make_exhibition("https://example.com/1", "光 会期中"),
+                make_exhibition("https://example.com/2", "光 終了", date(2026, 3, 6)),
+            ],
+            scraped=[
+                make_exhibition("https://example.com/3", "音 新規"),
+                make_exhibition("https://example.com/4", "音 終了", date(2026, 3, 6)),
+            ],
+        )
+        assert titles == ["光 会期中", "音 新規"]
+
+    def test_keeps_ongoing_when_scraping_fails(self, run_main):
+        published = [make_exhibition("https://example.com/1", "光 会期中")]
+        assert run_main(published, RuntimeError("down")) == ["光 会期中"]
+
+    def test_invalid_new_data_does_not_remove_ongoing(self, run_main):
+        titles = run_main(
+            published=[make_exhibition("https://example.com/1", "光 会期中")],
+            scraped=[make_exhibition("https://example.com/1", "光 逆転", date(2026, 2, 1))],
+        )
+        assert titles == ["光 会期中"]
+
+
+def test_today_in_japan_is_ahead_of_utc(monkeypatch):
+    class FakeDatetime(datetime):
+        @classmethod
+        def now(cls, tz=None):
+            return datetime(2026, 3, 6, 15, 30, tzinfo=timezone.utc).astimezone(tz)
+
+    monkeypatch.setattr(main_module, "datetime", FakeDatetime)
+    assert main_module.today_in_japan() == date(2026, 3, 7)

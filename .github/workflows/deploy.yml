@@ -19,6 +19,8 @@ jobs:
       - run: uv sync
       - name: Install Playwright browsers
         run: uv run playwright install chromium --with-deps
+      - name: Restore previously published data
+        run: ./scripts/restore_published_data.sh
       - run: uv run python -m scripts.main
       - name: Log scraping results
         run: |
