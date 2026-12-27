@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T11:47:50.679118+00:00",
+  "lastUpdated": "2026-12-27T15:49:01.878156+00:00",
   "exhibitions": [
     {
       "id": "ac127980653ec7a2",
@@ -932,25 +932,6 @@
       ]
     },
     {
-      "id": "5cca85e868fefc07",
-      "title": "ホイットニー・E・ジョージ 「AFTER DARK: KYOTO」",
-      "description": null,
-      "venue": "sōma（ソーマ）",
-      "address": null,
-      "startDate": "2026-12-26",
-      "endDate": "2026-12-27",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/756caaa2/f087926c-5154-4ac3-a2e2-b7a369433f0f.jpg",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Whitney-E-George-After-Dark-Kyoto/Soma/2026-12-26",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "インスタレーション",
-        "音楽"
-      ],
-      "matchedKeywords": [
-        "インスタレーション"
-      ]
-    },
-    {
       "id": "dfddbdf4667ef4a5",
       "title": "Mon Koutaro Ooyama 「マンダラ的な。| Mandala-ish. / Studies in Moving Zen.」",
       "description": null,
@@ -966,25 +947,6 @@
       ],
       "matchedKeywords": [
         "メディアアート"
-      ]
-    },
-    {
-      "id": "014a6a0930db3054",
-      "title": "伍嘉浩 「光を通す、光を象る」",
-      "description": null,
-      "venue": "Kusakabe Gallery",
-      "address": null,
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-27",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/0050a248/380c91a2-3e83-4c5e-9623-a0e3d5e348cd.png",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Ng-Kaho-Exhibition/kusakabe-gallery/2026-12-17",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "彫刻・立体",
-        "陶芸・漆"
-      ],
-      "matchedKeywords": [
-        "光"
       ]
     },
     {
@@ -1459,47 +1421,6 @@
       ]
     },
     {
-      "id": "70ce0e1b93ff1e02",
-      "title": "ケイト・ストラカン + 湯雅雯 「紙、イメージの先に」",
-      "description": null,
-      "venue": "gallery Unfold",
-      "address": null,
-      "startDate": "2026-12-12",
-      "endDate": "2026-12-27",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/922cc508/5fe12803-8792-4650-8d2a-90f18de571de.jpg",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Katie-Strachan-Ya-Wen-Tang-Paper-Afterimage/gallery-unfold/2026-12-12",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "インスタレーション",
-        "彫刻・立体",
-        "陶芸・漆",
-        "パーティー"
-      ],
-      "matchedKeywords": [
-        "インスタレーション"
-      ]
-    },
-    {
-      "id": "0fa5f46f450f5ab3",
-      "title": "東野哲史 「五十知命 その2 ラーメン大助個展」",
-      "description": null,
-      "venue": "Art Center Ongoing",
-      "address": null,
-      "startDate": "2026-12-09",
-      "endDate": "2026-12-27",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/fd78e69d/882f52fe-0029-494b-aeac-db5e431cbfcf.jpg",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Tetsushi-Higashino-Calling-at-Fifty-Part-2-Ramen-Daisuke-Solo-Exhibition/685-EA742/2026-12-09",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "インスタレーション",
-        "パフォーマンス",
-        "音楽"
-      ],
-      "matchedKeywords": [
-        "インスタレーション"
-      ]
-    },
-    {
       "id": "3d98faded739976d",
       "title": "吉野孝行 「Beyond the Lines — 光の境界 —」",
       "description": null,
@@ -1594,26 +1515,6 @@
       ]
     },
     {
-      "id": "01edfa23d2963636",
-      "title": "「女子美術大学大学院 冨安ゼミ展 fair is foul, and foul is fair」",
-      "description": null,
-      "venue": "横浜市民ギャラリーあざみ野",
-      "address": null,
-      "startDate": "2026-12-23",
-      "endDate": "2026-12-27",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/1325095d/821369d3-4c4b-4f34-b8a0-abff0641f207.jpg",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Fair-is-Foul-and-Foul-is-Fair/1-D6-D7375/2026-12-23",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "絵画・平面",
-        "映像・映画",
-        "インスタレーション"
-      ],
-      "matchedKeywords": [
-        "インスタレーション"
-      ]
-    },
-    {
       "id": "8a0915e63170b871",
       "title": "大坂秩加 「いただきます、描きます」",
       "description": null,
@@ -1683,28 +1584,6 @@
       ]
     },
     {
-      "id": "52b0a75e7e8acb89",
-      "title": "誉田千尋 「西瓜と下部構造」",
-      "description": null,
-      "venue": "MEDIA SHOP | gallery",
-      "address": null,
-      "startDate": "2026-12-23",
-      "endDate": "2026-12-27",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/17116d46/24191418-4709-4887-87a1-5ca77f712400.png",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Chihiro-Homuta-Watermelon-and-Infrastructure/media-shop-or-gallery/2026-12-23",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "インスタレーション",
-        "映像・映画",
-        "メディアアート",
-        "トーク"
-      ],
-      "matchedKeywords": [
-        "メディアアート",
-        "インスタレーション"
-      ]
-    },
-    {
       "id": "73e6f73bbe275637",
       "title": "「GENSEN HOOK」",
       "description": null,
@@ -1721,68 +1600,6 @@
         "映像・映画",
         "彫刻・立体",
         "陶芸・漆"
-      ],
-      "matchedKeywords": [
-        "インスタレーション"
-      ]
-    },
-    {
-      "id": "e2428ff5348945a2",
-      "title": "アナ・ダプッツォ 「もう一つの手」",
-      "description": null,
-      "venue": "秋田県立美術館",
-      "address": null,
-      "startDate": "2026-12-16",
-      "endDate": "2026-12-27",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/426245bc/9dd7ca16-9b74-4c9d-bf24-d6747e71ea70.png",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Ana-DApuzzo-Another-Hand/1-CA3263-E/2026-12-16",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "絵画・平面",
-        "インスタレーション",
-        "パフォーマンス",
-        "トーク"
-      ],
-      "matchedKeywords": [
-        "インスタレーション"
-      ]
-    },
-    {
-      "id": "4def772440402e1c",
-      "title": "大石真愛 + 上條晴翔 「間、そこにあるもの」",
-      "description": null,
-      "venue": "仲町の家",
-      "address": null,
-      "startDate": "2026-12-12",
-      "endDate": "2026-12-27",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/373afb80/901d55b0-c782-4fa2-ae36-a813b9a7596c.jpg",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Mana-Oishi-Haruto-Kamijo-Ma-What-Lies-Between/nakacho-house/2026-12-12",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "音楽",
-        "インスタレーション",
-        "パフォーマンス"
-      ],
-      "matchedKeywords": [
-        "インスタレーション"
-      ]
-    },
-    {
-      "id": "63ead123c045e4ab",
-      "title": "「混沌熟視 （夢）」",
-      "description": null,
-      "venue": "元映画館",
-      "address": null,
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-27",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/b7d34395/c4213839-dec3-47cc-b6b0-18ab3226d3ba.jpg",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Contemplating-Chaos-Dream/5-CA747-D2/2026-12-11",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "絵画・平面",
-        "彫刻・立体",
-        "映像・映画",
-        "インスタレーション"
       ],
       "matchedKeywords": [
         "インスタレーション"
@@ -1953,25 +1770,6 @@
       ]
     },
     {
-      "id": "99e065070c8d03f3",
-      "title": "笑うが虹へ 「WANT TO BE A MACHINE?」",
-      "description": null,
-      "venue": "JITSUZAISEI",
-      "address": null,
-      "startDate": "2026-12-12",
-      "endDate": "2026-12-27",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/793a50d8/7c3f01ba-eee2-4cbf-ac0b-72d00130e7b4.png",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Smiling4rainbow-Want-to-be-a-Machine/jitsuzaisei/2026-12-12",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "インスタレーション",
-        "彫刻・立体"
-      ],
-      "matchedKeywords": [
-        "インスタレーション"
-      ]
-    },
-    {
       "id": "1fe7a46c17ee8002",
       "title": "「アーティスト・イン・ミュージアム AiM Vol.20 加藤真史」",
       "description": null,
@@ -2006,25 +1804,6 @@
       "tags": [
         "インスタレーション",
         "音楽"
-      ],
-      "matchedKeywords": [
-        "インスタレーション"
-      ]
-    },
-    {
-      "id": "b0fbc24c939ccfd1",
-      "title": "「Presentation Vol.2 『わたしになるもの、わたしだったもの』」",
-      "description": null,
-      "venue": "YAU CENTER ぜにがめ",
-      "address": null,
-      "startDate": "2026-12-12",
-      "endDate": "2026-12-27",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-11/b9e565b6/00c67e74-5e26-4f54-a908-e18553fd7bfd.jpg",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Presentation-Vol-2-What-I-Am-Becoming-What-I-Once-Was/yau-center-zenigame/2026-12-12",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "インスタレーション",
-        "トーク"
       ],
       "matchedKeywords": [
         "インスタレーション"
@@ -2243,25 +2022,6 @@
       ]
     },
     {
-      "id": "bcb83cf484d612c0",
-      "title": "柴原薫 「レインボー・スクワール号艦長・マリオ・スペンサーの旅路」",
-      "description": null,
-      "venue": "ギャラリイK",
-      "address": null,
-      "startDate": "2026-12-21",
-      "endDate": "2026-12-27",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/f24073e6/48d8a0f6-bb58-405c-8b72-3493301b8daa.jpg",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Kaoru-shibahara-The-Journey-of-Mario-Spencer-Captain-of-the-Rainbow-Squirrel/1-D5-C57-EB/2026-12-21",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "写真",
-        "インスタレーション"
-      ],
-      "matchedKeywords": [
-        "インスタレーション"
-      ]
-    },
-    {
       "id": "3f15757574fa7137",
       "title": "「つくりかけラボ22 タムラサトル｜1トンになる」",
       "description": null,
@@ -2338,31 +2098,6 @@
       ],
       "matchedKeywords": [
         "光"
-      ]
-    },
-    {
-      "id": "5e05b10b2982130c",
-      "title": "ウェイドアンドリタ 「DOT, DOT, DOT」",
-      "description": null,
-      "venue": "E&Y Gallery",
-      "address": null,
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-27",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/9ebe248d/58e21b22-2f87-4fbe-ae71-ee7afa61d0e1.jpeg",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Wade-and-Leta-DOT-DOT-DOT/EY-Gallery/2026-12-11",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "ドローイング",
-        "彫刻・立体",
-        "インスタレーション",
-        "プロダクトデザイン",
-        "グラフィックデザイン",
-        "メディアアート",
-        "パフォーマンス"
-      ],
-      "matchedKeywords": [
-        "メディアアート",
-        "インスタレーション"
       ]
     },
     {
@@ -2451,27 +2186,6 @@
       ]
     },
     {
-      "id": "3776afbf2cd03f50",
-      "title": "唐沢茉理絵 + 野村栞 「対岸の窓辺」",
-      "description": null,
-      "venue": "FRINGE",
-      "address": null,
-      "startDate": "2026-12-09",
-      "endDate": "2026-12-27",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-11/82d8ae2e/f2d2cb6b-690b-4d2b-adeb-d81de288971f.png",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Marie-Karasawa-Shiori-Nomura-Window-Across-the-Water/fringe/2026-12-09",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "ドローイング",
-        "絵画・平面",
-        "インスタレーション",
-        "トーク"
-      ],
-      "matchedKeywords": [
-        "インスタレーション"
-      ]
-    },
-    {
       "id": "98d736951c0511df",
       "title": "「キュレーターズ・アイ 「古屋崇久展 工作放棄地」」",
       "description": null,
@@ -2483,43 +2197,6 @@
       "sourceUrl": "https://www.tokyoartbeat.com/events/-/Curators-Eye-Takahisa-Furuya-Exhibition/E4-E9-D653/2026-12-08",
       "source": "tokyo_art_beat",
       "tags": [
-        "インスタレーション"
-      ],
-      "matchedKeywords": [
-        "インスタレーション"
-      ]
-    },
-    {
-      "id": "f8461b0ea91d6c28",
-      "title": "飯島暉子 「都会」",
-      "description": null,
-      "venue": "callbox",
-      "address": null,
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-27",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-11/bd2308ba/9902db0a-8604-4a7d-9526-4cd7e93cd569.jpg",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Akiko-Iijima-Exhibition/callbox/2026-12-05",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "インスタレーション"
-      ],
-      "matchedKeywords": [
-        "インスタレーション"
-      ]
-    },
-    {
-      "id": "b8e89dae5b6f47e7",
-      "title": "下浦萌香 「オリガさんとアンナさんを訪ねて」",
-      "description": null,
-      "venue": "Nowhere Hajinosato（ノーウェア土師ノ里）",
-      "address": null,
-      "startDate": "2026-12-09",
-      "endDate": "2026-12-27",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-11/12127667/d586ce45-881e-4152-8e99-4a016c13e26c.jpeg",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Moeka-Shimoura-Visiting-Olga-and-Anna/Nowhere-Hajinosato/2026-12-09",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "写真",
         "インスタレーション"
       ],
       "matchedKeywords": [
@@ -2670,50 +2347,6 @@
         "写真",
         "パフォーマンス",
         "トーク"
-      ],
-      "matchedKeywords": [
-        "インスタレーション"
-      ]
-    },
-    {
-      "id": "26952a1aea9103dc",
-      "title": "「クルマ・絵画・音楽・写真｜ル・コルビュジエ」",
-      "description": null,
-      "venue": "LET'S STAR LOUNGE",
-      "address": null,
-      "startDate": "2026-11-22",
-      "endDate": "2026-12-27",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-11/76c1f4c1/782408e9-9944-4ef1-96e6-127f7df5afc4.webp",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Car-Painting-Music-PhotographyLe-Corbusier/Lets-Star-Lounge/2026-11-22",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "建築",
-        "絵画・平面",
-        "プロダクトデザイン",
-        "写真",
-        "音楽"
-      ],
-      "matchedKeywords": [
-        "音"
-      ]
-    },
-    {
-      "id": "3926760188b422ed",
-      "title": "白山（shiroco） 「情景　Blue」",
-      "description": null,
-      "venue": "PARALLEL CROSS GALLERY",
-      "address": null,
-      "startDate": "2026-12-16",
-      "endDate": "2026-12-27",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-11/91d2609a/ada13920-cb15-4b50-8262-e05d310a37d6.jpg",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Shiroyama-Shiroco-Jokei-Blue/parallel-cross-gallery/2026-12-16",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "ドローイング",
-        "絵本",
-        "インスタレーション",
-        "ファッション・テキスタイル",
-        "工芸・民藝"
       ],
       "matchedKeywords": [
         "インスタレーション"
@@ -3109,48 +2742,6 @@
         "パフォーマンス"
       ],
       "matchedKeywords": [
-        "インスタレーション"
-      ]
-    },
-    {
-      "id": "e00dd6ac77aa6771",
-      "title": "「ラグーンオータム」",
-      "description": null,
-      "venue": "LOOPHOLE",
-      "address": null,
-      "startDate": "2026-11-21",
-      "endDate": "2026-12-27",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-11/0895fc9a/921ed1de-ad04-4ef2-a09d-d86c7830a15f.png",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Lagoon-Autumn/5-F8-FC906/2026-11-21",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "ファッション・テキスタイル",
-        "イラスト",
-        "彫刻・立体",
-        "工芸・民藝",
-        "プロダクトデザイン",
-        "インスタレーション",
-        "漫画",
-        "日本画・浮世絵",
-        "自然・科学",
-        "絵本",
-        "陶芸・漆",
-        "絵画・平面",
-        "映像・映画",
-        "メディアアート",
-        "考古・歴史・民俗",
-        "手芸",
-        "アニメーション",
-        "ドローイング",
-        "文学",
-        "建築",
-        "版画",
-        "トーク",
-        "写真",
-        "グラフィックデザイン"
-      ],
-      "matchedKeywords": [
-        "メディアアート",
         "インスタレーション"
       ]
     },
