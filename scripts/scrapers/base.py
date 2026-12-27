@@ -21,6 +21,10 @@ class Exhibition:
     address: Optional[str] = None
     image_url: Optional[str] = None
     tags: Optional[list[str]] = None
+    # Labels of the keywords that made this exhibition relevant (see filters.py)
+    matched_keywords: Optional[list[str]] = None
+    # True if loaded from the published data, which has only part of the description
+    is_excerpt: bool = False
 
 
 class BaseScraper(ABC):

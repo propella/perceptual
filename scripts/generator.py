@@ -28,6 +28,7 @@ def exhibition_to_dict(exhibition: Exhibition) -> dict:
         "sourceUrl": exhibition.source_url,
         "source": exhibition.source,
         "tags": exhibition.tags or [],
+        "matchedKeywords": exhibition.matched_keywords or [],
     }
 
 

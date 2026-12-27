@@ -24,6 +24,7 @@ def make_exhibition():
         description="テスト説明",
         address="東京都渋谷区",
         tags=["キネティックアート"],
+        matched_keywords=["キネティック"],
     )
 
 
@@ -60,6 +61,7 @@ class TestExhibitionToDict:
         assert result["startDate"] == "2026-03-01"
         assert result["endDate"] == "2026-05-31"
         assert result["tags"] == ["キネティックアート"]
+        assert result["matchedKeywords"] == ["キネティック"]
         assert "id" in result
 
 
