@@ -13,7 +13,7 @@ SAMPLE_HTML = """
 </a>
 <a href="/ja/exhibitions/2026/another-show">
     <h3>インタラクティブ展</h3>
-    <span>2026年4月1日（水）—2026年6月30日（火）</span>
+    <span>2026年4月1日（水）—6月30日（火）</span>
 </a>
 </body>
 </html>

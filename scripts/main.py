@@ -3,6 +3,7 @@
 
 import json
 import logging
+import os
 from datetime import date, datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -124,19 +125,41 @@ def drop_invalid_date_ranges(exhibitions: list) -> list:
     return valid
 
 
-def main():
-    """Run all scrapers and generate output files."""
-    all_exhibitions = []
+def warn(message: str) -> None:
+    """Log a warning, and show it on the run page when running in GitHub Actions."""
+    logger.warning(message)
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        # "%" starts an escape sequence in workflow commands
+        escaped = message.replace("%", "%25")
+        print(f"::warning title=Scraper::{escaped}", flush=True)
 
-    for scraper_class in SCRAPERS:
+
+def run_scrapers(scraper_classes: list) -> list[Exhibition]:
+    """Run each scraper, warning about sources that fail or return nothing."""
+    all_exhibitions: list[Exhibition] = []
+    for scraper_class in scraper_classes:
         scraper = scraper_class()
         logger.info(f"Scraping {scraper.source_name}...")
         try:
             exhibitions = scraper.scrape()
-            logger.info(f"  Found {len(exhibitions)} exhibitions")
-            all_exhibitions.extend(exhibitions)
         except Exception as e:
-            logger.error(f"  Error: {e}")
+            # Playwright errors carry a long help text after the first line
+            reason = (str(e).splitlines() or [""])[0] or type(e).__name__
+            warn(f"{scraper.source_name}: scraping failed: {reason}")
+            continue
+        logger.info(f"  Found {len(exhibitions)} exhibitions")
+        if not exhibitions:
+            warn(
+                f"{scraper.source_name}: 0 exhibitions found "
+                "(the site may have changed, or it has no exhibitions now)"
+            )
+        all_exhibitions.extend(exhibitions)
+    return all_exhibitions
+
+
+def main():
+    """Run all scrapers and generate output files."""
+    all_exhibitions = run_scrapers(SCRAPERS)
 
     # Drop broken data first so that it neither breaks ICS generation nor
     # overwrites a valid existing exhibition with the same URL

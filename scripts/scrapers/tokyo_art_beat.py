@@ -71,23 +71,23 @@ class TokyoArtBeatScraper(BaseScraper):
         slug = event.get("slug", "")
         if not slug:
             return None
-        source_url = f"{self.base_url}/events/{slug}"
+        source_url = f"{self.base_url}/events/-/{slug}"
 
         start_date = self._parse_iso_date(
-            event.get("startDate") or event.get("start_date", "")
+            event.get("scheduleStartsOn")
         )
         end_date = self._parse_iso_date(
-            event.get("endDate") or event.get("end_date", "")
+            event.get("scheduleEndsOn")
         )
         if not start_date or not end_date:
             return None
 
-        venue = event.get("spaceName") or ""
-        if not venue:
-            space = event.get("space")
-            if isinstance(space, dict):
-                venue = space.get("name", "")
-        venue = venue or "会場情報なし"
+        venue = self._get_field(event.get("venue"), "fullName") or "会場情報なし"
+        tags = [
+            name
+            for category in event.get("categories") or []
+            if (name := self._get_field(category, "name"))
+        ]
 
         return Exhibition(
             title=title,
@@ -97,9 +97,15 @@ class TokyoArtBeatScraper(BaseScraper):
             source_url=source_url,
             source=self.source_name,
             image_url=self._get_image_url_from_event(event),
+            tags=tags or None,
         )
 
-    def _parse_iso_date(self, value: str) -> date | None:
+    def _get_field(self, entry, name: str) -> str | None:
+        """Get a value from an entry shaped like {"fields": {name: value}}."""
+        fields = entry.get("fields") if isinstance(entry, dict) else None
+        return fields.get(name) if isinstance(fields, dict) else None
+
+    def _parse_iso_date(self, value: str | None) -> date | None:
         """Parse ISO date string like '2026-03-01'."""
         if not value:
             return None

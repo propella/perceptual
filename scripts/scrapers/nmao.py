@@ -1,7 +1,4 @@
-import re
-from datetime import date
-
-from scripts.scrapers.base import BaseScraper, Exhibition
+from scripts.scrapers.base import BaseScraper, Exhibition, parse_japanese_date_range
 
 
 class NMAOScraper(BaseScraper):
@@ -38,8 +35,23 @@ class NMAOScraper(BaseScraper):
 
         source_url = href if href.startswith("http") else f"{self.base_url}{href}"
 
-        # Image is inside the <a> tag
-        img = a.select_one("img")
+        # Each exhibition is a card holding separate links for the image and the title
+        card = a.find_parent(class_="ex_poster")
+        if card is None:
+            return None
+
+        heading = card.select_one("h2, h3, h4")
+        title = heading.get_text(" ", strip=True) if heading else ""
+        if not title:
+            return None
+
+        start_date, end_date = parse_japanese_date_range(
+            card.get_text(" ", strip=True)
+        )
+        if not start_date or not end_date:
+            return None
+
+        img = card.select_one("img")
         image_url = None
         if img:
             src = img.get("src") or img.get("data-src", "")
@@ -47,25 +59,6 @@ class NMAOScraper(BaseScraper):
                 image_url = src
             elif src.startswith("/"):
                 image_url = f"{self.base_url}{src}"
-
-        # Title and date appear as sibling elements after the <a> tag
-        parent = a.parent
-        if parent is None:
-            return None
-
-        # Find title: h2 or h3 following this link within the parent
-        title = self._find_next_text(a, ["h2", "h3", "h4"])
-        if not title:
-            return None
-
-        # Find date: p element following this link
-        date_text = self._find_next_text(a, ["p"])
-        if not date_text:
-            return None
-
-        start_date, end_date = self._parse_dates(date_text)
-        if not start_date or not end_date:
-            return None
 
         return Exhibition(
             title=title,
@@ -77,28 +70,3 @@ class NMAOScraper(BaseScraper):
             source=self.source_name,
             image_url=image_url,
         )
-
-    def _find_next_text(self, element, tags: list[str]) -> str | None:
-        """Find the next sibling element matching one of the given tags."""
-        sibling = element.find_next_sibling()
-        while sibling:
-            if sibling.name in tags:
-                text = sibling.get_text(strip=True)
-                if text:
-                    return text
-            sibling = sibling.find_next_sibling()
-        return None
-
-    def _parse_dates(self, text: str) -> tuple[date | None, date | None]:
-        """Parse date format: '2026年3月14日（土）– 2026年6月14日（日）'."""
-        pattern = (
-            r"(\d{4})年(\d{1,2})月(\d{1,2})日"
-            r"[^(\d{4}年)]*"
-            r"(\d{4})年(\d{1,2})月(\d{1,2})日"
-        )
-        match = re.search(pattern, text)
-        if match:
-            start = date(int(match.group(1)), int(match.group(2)), int(match.group(3)))
-            end = date(int(match.group(4)), int(match.group(5)), int(match.group(6)))
-            return start, end
-        return None, None

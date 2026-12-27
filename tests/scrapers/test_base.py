@@ -3,7 +3,7 @@ from datetime import date
 import pytest
 import responses
 
-from scripts.scrapers.base import BaseScraper, Exhibition
+from scripts.scrapers.base import BaseScraper, Exhibition, parse_japanese_date_range
 
 
 class DummyScraper(BaseScraper):
@@ -80,3 +80,20 @@ class TestBaseScraper:
         scraper = DummyScraper()
         with pytest.raises(Exception):
             scraper.fetch("https://example.com/error")
+
+
+class TestParseJapaneseDateRange:
+    @pytest.mark.parametrize(
+        ("text", "expected"),
+        [
+            ("2025年12月13日（土）—2026年3月8日（日）", (date(2025, 12, 13), date(2026, 3, 8))),
+            ("2026年6月20日（土）—11月8日（日）", (date(2026, 6, 20), date(2026, 11, 8))),
+            ("2026年12月1日（火）– 1月10日（日）", (date(2026, 12, 1), date(2027, 1, 10))),
+            ("2026年12月5日(土) - 2027年3月7日(日)", (date(2026, 12, 5), date(2027, 3, 7))),
+            # Separate days or times are not a range
+            ("2027年1月17日（日），2月13日（土）", (None, None)),
+            ("2026年8月1日（土）午後2時—3時", (None, None)),
+        ],
+    )
+    def test_parse(self, text, expected):
+        assert parse_japanese_date_range(text) == expected

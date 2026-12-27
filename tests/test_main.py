@@ -12,6 +12,7 @@ from scripts.main import (
     drop_invalid_date_ranges,
     load_existing_exhibitions,
     merge_exhibitions,
+    run_scrapers,
 )
 from scripts.scrapers.base import Exhibition
 
@@ -179,6 +180,53 @@ class TestDropInvalidDateRanges:
     def test_keeps_single_day(self):
         exhibitions = [make_exhibition("https://example.com/1", end_date=date(2026, 3, 1))]
         assert len(drop_invalid_date_ranges(exhibitions)) == 1
+
+
+class OkScraper:
+    source_name = "ok"
+
+    def scrape(self):
+        return [make_exhibition("https://example.com/ok")]
+
+
+class EmptyScraper:
+    source_name = "empty"
+
+    def scrape(self):
+        return []
+
+
+class FailingScraper:
+    source_name = "failing"
+
+    def scrape(self):
+        raise RuntimeError("100% broken\nsecond line")
+
+
+class TestRunScrapers:
+    def test_warns_only_about_empty_and_failing_sources(self, caplog, monkeypatch):
+        monkeypatch.delenv("GITHUB_ACTIONS", raising=False)
+        result = run_scrapers([EmptyScraper, FailingScraper, OkScraper])
+
+        assert [ex.source_url for ex in result] == ["https://example.com/ok"]
+        warnings = [r.getMessage() for r in caplog.records if r.levelname == "WARNING"]
+        assert len(warnings) == 2
+        assert warnings[0].startswith("empty: 0 exhibitions")
+        assert warnings[1].startswith("failing: scraping failed")
+
+    def test_emits_annotations_in_github_actions(self, capsys, monkeypatch):
+        monkeypatch.setenv("GITHUB_ACTIONS", "true")
+        run_scrapers([EmptyScraper, FailingScraper, OkScraper])
+
+        lines = capsys.readouterr().out.splitlines()
+        assert len(lines) == 2
+        assert lines[0].startswith("::warning title=Scraper::empty: 0 exhibitions")
+        assert lines[1].endswith("100%25 broken")
+
+    def test_no_annotations_outside_github_actions(self, capsys, monkeypatch):
+        monkeypatch.delenv("GITHUB_ACTIONS", raising=False)
+        run_scrapers([EmptyScraper])
+        assert "::warning" not in capsys.readouterr().out
 
 
 class TestMain:
