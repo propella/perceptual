@@ -12,13 +12,15 @@ permissions:
 
 jobs:
   deploy:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04  # Playwright の対応 OS に合わせて固定
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v5
       - run: uv sync
       - name: Install Playwright browsers
         run: uv run playwright install chromium --with-deps
+      - name: Restore previously published data
+        run: ./scripts/restore_published_data.sh
       - run: uv run python -m scripts.main
       - name: Log scraping results
         run: |
