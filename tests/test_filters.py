@@ -34,6 +34,12 @@ class TestMatchesFilter:
         exhibition = make_exhibition("テオ・ヤンセン展")
         assert matches_filter(exhibition) is True
 
+    @pytest.mark.parametrize(
+        "title", ["ブライアン・イーノ展（仮称）", "ブライアン イーノ展", "BRIAN ENO AMBIENT KYOTO"]
+    )
+    def test_matches_brian_eno(self, title):
+        assert find_keywords(make_exhibition(title)) == ["ブライアン・イーノ"]
+
     def test_matches_english_keyword(self):
         exhibition = make_exhibition("Sound Art Festival")
         assert matches_filter(exhibition) is True
@@ -104,7 +110,7 @@ class TestMatchesFilter:
 
     def test_several_broad_keywords_in_description_match(self):
         exhibition = make_exhibition(
-            "ブライアン・イーノ展",
+            "回顧展",
             description="音楽、光、映像、空間、生成的システムを貫く創造原理として捉える。",
         )
         assert find_keywords(exhibition) == ["音", "光", "空間"]

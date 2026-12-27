@@ -29,6 +29,7 @@ ARTIST_KEYWORDS = _compile(
         "野村仁": r"野村仁",
         "鈴木昭男": r"鈴木昭男",
         "カワクボリョウタ": r"カワクボリョウタ",
+        "ブライアン・イーノ": r"ブライアン[・\s]?イーノ|Brian Eno",
         "rhizomatiks": r"rhizomatiks|ライゾマティクス",
     }
 )
