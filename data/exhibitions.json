@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-27T11:08:52.324082+00:00",
+  "lastUpdated": "2026-12-27T11:22:14.014603+00:00",
   "exhibitions": [
     {
       "id": "ac127980653ec7a2",
       "title": "1920-30 モダン楽譜イラストレーション　―音楽を表現する女性・東京・アールデコの美―",
-      "description": null,
+      "description": "東京・上野の竹久夢二美術館で「1920-30 モダン楽譜イラストレーション ―音楽を表現する女性・東京・アールデコの美―」展が開催される。会期は12月26日〜2027年3月28日。 約100年前、音楽を楽しむための身近な存在であった楽譜は、その表紙を飾るイラストレーションが注目を集め、竹久夢二をはじめとする多くの図案家が視覚面から音楽を表現しようと試みた。",
       "venue": "竹久夢二美術館",
       "address": null,
       "startDate": "2026-12-25",
@@ -12,12 +12,15 @@
       "imageUrl": "https://bt.imgix.net/exhibition/19267/main/1797381324189_c4724b2e885a726c9f01622d39b21710.jpg?auto=format&fm=jpg&w=704&h=396&fit=clip&rect=0,16,3240,1822&v=12",
       "sourceUrl": "https://bijutsutecho.com/exhibitions/19267",
       "source": "bijutsu_techo",
-      "tags": []
+      "tags": [],
+      "matchedKeywords": [
+        "音"
+      ]
     },
     {
       "id": "300569ce3318e375",
       "title": "円山応挙　リアルの先へ 空間革命",
-      "description": null,
+      "description": "東京都江戸東京博物館で、同館のリニューアル記念特別展「円山応挙 リアルの先へ 空間革命」が開催される。会期は11月28日〜2027年1月24日。 本展では、江戸時代の絵師・円山応挙（1733〜95）の画業の全貌に、初期から晩年まで120点を超える作品で迫る。 応挙は江戸時代後期に活躍した絵師で、円山派の祖。1733年に丹波国桑田郡穴太村（現京都府亀岡市）の農家の次男として生まれる。",
       "venue": "東京都江戸東京博物館",
       "address": null,
       "startDate": "2026-11-27",
@@ -25,12 +28,15 @@
       "imageUrl": "https://bt.imgix.net/exhibition/19137/main/1795669940788_c5d211ee79356a9566a70941de65c868.jpg?auto=format&fm=jpg&w=704&h=396&fit=clip&rect=135,0,1594,897&v=10",
       "sourceUrl": "https://bijutsutecho.com/exhibitions/19137",
       "source": "bijutsu_techo",
-      "tags": []
+      "tags": [],
+      "matchedKeywords": [
+        "空間"
+      ]
     },
     {
       "id": "5e49315d5d6a6f2a",
       "title": "わたしの身体はだれのもの？",
-      "description": null,
+      "description": "生物学的なカテゴリーや制度的な境界など，いくつものレイヤーを引き受ける，私たち自身が逃れることのできない身体．本展で紹介する5人のアーティストの作品は，細胞培養と生殖，生の気配，精神のゆらぎやそ…",
       "venue": "NTTインターコミュニケーション・センター [ICC]",
       "address": "東京都新宿区西新宿3-20-2 東京オペラシティタワー4F",
       "startDate": "2026-12-05",
@@ -40,12 +46,15 @@
       "source": "icc",
       "tags": [
         "メディアアート"
+      ],
+      "matchedKeywords": [
+        "メディアアート"
       ]
     },
     {
       "id": "15f0f311e93bf920",
       "title": "5Fロビー 無料展示エリア",
-      "description": null,
+      "description": "5F ロビー「アート＆サイエンス・クロノロジー」，HIVE視聴コーナーなどのご鑑賞は無料です．",
       "venue": "NTTインターコミュニケーション・センター [ICC]",
       "address": "東京都新宿区西新宿3-20-2 東京オペラシティタワー4F",
       "startDate": "2026-12-05",
@@ -55,12 +64,15 @@
       "source": "icc",
       "tags": [
         "メディアアート"
+      ],
+      "matchedKeywords": [
+        "メディアアート"
       ]
     },
     {
       "id": "31355febcbd6326e",
       "title": "リサーチ・コンプレックス NTT R＆D @ICC「身体性BEYOND」",
-      "description": null,
+      "description": "「リサーチ・コンプレックス NTT R＆D @ICC」は，2017年度の展示から開始された，NTTの研究所の先進的な取り組みをICCの展示活動の中で紹介し，未来の社会へ向けたコンセプトを提案する…",
       "venue": "NTTインターコミュニケーション・センター [ICC]",
       "address": "東京都新宿区西新宿3-20-2 東京オペラシティタワー4F",
       "startDate": "2026-12-05",
@@ -70,12 +82,15 @@
       "source": "icc",
       "tags": [
         "メディアアート"
+      ],
+      "matchedKeywords": [
+        "メディアアート"
       ]
     },
     {
       "id": "894eda1db32e3d82",
       "title": "1920-30 モダン楽譜イラストレーション　―音楽を表現する女性・東京・アールデコの美―",
-      "description": null,
+      "description": "今から100年前、楽譜は音楽を楽しむための最も身近な存在でした。当時はその表紙を飾るイラストレーションが大きな注目を集め、竹久夢二をはじめとする多くの図案家が、視覚面から音楽を多彩に表現しようと絵筆をとりました。 特に大正末期から昭和初期にかけ、映画音楽、ジャズ、流行小唄はハーモニカで演奏するための楽譜が多数刊行され、時代を投影するモダンなデザインが花開きます。",
       "venue": "アートアジェンダ",
       "address": null,
       "startDate": "2026-12-26",
@@ -83,7 +98,10 @@
       "imageUrl": "https://www.artagenda.jp/img/event/13062/thumbnail.jpg",
       "sourceUrl": "https://www.artagenda.jp/exhibition/detail/13062",
       "source": "artagenda",
-      "tags": []
+      "tags": [],
+      "matchedKeywords": [
+        "音"
+      ]
     },
     {
       "id": "0244a8a75e72ea24",
@@ -97,6 +115,10 @@
       "sourceUrl": "https://wiki.nicotech.jp/nico_tech/?NT%E6%9D%BE%E6%88%B82027",
       "source": "nt",
       "tags": [
+        "メイカー",
+        "ものづくり"
+      ],
+      "matchedKeywords": [
         "メイカー",
         "ものづくり"
       ]
@@ -115,6 +137,10 @@
       "tags": [
         "メイカー",
         "ものづくり"
+      ],
+      "matchedKeywords": [
+        "メイカー",
+        "ものづくり"
       ]
     },
     {
@@ -129,6 +155,10 @@
       "sourceUrl": "https://wiki.nicotech.jp/nico_tech/?NT%E5%BA%83%E5%B3%B62027",
       "source": "nt",
       "tags": [
+        "メイカー",
+        "ものづくり"
+      ],
+      "matchedKeywords": [
         "メイカー",
         "ものづくり"
       ]
@@ -147,6 +177,10 @@
       "tags": [
         "メイカー",
         "ものづくり"
+      ],
+      "matchedKeywords": [
+        "メイカー",
+        "ものづくり"
       ]
     },
     {
@@ -161,6 +195,10 @@
       "sourceUrl": "https://wiki.nicotech.jp/nico_tech/?NT%E6%9C%AD%E5%B9%8C2027",
       "source": "nt",
       "tags": [
+        "メイカー",
+        "ものづくり"
+      ],
+      "matchedKeywords": [
         "メイカー",
         "ものづくり"
       ]
@@ -179,6 +217,10 @@
       "tags": [
         "メイカー",
         "ものづくり"
+      ],
+      "matchedKeywords": [
+        "メイカー",
+        "ものづくり"
       ]
     },
     {
@@ -195,21 +237,9 @@
       "tags": [
         "インスタレーション",
         "映像・映画"
-      ]
-    },
-    {
-      "id": "dcaa75195fa904a6",
-      "title": "今口和音 「ゆるやかなとき」",
-      "description": null,
-      "venue": "art Truth（アートトゥルース）",
-      "address": null,
-      "startDate": "2027-01-14",
-      "endDate": "2027-01-21",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/e84b46ab/94487002-53d1-4af5-8f84-309f02799d6f.jpeg",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Kazune-Imaguchi-Exhibition/art-truth/2027-01-14",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "日本画・浮世絵"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -227,6 +257,9 @@
         "絵画・平面",
         "メディアアート",
         "トーク"
+      ],
+      "matchedKeywords": [
+        "メディアアート"
       ]
     },
     {
@@ -242,6 +275,9 @@
       "source": "tokyo_art_beat",
       "tags": [
         "絵画・平面"
+      ],
+      "matchedKeywords": [
+        "光"
       ]
     },
     {
@@ -261,6 +297,10 @@
         "メディアアート",
         "パフォーマンス",
         "トーク"
+      ],
+      "matchedKeywords": [
+        "メディアアート",
+        "インスタレーション"
       ]
     },
     {
@@ -278,6 +318,10 @@
         "インスタレーション",
         "メディアアート",
         "トーク"
+      ],
+      "matchedKeywords": [
+        "メディアアート",
+        "インスタレーション"
       ]
     },
     {
@@ -293,6 +337,9 @@
       "source": "tokyo_art_beat",
       "tags": [
         "インスタレーション"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -307,6 +354,9 @@
       "sourceUrl": "https://www.tokyoartbeat.com/events/-/Yoichi-Ochiai-Exhibition/tottori-prefectural-museum-of-art/2027-04-29",
       "source": "tokyo_art_beat",
       "tags": [
+        "メディアアート"
+      ],
+      "matchedKeywords": [
         "メディアアート"
       ]
     },
@@ -324,6 +374,9 @@
       "tags": [
         "写真",
         "インスタレーション"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -339,6 +392,10 @@
       "source": "tokyo_art_beat",
       "tags": [
         "インスタレーション"
+      ],
+      "matchedKeywords": [
+        "光",
+        "インスタレーション"
       ]
     },
     {
@@ -353,6 +410,9 @@
       "sourceUrl": "https://www.tokyoartbeat.com/events/-/Takashi-Kuribayashi-Exhibition/B3-D4-A9-E2/2027-06-11",
       "source": "tokyo_art_beat",
       "tags": [
+        "インスタレーション"
+      ],
+      "matchedKeywords": [
         "インスタレーション"
       ]
     },
@@ -372,21 +432,9 @@
         "ドローイング",
         "日本画・浮世絵",
         "メディアアート"
-      ]
-    },
-    {
-      "id": "c9e10f39cb8ffcd6",
-      "title": "「アートラボ2026 第Ⅳ期 光島貴之 かたちと手ざわりで行ったり来たり」",
-      "description": null,
-      "venue": "長野県立美術館",
-      "address": null,
-      "startDate": "2027-01-23",
-      "endDate": "2027-04-11",
-      "imageUrl": null,
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Art-Lab-2026-Part-4-Takayuki-Mitsushima/BE3-BE400/2027-01-23",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "彫刻・立体"
+      ],
+      "matchedKeywords": [
+        "メディアアート"
       ]
     },
     {
@@ -407,6 +455,9 @@
         "絵画・平面",
         "ワークショップ",
         "トーク"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -422,6 +473,9 @@
       "source": "tokyo_art_beat",
       "tags": [
         "映像・映画",
+        "インスタレーション"
+      ],
+      "matchedKeywords": [
         "インスタレーション"
       ]
     },
@@ -452,6 +506,9 @@
         "アニメーション",
         "メディアアート",
         "音楽"
+      ],
+      "matchedKeywords": [
+        "メディアアート"
       ]
     },
     {
@@ -468,6 +525,9 @@
       "tags": [
         "インスタレーション",
         "写真"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -487,6 +547,9 @@
         "インスタレーション",
         "パフォーマンス",
         "トーク"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -503,23 +566,10 @@
       "tags": [
         "メディアアート",
         "インスタレーション"
-      ]
-    },
-    {
-      "id": "77ad055c7a841bf2",
-      "title": "宮内優里 + 余地｜yoti 「Compose&Collage」",
-      "description": null,
-      "venue": "ALDO",
-      "address": null,
-      "startDate": "2026-12-18",
-      "endDate": "2027-01-11",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/f80d5c0a/c77ef249-cd02-4ea2-9bbc-3f947f0581f1.jpg",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Yuri-Miyauchi-Yoti-ComposeCollage/Aldo/2026-12-18",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "絵画・平面",
-        "音楽",
-        "ワークショップ"
+      ],
+      "matchedKeywords": [
+        "メディアアート",
+        "インスタレーション"
       ]
     },
     {
@@ -537,6 +587,9 @@
         "絵画・平面",
         "彫刻・立体",
         "写真",
+        "インスタレーション"
+      ],
+      "matchedKeywords": [
         "インスタレーション"
       ]
     },
@@ -557,6 +610,9 @@
         "ドローイング",
         "パーティー",
         "トーク"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -574,6 +630,9 @@
         "インスタレーション",
         "絵画・平面",
         "トーク"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -592,6 +651,9 @@
         "彫刻・立体",
         "絵画・平面",
         "トーク"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -612,6 +674,9 @@
         "映像・映画",
         "トーク",
         "ワークショップ"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -630,6 +695,10 @@
         "映像・映画",
         "メディアアート",
         "トーク"
+      ],
+      "matchedKeywords": [
+        "メディアアート",
+        "インスタレーション"
       ]
     },
     {
@@ -646,40 +715,9 @@
       "tags": [
         "映像・映画",
         "インスタレーション"
-      ]
-    },
-    {
-      "id": "390388f1471820b3",
-      "title": "「営や営やで露う露うろ」",
-      "description": null,
-      "venue": "金沢市民芸術村",
-      "address": null,
-      "startDate": "2027-01-08",
-      "endDate": "2027-01-11",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/0079dfe6/0319c3aa-f772-466f-87f9-92221b5d08e5.jpg",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Eiya-Eiya-De-Lou-Lou-Lo/3-FCB6749/2027-01-08",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "公開制作・滞在制作",
-        "パフォーマンス",
-        "音楽"
-      ]
-    },
-    {
-      "id": "5ce992f2571ba997",
-      "title": "楽々グレゴリオ 「来年はすぐそこだ！言いたいことは此処に言い残してケ！！」",
-      "description": null,
-      "venue": "ゴリラの森",
-      "address": null,
-      "startDate": "2026-12-31",
-      "endDate": "2027-01-01",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/39d927f3/ff847dcb-78af-43eb-b546-034f00023d02.jpg",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Rakuraku-Gregorio-Next-Year-Is-Right-Around-the-Corner-Get-It-Off-Your-Chest-Before-the-Year-Ends/goriranomori/2026-12-31",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "音楽",
-        "パーティー",
-        "パフォーマンス"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -696,6 +734,9 @@
       "tags": [
         "インスタレーション",
         "映像・映画"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -716,6 +757,9 @@
         "手芸",
         "版画",
         "パーティー"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -733,6 +777,9 @@
         "インスタレーション",
         "彫刻・立体",
         "手芸"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -753,6 +800,9 @@
         "彫刻・立体",
         "絵画・平面",
         "インスタレーション"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -769,6 +819,9 @@
       "tags": [
         "インスタレーション",
         "パーティー"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -787,6 +840,10 @@
         "彫刻・立体",
         "絵画・平面",
         "メディアアート"
+      ],
+      "matchedKeywords": [
+        "メディアアート",
+        "インスタレーション"
       ]
     },
     {
@@ -809,6 +866,10 @@
         "絵画・平面",
         "ドローイング",
         "トーク"
+      ],
+      "matchedKeywords": [
+        "メディアアート",
+        "インスタレーション"
       ]
     },
     {
@@ -824,6 +885,9 @@
       "source": "tokyo_art_beat",
       "tags": [
         "絵画・平面"
+      ],
+      "matchedKeywords": [
+        "光"
       ]
     },
     {
@@ -842,6 +906,9 @@
         "彫刻・立体",
         "メディアアート",
         "映像・映画"
+      ],
+      "matchedKeywords": [
+        "メディアアート"
       ]
     },
     {
@@ -859,24 +926,9 @@
         "彫刻・立体",
         "インスタレーション",
         "パフォーマンス"
-      ]
-    },
-    {
-      "id": "46fa58fdeb98e372",
-      "title": "「京都芸術センター STUDIO OPEN DAY 2027 Winter」",
-      "description": null,
-      "venue": "京都芸術センター",
-      "address": null,
-      "startDate": "2027-01-09",
-      "endDate": "2027-01-10",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/6dc2c375/f6ce97df-0eb4-4055-931d-ad8392394946.jpg",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Kyoto-Art-Center-Studio-Open-Day-2027-Winter/5-AC3-CED1/2027-01-09",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "公開制作・滞在制作",
-        "ワークショップ",
-        "パフォーマンス",
-        "音楽"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -893,6 +945,9 @@
       "tags": [
         "インスタレーション",
         "音楽"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -907,6 +962,9 @@
       "sourceUrl": "https://www.tokyoartbeat.com/events/-/Mon-Koutaro-Ooyama-Mandala-ish-Studies-in-Moving-Zen/bna-alter-museum/2026-12-19",
       "source": "tokyo_art_beat",
       "tags": [
+        "メディアアート"
+      ],
+      "matchedKeywords": [
         "メディアアート"
       ]
     },
@@ -924,6 +982,9 @@
       "tags": [
         "彫刻・立体",
         "陶芸・漆"
+      ],
+      "matchedKeywords": [
+        "光"
       ]
     },
     {
@@ -941,6 +1002,9 @@
         "絵画・平面",
         "彫刻・立体",
         "工芸・民藝"
+      ],
+      "matchedKeywords": [
+        "音"
       ]
     },
     {
@@ -956,6 +1020,9 @@
       "source": "tokyo_art_beat",
       "tags": [
         "グラフィックデザイン"
+      ],
+      "matchedKeywords": [
+        "音"
       ]
     },
     {
@@ -974,6 +1041,11 @@
         "アニメーション",
         "インスタレーション",
         "映像・映画"
+      ],
+      "matchedKeywords": [
+        "インタラクティブ",
+        "メディアアート",
+        "インスタレーション"
       ]
     },
     {
@@ -992,6 +1064,9 @@
         "インスタレーション",
         "彫刻・立体",
         "トーク"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -1007,39 +1082,9 @@
       "source": "tokyo_art_beat",
       "tags": [
         "メディアアート"
-      ]
-    },
-    {
-      "id": "55cffab7027886d6",
-      "title": "音海はる 「息遣い」",
-      "description": null,
-      "venue": "セントラル画材",
-      "address": null,
-      "startDate": "2026-12-15",
-      "endDate": "2027-01-10",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/0c740a49/81bdeb77-af2f-4744-a8eb-51ad0edde948.png",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Haru-Otomi-Exhibition/Central-Gazai/2026-12-15",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "イラスト"
-      ]
-    },
-    {
-      "id": "8bd42da12736c296",
-      "title": "ヤナイシノ 「ホーンテッド・リスニング」",
-      "description": null,
-      "venue": "monade contemporary | 単子現代",
-      "address": null,
-      "startDate": "2027-01-16",
-      "endDate": "2027-01-24",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/e256cb88/c01bf86e-02bb-4d63-b40d-18d6edce16f2.png",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Shino-Yanai-Haunted-Listening/monade-contemporary/2027-01-16",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "ドローイング",
-        "音楽",
-        "ワークショップ",
-        "トーク"
+      ],
+      "matchedKeywords": [
+        "メディアアート"
       ]
     },
     {
@@ -1061,6 +1106,9 @@
         "絵画・平面",
         "ファッション・テキスタイル",
         "文学"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -1078,6 +1126,9 @@
         "インスタレーション",
         "映像・映画",
         "トーク"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -1092,6 +1143,9 @@
       "sourceUrl": "https://www.tokyoartbeat.com/events/-/2026-Joshibi-University-of-Art-and-Design-Junior-College-Division-Retired-Faculty-Memorial-Exhibition/BE25-E256/2027-01-07",
       "source": "tokyo_art_beat",
       "tags": [
+        "メディアアート"
+      ],
+      "matchedKeywords": [
         "メディアアート"
       ]
     },
@@ -1113,22 +1167,10 @@
         "メディアアート",
         "絵画・平面",
         "ファッション・テキスタイル"
-      ]
-    },
-    {
-      "id": "cb3078d876ff10d0",
-      "title": "「カナガワポトガラヒー　出張浅田撮影局｜箱根編」",
-      "description": null,
-      "venue": "彫刻の森美術館",
-      "address": null,
-      "startDate": "2027-01-16",
-      "endDate": "2027-03-22",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/70d55ecb/9da89dbb-a68d-4f00-95c7-04e6fc42abe9.jpg",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Kanagawa-Photograph-Masashi-Asada-Exhibition/A575-A177/2027-01-16",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "写真",
-        "トーク"
+      ],
+      "matchedKeywords": [
+        "メディアアート",
+        "インスタレーション"
       ]
     },
     {
@@ -1150,23 +1192,10 @@
         "映像・映画",
         "パフォーマンス",
         "音楽"
-      ]
-    },
-    {
-      "id": "d37d72c70270d074",
-      "title": "「DARK MATTER」",
-      "description": null,
-      "venue": "Spotify O-EAST",
-      "address": null,
-      "startDate": "2027-01-14",
-      "endDate": "2027-01-14",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/afd4b1c3/7c274f5a-63fc-478c-a915-2de2d294ccd6.png",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Dark-Matter/spotify-o-east/2027-01-14",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "映像・映画",
-        "音楽",
-        "彫刻・立体"
+      ],
+      "matchedKeywords": [
+        "メディアアート",
+        "インスタレーション"
       ]
     },
     {
@@ -1183,6 +1212,9 @@
       "tags": [
         "メディアアート",
         "パフォーマンス"
+      ],
+      "matchedKeywords": [
+        "メディアアート"
       ]
     },
     {
@@ -1203,6 +1235,9 @@
         "ドローイング",
         "彫刻・立体",
         "トーク"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -1219,6 +1254,9 @@
       "tags": [
         "映像・映画",
         "インスタレーション"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -1233,6 +1271,9 @@
       "sourceUrl": "https://www.tokyoartbeat.com/events/-/Whitney-E-George-After-Dark-Kyoto/D8-C017-B5/2026-12-28",
       "source": "tokyo_art_beat",
       "tags": [
+        "インスタレーション"
+      ],
+      "matchedKeywords": [
         "インスタレーション"
       ]
     },
@@ -1251,6 +1292,9 @@
         "絵画・平面",
         "自然・科学",
         "メディアアート"
+      ],
+      "matchedKeywords": [
+        "メディアアート"
       ]
     },
     {
@@ -1267,6 +1311,9 @@
       "tags": [
         "イラスト",
         "絵画・平面"
+      ],
+      "matchedKeywords": [
+        "音"
       ]
     },
     {
@@ -1283,6 +1330,9 @@
       "tags": [
         "陶芸・漆",
         "インスタレーション"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -1298,22 +1348,9 @@
       "source": "tokyo_art_beat",
       "tags": [
         "インスタレーション"
-      ]
-    },
-    {
-      "id": "36aba9e43f804030",
-      "title": "岩合光昭 「GORONGOSA ―復活する野生―」",
-      "description": null,
-      "venue": "オープンギャラリー1・2",
-      "address": null,
-      "startDate": "2027-01-27",
-      "endDate": "2027-03-04",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/917d8683/fe25ae82-0687-42f9-8a6f-dfc59ce4ff84.jpg",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Mitsuaki-Iwago-Gorongosa/2-E174-B58/2027-01-27",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "写真",
-        "トーク"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -1330,6 +1367,9 @@
       "tags": [
         "彫刻・立体",
         "写真",
+        "インスタレーション"
+      ],
+      "matchedKeywords": [
         "インスタレーション"
       ]
     },
@@ -1348,6 +1388,9 @@
         "インスタレーション",
         "彫刻・立体",
         "絵画・平面"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -1363,6 +1406,9 @@
       "source": "tokyo_art_beat",
       "tags": [
         "写真",
+        "インスタレーション"
+      ],
+      "matchedKeywords": [
         "インスタレーション"
       ]
     },
@@ -1387,6 +1433,9 @@
         "ファッション・テキスタイル",
         "プロダクトデザイン",
         "トーク"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -1403,6 +1452,10 @@
       "tags": [
         "インスタレーション",
         "絵画・平面"
+      ],
+      "matchedKeywords": [
+        "光",
+        "インスタレーション"
       ]
     },
     {
@@ -1421,6 +1474,9 @@
         "彫刻・立体",
         "陶芸・漆",
         "パーティー"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -1438,6 +1494,9 @@
         "インスタレーション",
         "パフォーマンス",
         "音楽"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -1453,6 +1512,9 @@
       "source": "tokyo_art_beat",
       "tags": [
         "写真"
+      ],
+      "matchedKeywords": [
+        "光"
       ]
     },
     {
@@ -1468,6 +1530,9 @@
       "source": "tokyo_art_beat",
       "tags": [
         "写真"
+      ],
+      "matchedKeywords": [
+        "光"
       ]
     },
     {
@@ -1484,6 +1549,9 @@
       "tags": [
         "インスタレーション",
         "映像・映画"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -1499,6 +1567,9 @@
       "source": "tokyo_art_beat",
       "tags": [
         "陶芸・漆"
+      ],
+      "matchedKeywords": [
+        "影"
       ]
     },
     {
@@ -1517,6 +1588,9 @@
         "工芸・民藝",
         "ワークショップ",
         "トーク"
+      ],
+      "matchedKeywords": [
+        "光"
       ]
     },
     {
@@ -1534,21 +1608,9 @@
         "絵画・平面",
         "映像・映画",
         "インスタレーション"
-      ]
-    },
-    {
-      "id": "0956dfe6d33e9dff",
-      "title": "「第39回　安野光雅生誕100年『赤毛のアン』『あしながおじさん』『京都御苑の花』ほか安野光雅の世界」",
-      "description": null,
-      "venue": "森の中の家 安野光雅館",
-      "address": null,
-      "startDate": "2026-12-09",
-      "endDate": "2027-03-08",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/0932d6f0/2340d800-9252-4d57-90bc-b351a88ce5ec.png",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/The-39th-Mitsumasa-Anno-Exhibition/mitsumasa-anno-art-museum/2026-12-09",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "絵画・平面"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -1566,6 +1628,9 @@
         "インスタレーション",
         "イラスト",
         "文学"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -1592,6 +1657,10 @@
         "陶芸・漆",
         "日本画・浮世絵",
         "インスタレーション"
+      ],
+      "matchedKeywords": [
+        "メディアアート",
+        "インスタレーション"
       ]
     },
     {
@@ -1608,6 +1677,9 @@
       "tags": [
         "絵画・平面",
         "ファッション・テキスタイル"
+      ],
+      "matchedKeywords": [
+        "音"
       ]
     },
     {
@@ -1626,6 +1698,10 @@
         "映像・映画",
         "メディアアート",
         "トーク"
+      ],
+      "matchedKeywords": [
+        "メディアアート",
+        "インスタレーション"
       ]
     },
     {
@@ -1645,6 +1721,9 @@
         "映像・映画",
         "彫刻・立体",
         "陶芸・漆"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -1663,6 +1742,9 @@
         "インスタレーション",
         "パフォーマンス",
         "トーク"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -1680,6 +1762,9 @@
         "音楽",
         "インスタレーション",
         "パフォーマンス"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -1697,6 +1782,9 @@
         "絵画・平面",
         "彫刻・立体",
         "映像・映画",
+        "インスタレーション"
+      ],
+      "matchedKeywords": [
         "インスタレーション"
       ]
     },
@@ -1716,6 +1804,9 @@
         "彫刻・立体",
         "インスタレーション",
         "トーク"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -1732,6 +1823,9 @@
       "tags": [
         "インスタレーション",
         "パフォーマンス"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -1748,6 +1842,9 @@
       "tags": [
         "インスタレーション",
         "映像・映画"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -1765,6 +1862,11 @@
         "インスタレーション",
         "トーク",
         "ワークショップ"
+      ],
+      "matchedKeywords": [
+        "光",
+        "影",
+        "インスタレーション"
       ]
     },
     {
@@ -1781,6 +1883,9 @@
       "tags": [
         "絵画・平面",
         "インスタレーション"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -1796,6 +1901,9 @@
       "source": "tokyo_art_beat",
       "tags": [
         "彫刻・立体",
+        "インスタレーション"
+      ],
+      "matchedKeywords": [
         "インスタレーション"
       ]
     },
@@ -1819,6 +1927,9 @@
         "パフォーマンス",
         "パーティー",
         "トーク"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -1836,6 +1947,9 @@
         "映像・映画",
         "インスタレーション",
         "パーティー"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -1852,6 +1966,9 @@
       "tags": [
         "インスタレーション",
         "彫刻・立体"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -1870,6 +1987,9 @@
         "インスタレーション",
         "考古・歴史・民俗",
         "公開制作・滞在制作"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -1886,6 +2006,9 @@
       "tags": [
         "インスタレーション",
         "音楽"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -1902,22 +2025,9 @@
       "tags": [
         "インスタレーション",
         "トーク"
-      ]
-    },
-    {
-      "id": "12410debe8c1d2e4",
-      "title": "影山凜太郎 「合掌」",
-      "description": null,
-      "venue": "HARMAS GALLERY",
-      "address": null,
-      "startDate": "2026-12-05",
-      "endDate": "2027-01-30",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/bb8bd6ab/a5c08d5c-f4d8-4497-a837-cab0c4de917f.jpg",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Rintaro-Kageyama-Gassho/B257-D4-EE/2026-12-05",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "絵画・平面",
-        "ドローイング"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -1941,6 +2051,9 @@
         "ファッション・テキスタイル",
         "陶芸・漆",
         "映像・映画"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -1958,6 +2071,9 @@
         "絵画・平面",
         "映像・映画",
         "インスタレーション"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -1974,57 +2090,9 @@
       "tags": [
         "工芸・民藝",
         "インスタレーション"
-      ]
-    },
-    {
-      "id": "4f74550e793bf13a",
-      "title": "「ポップ・アート 時代を変えた4人 POP ART: THE FAB 4！& 4 SPECIAL GUESTS」",
-      "description": null,
-      "venue": "茨城県近代美術館",
-      "address": null,
-      "startDate": "2027-01-30",
-      "endDate": "2027-04-11",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/301608e4/deb31c7b-4a84-47f1-8ed1-304851c643e7.png",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Pop-Art-The-FAB-4-4-Special-Guests/D8689437/2027-01-30",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "グラフィックデザイン",
-        "版画",
-        "ファッション・テキスタイル",
-        "音楽",
-        "トーク"
-      ]
-    },
-    {
-      "id": "a805f8bce738d1c0",
-      "title": "「新春特別公開 徳川美術館所蔵 国宝 初音の調度」",
-      "description": null,
-      "venue": "九州国立博物館",
-      "address": null,
-      "startDate": "2027-01-01",
-      "endDate": "2027-01-31",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/42920cad/fa092c23-a99e-411b-a180-ff6dbb225347.jpg",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/New-Year-Special-Display-Hatsune-Maki-e-Lacquer-Trousseau-National-Treasure-from-the-Tokugawa-Art-Museum/8-FED61-EB/2027-01-01",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "工芸・民藝",
-        "トーク"
-      ]
-    },
-    {
-      "id": "1e3426be0c2cb0e3",
-      "title": "前川光平 + 卯月梨沙 「めくれた家 -The Peeled House-」",
-      "description": null,
-      "venue": "Place M",
-      "address": null,
-      "startDate": "2026-12-21",
-      "endDate": "2026-12-27",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/a3ae4465/e207cbfa-8de6-4c2d-8e5d-7166b86fc1aa.jpg",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Kohei-Maekawa-Risa-Uzuki-The-Peeled-House/B6-A6-C71-B/2026-12-21",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "写真",
-        "トーク"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -2046,6 +2114,9 @@
         "日本画・浮世絵",
         "グラフィックデザイン",
         "トーク"
+      ],
+      "matchedKeywords": [
+        "メディアアート"
       ]
     },
     {
@@ -2062,6 +2133,9 @@
       "tags": [
         "インスタレーション",
         "音楽"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -2077,6 +2151,9 @@
       "source": "tokyo_art_beat",
       "tags": [
         "陶芸・漆",
+        "インスタレーション"
+      ],
+      "matchedKeywords": [
         "インスタレーション"
       ]
     },
@@ -2094,6 +2171,9 @@
       "tags": [
         "インスタレーション",
         "彫刻・立体"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -2112,6 +2192,9 @@
         "映像・映画",
         "彫刻・立体",
         "写真"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -2129,6 +2212,10 @@
         "メディアアート",
         "インスタレーション",
         "映像・映画"
+      ],
+      "matchedKeywords": [
+        "メディアアート",
+        "インスタレーション"
       ]
     },
     {
@@ -2149,6 +2236,10 @@
         "写真",
         "インスタレーション",
         "メディアアート"
+      ],
+      "matchedKeywords": [
+        "メディアアート",
+        "インスタレーション"
       ]
     },
     {
@@ -2164,6 +2255,9 @@
       "source": "tokyo_art_beat",
       "tags": [
         "写真",
+        "インスタレーション"
+      ],
+      "matchedKeywords": [
         "インスタレーション"
       ]
     },
@@ -2181,6 +2275,9 @@
       "tags": [
         "インスタレーション",
         "彫刻・立体"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -2201,6 +2298,9 @@
         "工芸・民藝",
         "ファッション・テキスタイル",
         "トーク"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -2217,22 +2317,9 @@
       "tags": [
         "絵画・平面",
         "トーク"
-      ]
-    },
-    {
-      "id": "85941f6a6a0affa7",
-      "title": "「歌舞音曲の美術」",
-      "description": null,
-      "venue": "大和文華館",
-      "address": null,
-      "startDate": "2026-12-12",
-      "endDate": "2027-01-24",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-11/c0321c6b/284faf77-a2d1-4c11-bf4a-6e6432a144e4.jpg",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Singing-Dancing-and-Music-in-Art/582-DCF83/2026-12-12",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "日本画・浮世絵",
-        "トーク"
+      ],
+      "matchedKeywords": [
+        "光"
       ]
     },
     {
@@ -2248,22 +2335,9 @@
       "source": "tokyo_art_beat",
       "tags": [
         "絵画・平面"
-      ]
-    },
-    {
-      "id": "6641b3d04c94eac1",
-      "title": "「細川家四代展 ―護立・護貞・護熙・護光―」",
-      "description": null,
-      "venue": "永青文庫",
-      "address": null,
-      "startDate": "2027-01-16",
-      "endDate": "2027-04-11",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-11/1b72daa4/1b72885a-3e94-461d-a94f-3ff08b4f778f.jpeg",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Four-Generations-of-the-Hosokawa-Family/EF473101/2027-01-16",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "陶芸・漆",
-        "工芸・民藝"
+      ],
+      "matchedKeywords": [
+        "光"
       ]
     },
     {
@@ -2285,6 +2359,10 @@
         "グラフィックデザイン",
         "メディアアート",
         "パフォーマンス"
+      ],
+      "matchedKeywords": [
+        "メディアアート",
+        "インスタレーション"
       ]
     },
     {
@@ -2303,6 +2381,9 @@
         "インスタレーション",
         "彫刻・立体",
         "映像・映画"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -2319,6 +2400,9 @@
       "tags": [
         "インスタレーション",
         "音楽"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -2337,6 +2421,9 @@
         "彫刻・立体",
         "インスタレーション",
         "パフォーマンス"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -2357,6 +2444,10 @@
         "インスタレーション",
         "アニメーション",
         "メディアアート"
+      ],
+      "matchedKeywords": [
+        "メディアアート",
+        "インスタレーション"
       ]
     },
     {
@@ -2375,21 +2466,9 @@
         "絵画・平面",
         "インスタレーション",
         "トーク"
-      ]
-    },
-    {
-      "id": "c91d2aa10919dc93",
-      "title": "上白石萌音 「『そもそも』 写真パネル展」",
-      "description": null,
-      "venue": "NEUTRAL（堀川新文化ビルヂング）",
-      "address": null,
-      "startDate": "2026-12-09",
-      "endDate": "2027-01-05",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-11/d23e8ea5/5ebeb017-758a-4344-9b3a-cb41e25677c9.jpg",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Mone-Kamishiraishi-Somosomo-Photo-Panel-Exhibition/neutral-horikawa-new-culture-bldg-kyoto/2026-12-09",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "写真"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -2405,6 +2484,9 @@
       "source": "tokyo_art_beat",
       "tags": [
         "インスタレーション"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -2419,6 +2501,9 @@
       "sourceUrl": "https://www.tokyoartbeat.com/events/-/Akiko-Iijima-Exhibition/callbox/2026-12-05",
       "source": "tokyo_art_beat",
       "tags": [
+        "インスタレーション"
+      ],
+      "matchedKeywords": [
         "インスタレーション"
       ]
     },
@@ -2436,22 +2521,9 @@
       "tags": [
         "写真",
         "インスタレーション"
-      ]
-    },
-    {
-      "id": "683ffc50e8932385",
-      "title": "「仏教の思想と文化 ―インドから日本へ― 特集展示：インドの神仏 ―畠中光享コレクションより―」",
-      "description": null,
-      "venue": "龍谷ミュージアム",
-      "address": null,
-      "startDate": "2027-01-09",
-      "endDate": "2027-02-21",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-11/00e0a22b/fff9b97b-1b14-4dc1-a3e1-89fa023e7a76.jpg",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Thought-and-Culture-of-Buddhism-From-India-to-Japan-Indian-Miniature-Paintings-From-Kokyo-Hatanaka-Collction/ryukoku-museum/2027-01-09",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "考古・歴史・民俗",
-        "トーク"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -2470,21 +2542,9 @@
         "インスタレーション",
         "彫刻・立体",
         "映像・映画"
-      ]
-    },
-    {
-      "id": "4e5edf2c420d6ac7",
-      "title": "「大・松尾スズキ展　－松尾スズキの脳内観光－」",
-      "description": null,
-      "venue": "北九州市立美術館",
-      "address": null,
-      "startDate": "2026-12-15",
-      "endDate": "2027-02-21",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-11/bf7a8ca7/dcb4e0e4-e34d-4c2a-bfe3-6ed089ea22dc.png",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/The-Great-Suzuki-Matsuo-Exhibition-A-Tour-of-Suzuki-Matsuos-Mind/kitakyushu-municipal-museum-of-art/2026-12-15",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "絵画・平面"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -2503,6 +2563,9 @@
         "メディアアート",
         "版画",
         "アニメーション"
+      ],
+      "matchedKeywords": [
+        "メディアアート"
       ]
     },
     {
@@ -2524,6 +2587,12 @@
         "音楽",
         "パフォーマンス",
         "パーティー"
+      ],
+      "matchedKeywords": [
+        "音",
+        "影",
+        "メディアアート",
+        "インスタレーション"
       ]
     },
     {
@@ -2539,6 +2608,9 @@
       "source": "tokyo_art_beat",
       "tags": [
         "絵画・平面"
+      ],
+      "matchedKeywords": [
+        "光"
       ]
     },
     {
@@ -2559,6 +2631,9 @@
         "プロダクトデザイン",
         "メディアアート",
         "トーク"
+      ],
+      "matchedKeywords": [
+        "メディアアート"
       ]
     },
     {
@@ -2573,6 +2648,9 @@
       "sourceUrl": "https://www.tokyoartbeat.com/events/-/Yoshinori-Niwa-Fabricated-Fait-Accompli/20-E29-B45/2026-11-24",
       "source": "tokyo_art_beat",
       "tags": [
+        "インスタレーション"
+      ],
+      "matchedKeywords": [
         "インスタレーション"
       ]
     },
@@ -2592,6 +2670,9 @@
         "写真",
         "パフォーマンス",
         "トーク"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -2611,6 +2692,9 @@
         "プロダクトデザイン",
         "写真",
         "音楽"
+      ],
+      "matchedKeywords": [
+        "音"
       ]
     },
     {
@@ -2630,6 +2714,9 @@
         "インスタレーション",
         "ファッション・テキスタイル",
         "工芸・民藝"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -2645,6 +2732,9 @@
       "source": "tokyo_art_beat",
       "tags": [
         "絵画・平面"
+      ],
+      "matchedKeywords": [
+        "光"
       ]
     },
     {
@@ -2662,6 +2752,9 @@
         "インスタレーション",
         "絵画・平面",
         "彫刻・立体"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -2676,6 +2769,10 @@
       "sourceUrl": "https://www.tokyoartbeat.com/events/-/Van-Gogh-Passion-of-Sunflowers-The-Story-of-My-Brother-and-Me/895-CD5-AD/2026-12-19",
       "source": "tokyo_art_beat",
       "tags": [
+        "メディアアート",
+        "インスタレーション"
+      ],
+      "matchedKeywords": [
         "メディアアート",
         "インスタレーション"
       ]
@@ -2697,6 +2794,9 @@
         "インスタレーション",
         "陶芸・漆",
         "トーク"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -2714,6 +2814,10 @@
         "メディアアート",
         "ワークショップ",
         "トーク"
+      ],
+      "matchedKeywords": [
+        "機械",
+        "メディアアート"
       ]
     },
     {
@@ -2737,6 +2841,10 @@
         "メディアアート",
         "アニメーション",
         "パーティー"
+      ],
+      "matchedKeywords": [
+        "メディアアート",
+        "インスタレーション"
       ]
     },
     {
@@ -2756,6 +2864,9 @@
         "陶芸・漆",
         "トーク",
         "ワークショップ"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -2772,6 +2883,10 @@
       "tags": [
         "映像・映画",
         "インスタレーション"
+      ],
+      "matchedKeywords": [
+        "光",
+        "インスタレーション"
       ]
     },
     {
@@ -2787,6 +2902,9 @@
       "source": "tokyo_art_beat",
       "tags": [
         "絵画・平面",
+        "メディアアート"
+      ],
+      "matchedKeywords": [
         "メディアアート"
       ]
     },
@@ -2808,6 +2926,9 @@
         "トーク",
         "パーティー",
         "パフォーマンス"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -2824,6 +2945,9 @@
       "tags": [
         "ドローイング",
         "絵画・平面"
+      ],
+      "matchedKeywords": [
+        "光"
       ]
     },
     {
@@ -2839,6 +2963,10 @@
       "source": "tokyo_art_beat",
       "tags": [
         "絵画・平面"
+      ],
+      "matchedKeywords": [
+        "光",
+        "影"
       ]
     },
     {
@@ -2856,6 +2984,9 @@
         "彫刻・立体",
         "映像・映画",
         "絵画・平面",
+        "インスタレーション"
+      ],
+      "matchedKeywords": [
         "インスタレーション"
       ]
     },
@@ -2875,6 +3006,10 @@
         "インスタレーション",
         "版画",
         "写真"
+      ],
+      "matchedKeywords": [
+        "ものづくり",
+        "インスタレーション"
       ]
     },
     {
@@ -2891,6 +3026,9 @@
       "tags": [
         "日本画・浮世絵",
         "メディアアート"
+      ],
+      "matchedKeywords": [
+        "メディアアート"
       ]
     },
     {
@@ -2905,6 +3043,10 @@
       "sourceUrl": "https://www.tokyoartbeat.com/events/-/Yoshirotten-Heliocentric-Light/gallery-heliocentral/2026-11-25",
       "source": "tokyo_art_beat",
       "tags": [
+        "インスタレーション"
+      ],
+      "matchedKeywords": [
+        "光",
         "インスタレーション"
       ]
     },
@@ -2922,6 +3064,9 @@
       "tags": [
         "メディアアート",
         "写真"
+      ],
+      "matchedKeywords": [
+        "メディアアート"
       ]
     },
     {
@@ -2940,6 +3085,9 @@
         "メディアアート",
         "音楽",
         "パフォーマンス"
+      ],
+      "matchedKeywords": [
+        "メディアアート"
       ]
     },
     {
@@ -2959,6 +3107,9 @@
         "インスタレーション",
         "映像・映画",
         "パフォーマンス"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -2997,6 +3148,10 @@
         "トーク",
         "写真",
         "グラフィックデザイン"
+      ],
+      "matchedKeywords": [
+        "メディアアート",
+        "インスタレーション"
       ]
     },
     {
@@ -3011,6 +3166,9 @@
       "sourceUrl": "https://www.tokyoartbeat.com/events/-/Koji-Kamoji-Everyday-Life/FA8-AE572/2026-11-04",
       "source": "tokyo_art_beat",
       "tags": [
+        "インスタレーション"
+      ],
+      "matchedKeywords": [
         "インスタレーション"
       ]
     },
@@ -3027,6 +3185,9 @@
       "source": "tokyo_art_beat",
       "tags": [
         "インスタレーション"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -3041,6 +3202,9 @@
       "sourceUrl": "https://www.tokyoartbeat.com/events/-/Kouzo-Takeuchi-Grit/yod-gallery-tennozu/2026-11-07",
       "source": "tokyo_art_beat",
       "tags": [
+        "インスタレーション"
+      ],
+      "matchedKeywords": [
         "インスタレーション"
       ]
     },
@@ -3058,6 +3222,9 @@
       "tags": [
         "インスタレーション",
         "パフォーマンス"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -3072,6 +3239,9 @@
       "sourceUrl": "https://www.tokyoartbeat.com/events/-/Shinichiro-Yoshida-The-White-of-Consciousness/3-C499056/2026-11-06",
       "source": "tokyo_art_beat",
       "tags": [
+        "インスタレーション"
+      ],
+      "matchedKeywords": [
         "インスタレーション"
       ]
     },
@@ -3090,6 +3260,10 @@
         "インスタレーション",
         "絵画・平面",
         "メディアアート"
+      ],
+      "matchedKeywords": [
+        "メディアアート",
+        "インスタレーション"
       ]
     },
     {
@@ -3104,6 +3278,9 @@
       "sourceUrl": "https://www.tokyoartbeat.com/events/-/Quarry-to-Hand/098-E012-E/2026-10-31",
       "source": "tokyo_art_beat",
       "tags": [
+        "インスタレーション"
+      ],
+      "matchedKeywords": [
         "インスタレーション"
       ]
     },
@@ -3120,6 +3297,9 @@
       "source": "tokyo_art_beat",
       "tags": [
         "インスタレーション"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -3134,6 +3314,9 @@
       "sourceUrl": "https://www.tokyoartbeat.com/events/-/Takuro-Tamayama-Static-Lights-Alignment/098-E012-E/2026-10-31",
       "source": "tokyo_art_beat",
       "tags": [
+        "インスタレーション"
+      ],
+      "matchedKeywords": [
         "インスタレーション"
       ]
     },
@@ -3151,6 +3334,9 @@
       "tags": [
         "インスタレーション",
         "映像・映画"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -3169,6 +3355,9 @@
         "建築",
         "音楽",
         "グラフィックデザイン"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -3187,6 +3376,9 @@
         "映像・映画",
         "彫刻・立体",
         "インスタレーション"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -3202,6 +3394,9 @@
       "source": "tokyo_art_beat",
       "tags": [
         "インスタレーション"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -3216,6 +3411,9 @@
       "sourceUrl": "https://www.tokyoartbeat.com/events/-/Hans-Haacke-Information-Flow/4-A4-AABB8/2027-02-06",
       "source": "tokyo_art_beat",
       "tags": [
+        "インスタレーション"
+      ],
+      "matchedKeywords": [
         "インスタレーション"
       ]
     },
@@ -3236,6 +3434,9 @@
         "映像・映画",
         "パーティー",
         "トーク"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -3250,6 +3451,10 @@
       "sourceUrl": "https://www.tokyoartbeat.com/events/-/Emi-Kusano-End-of-Nostalgia/hyper-museum-hanno/2026-11-14",
       "source": "tokyo_art_beat",
       "tags": [
+        "メディアアート",
+        "インスタレーション"
+      ],
+      "matchedKeywords": [
         "メディアアート",
         "インスタレーション"
       ]
@@ -3270,6 +3475,9 @@
         "トーク",
         "音楽",
         "ワークショップ"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -3284,6 +3492,10 @@
       "sourceUrl": "https://www.tokyoartbeat.com/events/-/Gateway-to-Tech-Art/9-FE5-F8-B4/2027-07-17",
       "source": "tokyo_art_beat",
       "tags": [
+        "メディアアート"
+      ],
+      "matchedKeywords": [
+        "テクノロジー",
         "メディアアート"
       ]
     },
@@ -3301,6 +3513,9 @@
       "tags": [
         "映像・映画",
         "インスタレーション"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -3315,6 +3530,9 @@
       "sourceUrl": "https://www.tokyoartbeat.com/events/-/Delicious-Smell-Delicious-Scent/toraya-tokyo-midtown-store-gallery/2026-10-23",
       "source": "tokyo_art_beat",
       "tags": [
+        "インスタレーション"
+      ],
+      "matchedKeywords": [
         "インスタレーション"
       ]
     },
@@ -3335,6 +3553,9 @@
         "絵画・平面",
         "インスタレーション",
         "トーク"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -3351,6 +3572,9 @@
       "tags": [
         "インスタレーション",
         "音楽"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -3369,6 +3593,9 @@
         "メディアアート",
         "トーク",
         "ワークショップ"
+      ],
+      "matchedKeywords": [
+        "メディアアート"
       ]
     },
     {
@@ -3389,6 +3616,9 @@
         "手芸",
         "ワークショップ",
         "トーク"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -3406,6 +3636,10 @@
         "彫刻・立体",
         "インスタレーション",
         "トーク"
+      ],
+      "matchedKeywords": [
+        "光",
+        "インスタレーション"
       ]
     },
     {
@@ -3422,6 +3656,9 @@
       "tags": [
         "インスタレーション",
         "日本画・浮世絵"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -3440,6 +3677,9 @@
         "インスタレーション",
         "映像・映画",
         "トーク"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -3459,6 +3699,9 @@
         "彫刻・立体",
         "写真",
         "インスタレーション"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -3476,6 +3719,9 @@
         "絵画・平面",
         "ドローイング",
         "版画"
+      ],
+      "matchedKeywords": [
+        "光"
       ]
     },
     {
@@ -3493,6 +3739,9 @@
         "インスタレーション",
         "音楽",
         "映像・映画"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
       ]
     },
     {
@@ -3510,6 +3759,206 @@
         "インスタレーション",
         "彫刻・立体",
         "絵画・平面"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
+      ]
+    },
+    {
+      "id": "a4dc45289599db9c",
+      "title": "ソム・スパパリンヤ：ノンフィクション",
+      "description": "広島市現代美術館で「ソム・スパパリンヤ：ノンフィクション」が開催される。会期は2027年2月13日〜5月23日。本展は、タイを拠点に国際的に活動するアーティスト、ソム・スパパリンヤによる日本初の個展であり、20年以上におよぶ制作活動の軌跡を一望する機会となる。 スパパリンヤは1973年タイ・チェンマイ生まれ。",
+      "venue": "広島市現代美術館",
+      "address": null,
+      "startDate": "2027-02-12",
+      "endDate": "2027-05-22",
+      "imageUrl": "https://bt.imgix.net/exhibition/19298/main/1798079713199_d03fc70a1c797b0a76fb05016a52db34.jpg?auto=format&fm=jpg&w=704&h=396&fit=clip&rect=120,0,2160,1215&v=9",
+      "sourceUrl": "https://bijutsutecho.com/exhibitions/19298",
+      "source": "bijutsu_techo",
+      "tags": [],
+      "matchedKeywords": [
+        "メディアアート",
+        "インスタレーション",
+        "音",
+        "空間"
+      ]
+    },
+    {
+      "id": "ee42115e558bb147",
+      "title": "森万里子：燦燦",
+      "description": "東京・六本木の森美術館で、森万里子による大規模個展「森万里子：燦燦」が開催される。会期は10月31日～2027年3月28日。 森は1990年代半ば、SF的なイメージやコンピューター・グラフィックスを取り入れた写真・映像作品で注目を集めた。その後、仏教の死生観や宇宙観、古代文化、科学などへと関心を広げ、テクノロジーを駆使した体験型のインスタレーションを制作。",
+      "venue": "森美術館",
+      "address": null,
+      "startDate": "2026-10-30",
+      "endDate": "2027-03-27",
+      "imageUrl": "https://bt.imgix.net/exhibition/19001/main/1793339673137_c5a6b6b3a746e0a466dab03c189f3bcb.jpg?auto=format&fm=jpg&w=704&h=396&fit=clip&rect=217,0,3221,1812&v=11",
+      "sourceUrl": "https://bijutsutecho.com/exhibitions/19001",
+      "source": "bijutsu_techo",
+      "tags": [],
+      "matchedKeywords": [
+        "インタラクティブ",
+        "インスタレーション",
+        "テクノロジー",
+        "光"
+      ]
+    },
+    {
+      "id": "ee42115e558bb147",
+      "title": "森万里子：燦燦",
+      "description": "森美術館ではニューヨークのソロモン・R・グッゲンハイム財団の協力のもと「森万里子：燦燦（さんさん）」を開催します。本展は、日本では東京都現代美術館での「森万里子 ピュアランド」（2002年）以来24年ぶりの大規模個展となり、30年以上にわたる活動のなかから40点の作品を紹介するものです。",
+      "venue": "森美術館",
+      "address": "東京都港区六本木6-10-1 六本木ヒルズ森タワー53F",
+      "startDate": "2026-10-31",
+      "endDate": "2027-03-28",
+      "imageUrl": "https://www.mori.art.museum/jp/exhibitions/../common/img/_blank.png",
+      "sourceUrl": "https://www.mori.art.museum/jp/exhibitions/marikomori/index.html",
+      "source": "mori_art_museum",
+      "tags": [],
+      "matchedKeywords": [
+        "インタラクティブ",
+        "インスタレーション",
+        "テクノロジー",
+        "光"
+      ]
+    },
+    {
+      "id": "04928d1962ec0a32",
+      "title": "ブライアン・イーノ展（仮称）",
+      "description": "半世紀以上にわたり音楽と視覚芸術の境界を拡張し、現代の創造的実践全般に多大な影響を与えてきたブライアン・イーノ（1948－）。本展は、イーノ本人の全面的な協力のもと、そのキャリアの全貌を検証する、世界初の美術館での本格的な回顧展となります。",
+      "venue": "東京都現代美術館",
+      "address": "東京都江東区三好4-1-1",
+      "startDate": "2027-11-03",
+      "endDate": "2028-03-05",
+      "imageUrl": "https://www.mot-art-museum.jp/_assets/images/no_image_json@2x.png",
+      "sourceUrl": "https://www.mot-art-museum.jp/exhibitions/ENO/",
+      "source": "mot",
+      "tags": [],
+      "matchedKeywords": [
+        "音",
+        "光",
+        "空間"
+      ]
+    },
+    {
+      "id": "d9844edb87fb67c4",
+      "title": "いつかの光を今みている",
+      "description": "触察マップのご案内 東京都現代美術館は、戦後美術を中心に約6,100点の作品を収蔵しています。「MOTコレクション」は、会期ごとにこれらの収蔵作品を多様な切り口で紹介する展覧会です。 今期は、「いつかの光を今みている」と題して、「光」と「時間」に焦点を当て、新収蔵作品を交えて構成します。",
+      "venue": "東京都現代美術館",
+      "address": "東京都江東区三好4-1-1",
+      "startDate": "2026-09-19",
+      "endDate": "2027-01-06",
+      "imageUrl": "https://www.mot-art-museum.jp/exhibitions/assets_c/2026/08/3987921524f4dfa53080e0ceb26b535969b0dcb8-thumb-668xauto-26721.jpg",
+      "sourceUrl": "https://www.mot-art-museum.jp/exhibitions/mot-collection-260919/",
+      "source": "mot",
+      "tags": [],
+      "matchedKeywords": [
+        "光"
+      ]
+    },
+    {
+      "id": "696a4e3f19fdb932",
+      "title": "ISSEY MIYAKE「間のあたり」",
+      "description": "ISSEY MIYAKE SHINJUKUのSHIKAKUでは、ISSEY MIYAKEによる展示「間のあたり」を開催します。 ISSEY MIYAKE 2027年春夏コレクション「Figure of Ma —間のかたち—」は、一枚の大きな布と戯れるなかで体験した「間」がもたらす豊かさと、名状しがたい心躍る感覚を、服づくりの拠り所にしています。",
+      "venue": "ISSEY MIYAKE SHINJUKU | SHIKAKU東京",
+      "address": null,
+      "startDate": "2027-01-05",
+      "endDate": "2027-01-31",
+      "imageUrl": "https://artscape.jp/wp-content/uploads/2026/12/4c85c234076325c638e2c305400f29d6.jpg",
+      "sourceUrl": "https://artscape.jp/exhibitions/86184/",
+      "source": "artscape",
+      "tags": [],
+      "matchedKeywords": [
+        "インスタレーション",
+        "音",
+        "空間"
+      ]
+    },
+    {
+      "id": "cbd50777878177d6",
+      "title": "ソム・スパパリンヤ：ノンフィクション",
+      "description": "広島市現代美術館は、タイを拠点に活動するアーティスト、ソム・スパパリンヤの日本初個展「ソム・スパパリンヤ：ノンフィクション」を開催します。 1990年代に初めて映像作品を制作したスパパリンヤは、映像、オブジェ、インスタレーションなど多様なメディアを横断しながら、麺をめぐる食文化、河川や都市景観の変容、発電、禁書、冷戦期のイデオロギーといった主題に関心を寄せてきました。",
+      "venue": "広島市現代美術館広島",
+      "address": null,
+      "startDate": "2027-02-13",
+      "endDate": "2027-05-23",
+      "imageUrl": "https://artscape.jp/wp-content/uploads/2026/12/hmoca_som-848x1200.jpg",
+      "sourceUrl": "https://artscape.jp/exhibitions/86696/",
+      "source": "artscape",
+      "tags": [],
+      "matchedKeywords": [
+        "インスタレーション",
+        "音",
+        "光",
+        "空間"
+      ]
+    },
+    {
+      "id": "36d2c3a8daa35189",
+      "title": "「間のあたり」",
+      "description": "ISSEY MIYAKE KYOTOのKURAではKURA展「間のあたり」を開催します。 ISSEY MIYAKE 2027年春夏コレクション「Figure of Ma —間のかたち—」は、一枚の大きな布と戯れるなかで体験した「間」がもたらす豊かさと、名状しがたい心躍る感覚を、服づくりの拠り所にしています。その豊かさを探るため、作曲家・ピアニストの中野公揮氏を迎え、音楽と衣服の対話を重ねました。",
+      "venue": "ISSEY MIYAKE KYOTO | KURA京都",
+      "address": null,
+      "startDate": "2027-01-05",
+      "endDate": "2027-02-18",
+      "imageUrl": "https://artscape.jp/wp-content/uploads/2026/12/541dba36f082aff914120a5b38610126.jpg",
+      "sourceUrl": "https://artscape.jp/exhibitions/86274/",
+      "source": "artscape",
+      "tags": [],
+      "matchedKeywords": [
+        "インスタレーション",
+        "音",
+        "空間"
+      ]
+    },
+    {
+      "id": "bc9db43c201d86eb",
+      "title": "国立国際美術館開館50周年記念展「Lovers」",
+      "description": "本展では、2016年度に寄贈によって収蔵したダムタイプの中心的メンバー、古橋悌二（ふるはしていじ 1960-1995）の映像インスタレーション《LOVERS》（1994/2001）を収蔵後、国立国際美術館で初公開します。「Lovers」という展覧会タイトルはこの作品に由来しています。 「Lovers」は恋人たちや愛しあう人々を指す言葉ですが、愛はすれ違いや苦痛とも切り離すことができません。",
+      "venue": "アートアジェンダ",
+      "address": null,
+      "startDate": "2027-04-17",
+      "endDate": "2027-08-15",
+      "imageUrl": "https://www.artagenda.jp/img/event/13197/thumbnail.jpg",
+      "sourceUrl": "https://www.artagenda.jp/exhibition/detail/13197",
+      "source": "artagenda",
+      "tags": [],
+      "matchedKeywords": [
+        "インスタレーション",
+        "テクノロジー",
+        "音",
+        "空間"
+      ]
+    },
+    {
+      "id": "f88df97e7e06984c",
+      "title": "今日から明日へ作品を継承すること",
+      "description": "2027年5月からの長期休館を前に、金沢21世紀美術館の現在地を見つめ、作品を未来へ継承することの意味を問い直す展覧会です。タイトルの「今日」は、現代美術における「現代」、すなわち「いま」であると同時に、当館が2004年に開館して以来積み重ねてきた20余年を指します。「明日」は、休館とリニューアルを経た後の20年、さらにその先へと続く時間を示します。",
+      "venue": "金沢21世紀美術館",
+      "address": "石川県金沢市広坂1-2-1",
+      "startDate": "2026-10-31",
+      "endDate": "2027-04-18",
+      "imageUrl": "https://www.kanazawa21.jp/file.php?g=45&d=1853&n=main_image&gp=&lng=&p= ",
+      "sourceUrl": "https://www.kanazawa21.jp/data_list.php?g=17&d=1853",
+      "source": "kanazawa21",
+      "tags": [],
+      "matchedKeywords": [
+        "メディアアート"
+      ]
+    },
+    {
+      "id": "53fffb39ca3956ab",
+      "title": "開館50周年記念プレ企画 コレクション2：歴史化する現代",
+      "description": "国立国際美術館は1977年、万博記念公園（大阪府吹田市）内の旧万国博美術館を譲り受け開館しました。2004年には中之島に新築移転し、2027年に開館50周年を迎えます。この節目を前に、2026年度はコレクション展を２期に分けて、当館の開館年である1977年にいたるまでの美術の動向とその背景を所蔵品によって振り返ります。",
+      "venue": "国立国際美術館",
+      "address": "大阪府大阪市北区中之島4-2-55",
+      "startDate": "2026-12-01",
+      "endDate": "2027-03-22",
+      "imageUrl": "https://www.nmao.go.jp/wp-content/uploads/2026/10/collection2-20261201_poster_image-723x1024.jpg",
+      "sourceUrl": "https://www.nmao.go.jp/events/event/collection20261201/",
+      "source": "nmao",
+      "tags": [],
+      "matchedKeywords": [
+        "ジャン・ティンゲリー"
       ]
     }
   ]

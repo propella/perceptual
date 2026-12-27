@@ -2,391 +2,31 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:perceptual-exhibition-collector
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270305
-DTEND;VALUE=DATE:20270607
-DESCRIPTION:会場: 第一工業製薬株式会社 本店（旧本社ビル）\n\nhttps://www.tokyoartbeat.com/events/-/Rei-Harakami-Ambient-Kyoto/DKS-Co-Ltd-Registered-Head-Office-Former-Headquarters-Building/2027-03-05
-LOCATION:第一工業製薬株式会社 本店（旧本社ビル）
-SUMMARY:「rei harakami AMBIENT KYOTO」
-UID:c7f92120-5735-48a5-a366-8903d48db264@c7f9.org
-URL:https://www.tokyoartbeat.com/events/-/Rei-Harakami-Ambient-Kyoto/DKS-Co-Ltd-Registered-Head-Office-Former-Headquarters-Building/2027-03-05
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261112
-DTEND;VALUE=DATE:20270322
-DESCRIPTION:会場: LGSA by EIOS（ラグサ バイ エイオス）\n\nhttps://www.tokyoartbeat.com/events/-/Chris-Mendoza-Indelible-Light-Mechanism/lgsa-by-eios/2026-11-12
-LOCATION:LGSA by EIOS（ラグサ バイ エイオス）
-SUMMARY:クリス・メンドーザ 「消えない光のメカニズム」
-UID:c8f12ccc-c4bc-4f9d-810b-58606a964bee@c8f1.org
-URL:https://www.tokyoartbeat.com/events/-/Chris-Mendoza-Indelible-Light-Mechanism/lgsa-by-eios/2026-11-12
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20270118
-DESCRIPTION:会場: HR\n\nhttps://www.tokyoartbeat.com/events/-/Tuomas-A-Laitinen-Oto-no-Genei-Phantom-Sound/hr/2026-11-28
-LOCATION:HR
-SUMMARY:トゥオマス・A・ライティネン 「Oto no Genei 音の幻影」
-UID:87c3ad4e-2d0d-4e6e-8b28-30c698dac27d@87c3.org
-URL:https://www.tokyoartbeat.com/events/-/Tuomas-A-Laitinen-Oto-no-Genei-Phantom-Sound/hr/2026-11-28
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20270212
-DESCRIPTION:会場: 和歌山県立近代美術館\n\nhttps://www.tokyoartbeat.com/events/-/Takashi-Suzuki-Mono-No-Wokashi-All-Is-Not-As-It-Seems/637-D1207/2026-10-14
-LOCATION:和歌山県立近代美術館
-SUMMARY:鈴木崇 「もののをかし」
-UID:e590b15e-1ca1-4c34-bbe2-348db5e446ca@e590.org
-URL:https://www.tokyoartbeat.com/events/-/Takashi-Suzuki-Mono-No-Wokashi-All-Is-Not-As-It-Seems/637-D1207/2026-10-14
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270127
-DTEND;VALUE=DATE:20270305
-DESCRIPTION:会場: オープンギャラリー1・2\n\nhttps://www.tokyoartbeat.com/events/-/Mitsuaki-Iwago-Gorongosa/2-E174-B58/2027-01-27
-LOCATION:オープンギャラリー1・2
-SUMMARY:岩合光昭 「GORONGOSA ―復活する野生―」
-UID:94d0afd9-318b-4af3-b512-97f07ab7c228@94d0.org
-URL:https://www.tokyoartbeat.com/events/-/Mitsuaki-Iwago-Gorongosa/2-E174-B58/2027-01-27
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270118
-DESCRIPTION:会場: Gallery Conceal Shibuya\n\nhttps://www.tokyoartbeat.com/events/-/Takayuki-Yoshino-Beyond-the-Lines-Boundaries-of-Light/8-A47-C58-E/2027-01-09
-LOCATION:Gallery Conceal Shibuya
-SUMMARY:吉野孝行 「Beyond the Lines — 光の境界 —」
-UID:ae7c89d1-05e7-4519-a5f7-e5cfde0515fb@ae7c.org
-URL:https://www.tokyoartbeat.com/events/-/Takayuki-Yoshino-Beyond-the-Lines-Boundaries-of-Light/8-A47-C58-E/2027-01-09
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20270114
-DESCRIPTION:会場: FOAM CONTEMPORARY\n\nhttps://www.tokyoartbeat.com/events/-/Ayaka-Endo-Between-light-and-silence-where-the-sheep-go/foam-contemporary/2026-12-19
-LOCATION:FOAM CONTEMPORARY
-SUMMARY:遠藤文香 「羊たちのゆくえ ― 光と沈黙のあいだで」
-UID:eea2e16e-8b27-4648-8aca-bbad10cfdd70@eea2.org
-URL:https://www.tokyoartbeat.com/events/-/Ayaka-Endo-Between-light-and-silence-where-the-sheep-go/foam-contemporary/2026-12-19
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20270125
-DESCRIPTION:会場: space Un\n\nhttps://www.tokyoartbeat.com/events/-/Julianknxx-How-Much-Light-Must-I-Consume/space-un/2026-11-04
-LOCATION:space Un
-SUMMARY:ジュリアンノックス 「How Much Light Must I Consume?」
-UID:7b960c99-2678-4593-91b1-b141a2b37347@7b96.org
-URL:https://www.tokyoartbeat.com/events/-/Julianknxx-How-Much-Light-Must-I-Consume/space-un/2026-11-04
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270502
-DTEND;VALUE=DATE:20270504
-DESCRIPTION:会場: NT函館\n\nhttps://wiki.nicotech.jp/nico_tech/?NT%E5%87%BD%E9%A4%A82027
-LOCATION:NT函館
-SUMMARY:NT函館2027
-UID:cf408ecd-fb04-4964-bd7d-621cb215c3a1@cf40.org
-URL:https://wiki.nicotech.jp/nico_tech/?NT%E5%87%BD%E9%A4%A82027
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261228
-DESCRIPTION:会場: 元映画館\n\nhttps://www.tokyoartbeat.com/events/-/Contemplating-Chaos-Dream/5-CA747-D2/2026-12-11
-LOCATION:元映画館
-SUMMARY:「混沌熟視 （夢）」
-UID:d2b35396-2707-4be0-b63d-486905ccb64b@d2b3.org
-URL:https://www.tokyoartbeat.com/events/-/Contemplating-Chaos-Dream/5-CA747-D2/2026-12-11
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20270209
-DESCRIPTION:会場: LAVENDER OPENER CHAIR\n\nhttps://www.tokyoartbeat.com/events/-/Jennifer-Gelardo-Word-is-precious-means/7783-BBB9/2026-12-12
-LOCATION:LAVENDER OPENER CHAIR
-SUMMARY:ジェニファー・ジェラルド 「Word is precious means」
-UID:4939c49a-7dfd-4242-86cf-23bce0e67b27@4939.org
-URL:https://www.tokyoartbeat.com/events/-/Jennifer-Gelardo-Word-is-precious-means/7783-BBB9/2026-12-12
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270111
-DESCRIPTION:会場: 京都芸術センター\n\nhttps://www.tokyoartbeat.com/events/-/Kyoto-Art-Center-Studio-Open-Day-2027-Winter/5-AC3-CED1/2027-01-09
-LOCATION:京都芸術センター
-SUMMARY:「京都芸術センター STUDIO OPEN DAY 2027 Winter」
-UID:161402c1-fa1b-49a1-8347-05aac459fa41@1614.org
-URL:https://www.tokyoartbeat.com/events/-/Kyoto-Art-Center-Studio-Open-Day-2027-Winter/5-AC3-CED1/2027-01-09
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270202
-DESCRIPTION:会場: Amu\n\nhttps://www.tokyoartbeat.com/events/-/Art-Fair-Beppu-Spring-2027/Amu/2027-01-30
-LOCATION:Amu
-SUMMARY:「Art Fair Beppu Spring 2027」
-UID:4a8e5d5a-1893-4109-b363-b2165091d983@4a8e.org
-URL:https://www.tokyoartbeat.com/events/-/Art-Fair-Beppu-Spring-2027/Amu/2027-01-30
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20270201
-DESCRIPTION:会場: DDD ART 苑・凪\n\nhttps://www.tokyoartbeat.com/events/-/Closing-Exhibition-Part2/ddd-art-sono-nagi/2026-12-12
-LOCATION:DDD ART 苑・凪
-SUMMARY:「Closing Exhibition Part2『企 -誰も知らない物語-』」
-UID:2a72186a-46b5-4fc7-943c-076d12d8474a@2a72.org
-URL:https://www.tokyoartbeat.com/events/-/Closing-Exhibition-Part2/ddd-art-sono-nagi/2026-12-12
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261228
-DESCRIPTION:会場: YAU CENTER ぜにがめ\n\nhttps://www.tokyoartbeat.com/events/-/Presentation-Vol-2-What-I-Am-Becoming-What-I-Once-Was/yau-center-zenigame/2026-12-12
-LOCATION:YAU CENTER ぜにがめ
-SUMMARY:「Presentation Vol.2 『わたしになるもの、わたしだったもの』」
-UID:43f5f766-05ed-4dfe-968b-92b86ca137e7@43f5.org
-URL:https://www.tokyoartbeat.com/events/-/Presentation-Vol-2-What-I-Am-Becoming-What-I-Once-Was/yau-center-zenigame/2026-12-12
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20270329
-DESCRIPTION:会場: NTTインターコミュニケーション・センター [ICC]\n\nhttps://www.tokyoartbeat.com/events/-/Digital-Hokusai-in-Collaboration-with-the-Smithsonians-National-Museum-of-Asian-Art/08-BF3-F48/2026-12-15
-LOCATION:NTTインターコミュニケーション・センター [ICC]
-SUMMARY:「Digital×北斎 with チャールズ・ラング・フリーア寄贈コレクション」
-UID:8e4839c6-4f8e-4f63-b810-7554bc3f8517@8e48.org
-URL:https://www.tokyoartbeat.com/events/-/Digital-Hokusai-in-Collaboration-with-the-Smithsonians-National-Museum-of-Asian-Art/08-BF3-F48/2026-12-15
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20270118
-DESCRIPTION:会場: KVS\n\nhttps://www.tokyoartbeat.com/events/-/Santiago-Sierra-5000-Flies/KVS/2026-11-04
-LOCATION:KVS
-SUMMARY:サンティアゴ・シエラ 「5\,000 Flies」
-UID:1138cbd5-9048-4376-952f-6b561a5367bf@1138.org
-URL:https://www.tokyoartbeat.com/events/-/Santiago-Sierra-5000-Flies/KVS/2026-11-04
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20270314
-DESCRIPTION:会場: 駐日韓国大使館 韓国文化院\n\nhttps://www.tokyoartbeat.com/events/-/Lee-Walchong-Days-Bathed-in-Light/6068-A876/2026-11-26
-LOCATION:駐日韓国大使館 韓国文化院
-SUMMARY:「画家 李曰鐘 光に染まる日常」
-UID:63b0bc0e-0c29-4e47-97a5-49a7e27e6a16@63b0.org
-URL:https://www.tokyoartbeat.com/events/-/Lee-Walchong-Days-Bathed-in-Light/6068-A876/2026-11-26
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270128
-DESCRIPTION:会場: COPYCENTER GALLERY （コピーセンターギャラリー）\n\nhttps://www.tokyoartbeat.com/events/-/Sota-Suzuki-Flimsy-Spot/copycenter-gallery/2027-01-16
-LOCATION:COPYCENTER GALLERY （コピーセンターギャラリー）
-SUMMARY:鈴木創大 「flimsy spot　ペラい場所性について」
-UID:08145ed4-2169-4e18-b7b6-ecb7875d0c99@0814.org
-URL:https://www.tokyoartbeat.com/events/-/Sota-Suzuki-Flimsy-Spot/copycenter-gallery/2027-01-16
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261228
-DESCRIPTION:会場: 仲町の家\n\nhttps://www.tokyoartbeat.com/events/-/Mana-Oishi-Haruto-Kamijo-Ma-What-Lies-Between/nakacho-house/2026-12-12
-LOCATION:仲町の家
-SUMMARY:大石真愛 + 上條晴翔 「間、そこにあるもの」
-UID:43f2ed52-7434-438c-ac71-030677762b66@43f2.org
-URL:https://www.tokyoartbeat.com/events/-/Mana-Oishi-Haruto-Kamijo-Ma-What-Lies-Between/nakacho-house/2026-12-12
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270106
+DESCRIPTION:会場: Room_412\n\nhttps://www.tokyoartbeat.com/events/-/Whitney-George-After-Dark-Tokyo/5-FC5-DEBA/2027-01-02
+LOCATION:Room_412
+SUMMARY:ホイットニー・ジョージ 「AFTER DARK: Tokyo」
+UID:5e3895fe-1ba9-4b4c-a8be-303447f34172@5e38.org
+URL:https://www.tokyoartbeat.com/events/-/Whitney-George-After-Dark-Tokyo/5-FC5-DEBA/2027-01-02
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20270210
-DESCRIPTION:会場: Gallery & Bakery Tokyo 8分\n\nhttps://www.tokyoartbeat.com/events/-/Mai-Yoneyama-Raw/gallery-and-bakery-tokyo-8min/2026-12-05
-LOCATION:Gallery & Bakery Tokyo 8分
-SUMMARY:米山舞 「RAW」
-UID:913b9990-660d-4d2c-8079-9b5d0fa5153c@913b.org
-URL:https://www.tokyoartbeat.com/events/-/Mai-Yoneyama-Raw/gallery-and-bakery-tokyo-8min/2026-12-05
+DTEND;VALUE=DATE:20270112
+DESCRIPTION:会場: Cyg art gallery（シグアートギャラリー）\n\nhttps://www.tokyoartbeat.com/events/-/Northern-Cross/cyg-art-gallery/2026-12-05
+LOCATION:Cyg art gallery（シグアートギャラリー）
+SUMMARY:「Cyg15周年企画展 北の十字星」
+UID:00723fef-3768-4004-93ec-2ebf74e40d62@0072.org
+URL:https://www.tokyoartbeat.com/events/-/Northern-Cross/cyg-art-gallery/2026-12-05
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270315
-DESCRIPTION:会場: 藤沢市アートスペース\n\nhttps://www.tokyoartbeat.com/events/-/Artists-in-FAS-2026/255-D0719/2027-01-09
-LOCATION:藤沢市アートスペース
-SUMMARY:「Artists in FAS 2026」
-UID:929c3c89-5850-46fd-8fd9-468ff7ae50c6@929c.org
-URL:https://www.tokyoartbeat.com/events/-/Artists-in-FAS-2026/255-D0719/2027-01-09
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270315
-DESCRIPTION:会場: 高松市美術館\n\nhttps://www.tokyoartbeat.com/events/-/Takamatsu-Contemporary-Art-Annual-vol13-Error-Unexpected-Disharmony/5-AC5-F3-C6/2027-01-30
-LOCATION:高松市美術館
-SUMMARY:「高松コンテンポラリーアート・アニュアルvol.13　Error― 予定不調和」
-UID:4a9b8912-d65f-4123-af74-5294bbde5f71@4a9b.org
-URL:https://www.tokyoartbeat.com/events/-/Takamatsu-Contemporary-Art-Annual-vol13-Error-Unexpected-Disharmony/5-AC5-F3-C6/2027-01-30
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20270118
-DESCRIPTION:会場: パルムイベントスペース（明和電機ナンセンスファクトリーin武蔵小山）\n\nhttps://www.tokyoartbeat.com/events/-/Maywa-Denki-Machines-Made-to-Order/Palm-Event-Space-Maywa-Denki-Nonsense-Factory-in-Musashikoyama/2026-11-22
-LOCATION:パルムイベントスペース（明和電機ナンセンスファクトリーin武蔵小山）
-SUMMARY:「明和電機 受注で作った機械たち展」
-UID:32acc800-fb54-4f01-9a7c-01929d70094f@32ac.org
-URL:https://www.tokyoartbeat.com/events/-/Maywa-Denki-Machines-Made-to-Order/Palm-Event-Space-Maywa-Denki-Nonsense-Factory-in-Musashikoyama/2026-11-22
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270119
-DTEND;VALUE=DATE:20270323
-DESCRIPTION:会場: WHAT MUSEUM\n\nhttps://www.tokyoartbeat.com/events/-/We-Are-The-House-Tomoko-Mukaiyama-Fuyuhiko-Takata/37-F34-B73/2027-01-19
-LOCATION:WHAT MUSEUM
-SUMMARY:「WE ARE THE HOUSE―向井山朋子＋高田冬彦（居候）」
-UID:edb819e2-2fe6-4c41-9133-1c416796fc23@edb8.org
-URL:https://www.tokyoartbeat.com/events/-/We-Are-The-House-Tomoko-Mukaiyama-Fuyuhiko-Takata/37-F34-B73/2027-01-19
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20270309
-DESCRIPTION:会場: 森の中の家 安野光雅館\n\nhttps://www.tokyoartbeat.com/events/-/The-39th-Mitsumasa-Anno-Exhibition/mitsumasa-anno-art-museum/2026-12-09
-LOCATION:森の中の家 安野光雅館
-SUMMARY:「第39回　安野光雅生誕100年『赤毛のアン』『あしながおじさん』『京都御苑の花』ほか安野光雅の世界」
-UID:b517428d-4c8d-4ae8-995d-72521ed74bce@b517.org
-URL:https://www.tokyoartbeat.com/events/-/The-39th-Mitsumasa-Anno-Exhibition/mitsumasa-anno-art-museum/2026-12-09
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270219
-DESCRIPTION:会場: ISSEY MIYAKE KYOTO | KURA\n\nhttps://www.tokyoartbeat.com/events/-/Within-and-Without-Ma/issey-miyake-kyoto-or-kura/2027-01-05
-LOCATION:ISSEY MIYAKE KYOTO | KURA
-SUMMARY:「間のあたり」
-UID:7ce501df-fcab-4b2e-87b0-a270706245a4@7ce5.org
-URL:https://www.tokyoartbeat.com/events/-/Within-and-Without-Ma/issey-miyake-kyoto-or-kura/2027-01-05
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270215
-DESCRIPTION:会場: 京都精華大学\n\nhttps://www.tokyoartbeat.com/events/-/Kyoto-Seika-University-Graduation-Exhibition-2027/kyoto-seika-university/2027-02-10
-LOCATION:京都精華大学
-SUMMARY:「京都精華大学展2027 ―卒業・修了発表展―」
-UID:3a6105cf-8ac0-4229-897f-54b8e6c5200e@3a61.org
-URL:https://www.tokyoartbeat.com/events/-/Kyoto-Seika-University-Graduation-Exhibition-2027/kyoto-seika-university/2027-02-10
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261228
-DESCRIPTION:会場: PARALLEL CROSS GALLERY\n\nhttps://www.tokyoartbeat.com/events/-/Shiroyama-Shiroco-Jokei-Blue/parallel-cross-gallery/2026-12-16
-LOCATION:PARALLEL CROSS GALLERY
-SUMMARY:白山（shiroco） 「情景　Blue」
-UID:ec366d4f-5405-4153-aea5-a21d4bc6226e@ec36.org
-URL:https://www.tokyoartbeat.com/events/-/Shiroyama-Shiroco-Jokei-Blue/parallel-cross-gallery/2026-12-16
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261003
-DTEND;VALUE=DATE:20270323
-DESCRIPTION:会場: 高知県立牧野植物園\n\nhttps://www.tokyoartbeat.com/events/-/Yukiko-Iwatani-Encountering-Plants/The-Kochi-Prefectural-Makino-Botanical-Garden/2026-10-03
-LOCATION:高知県立牧野植物園
-SUMMARY:岩谷雪子 「草木と出会う−Encountering Plants」
-UID:656a6682-bea4-4e5a-957f-8467cf52b3bb@656a.org
-URL:https://www.tokyoartbeat.com/events/-/Yukiko-Iwatani-Encountering-Plants/The-Kochi-Prefectural-Makino-Botanical-Garden/2026-10-03
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20271016
-DTEND;VALUE=DATE:20280131
-DESCRIPTION:会場: アーティゾン美術館\n\nhttps://www.tokyoartbeat.com/events/-/New-Objectivity-Art-Scene-of-1960-1970/FA482-B8-B/2027-10-16
-LOCATION:アーティゾン美術館
-SUMMARY:「New Objectivity —1960–70年代のアートシーン」
-UID:998b789c-16ac-45f9-b5d7-54ae30c51f6b@998b.org
-URL:https://www.tokyoartbeat.com/events/-/New-Objectivity-Art-Scene-of-1960-1970/FA482-B8-B/2027-10-16
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270127
-DESCRIPTION:会場: CHODEMI （朝鮮大学校美術科）\n\nhttps://www.tokyoartbeat.com/events/-/DeclareInstall/F428-ECD1/2027-01-20
-LOCATION:CHODEMI （朝鮮大学校美術科）
-SUMMARY:「ディクレア/インストール」
-UID:ff6e3e46-2111-4e96-bc9a-32093b031d64@ff6e.org
-URL:https://www.tokyoartbeat.com/events/-/DeclareInstall/F428-ECD1/2027-01-20
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270118
-DESCRIPTION:会場: 伏見港「珊瑚庵」\n\nhttps://www.tokyoartbeat.com/events/-/Coral-Islands-Science-and-Art-Biennale-2026-27-Kyoto-Touring-Exhibition/fushimi-port-sangoan/2027-01-09
-LOCATION:伏見港「珊瑚庵」
-SUMMARY:「さんごの島科学芸術祭2026-27 京都巡回展」
-UID:0a55c820-92e7-43d4-aaea-2fcca0c698d8@0a55.org
-URL:https://www.tokyoartbeat.com/events/-/Coral-Islands-Science-and-Art-Biennale-2026-27-Kyoto-Touring-Exhibition/fushimi-port-sangoan/2027-01-09
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270215
-DESCRIPTION:会場: 21_21 DESIGN SIGHT\n\nhttps://www.tokyoartbeat.com/events/-/Absent-yet-Present/F994-A9-B7/2027-01-16
-LOCATION:21_21 DESIGN SIGHT
-SUMMARY:「Absent yet Present」
-UID:7cec967d-94f3-4f4e-8b3c-17952fc6a2b4@7cec.org
-URL:https://www.tokyoartbeat.com/events/-/Absent-yet-Present/F994-A9-B7/2027-01-16
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270427
-DTEND;VALUE=DATE:20271126
-DESCRIPTION:会場: ポーラ美術館\n\nhttps://www.tokyoartbeat.com/events/-/Hiraku-Project-Vol18-Shun-Owada/B4-BF1-F55/2027-04-27
-LOCATION:ポーラ美術館
-SUMMARY:「HIRAKU Project Vol.18 大和田俊」
-UID:28195f74-829d-4104-8e71-521a94d1bced@2819.org
-URL:https://www.tokyoartbeat.com/events/-/Hiraku-Project-Vol18-Shun-Owada/B4-BF1-F55/2027-04-27
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270201
-DESCRIPTION:会場: 7artscafe\n\nhttps://www.tokyoartbeat.com/events/-/Kohei-Takahashi-7artscafe-subdub/7-Artscafe/2027-01-07
-LOCATION:7artscafe
-SUMMARY:高橋航平 「7artscafe（sub/dub）」
-UID:c028d708-7179-44eb-a5dc-21ff8b6a47bf@c028.org
-URL:https://www.tokyoartbeat.com/events/-/Kohei-Takahashi-7artscafe-subdub/7-Artscafe/2027-01-07
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20270201
-DESCRIPTION:会場: MISAKO & ROSEN\n\nhttps://www.tokyoartbeat.com/events/-/Yuki-Okumura-Lofty-White-Playground/AA4-C0-E94/2026-12-20
-LOCATION:MISAKO & ROSEN
-SUMMARY:奥村雄樹「丈高く白い遊び場」
-UID:e2ec57e6-2311-4d68-8016-7a6e933a5a1c@e2ec.org
-URL:https://www.tokyoartbeat.com/events/-/Yuki-Okumura-Lofty-White-Playground/AA4-C0-E94/2026-12-20
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20270118
-DESCRIPTION:会場: Pocko Gallery Tokyo（ポコギャラリー東京）\n\nhttps://www.tokyoartbeat.com/events/-/Qianhui-Yu-Moonlight-Orbiter/pocko-gallery-tokyo/2026-12-04
-LOCATION:Pocko Gallery Tokyo（ポコギャラリー東京）
-SUMMARY:チエンフイ・ユー 「Moonlight Orbiter（ムーンライト・オービター）」
-UID:fea2be70-7cf2-4879-8fbd-5b2d93830529@fea2.org
-URL:https://www.tokyoartbeat.com/events/-/Qianhui-Yu-Moonlight-Orbiter/pocko-gallery-tokyo/2026-12-04
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270412
-DESCRIPTION:会場: 長野県立美術館\n\nhttps://www.tokyoartbeat.com/events/-/Art-Lab-2026-Part-4-Takayuki-Mitsushima/BE3-BE400/2027-01-23
-LOCATION:長野県立美術館
-SUMMARY:「アートラボ2026 第Ⅳ期 光島貴之 かたちと手ざわりで行ったり来たり」
-UID:b80a426c-b6b9-4029-a384-ebdf50d1644a@b80a.org
-URL:https://www.tokyoartbeat.com/events/-/Art-Lab-2026-Part-4-Takayuki-Mitsushima/BE3-BE400/2027-01-23
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270201
-DESCRIPTION:会場: スパイラル\n\nhttps://www.tokyoartbeat.com/events/-/Cookie-Cosmos-A-Body-of-Records-The-Texture-of-Communication/7-A6-A4-D90/2027-01-07
-LOCATION:スパイラル
-SUMMARY:「クッキー宇宙 – 記録のかたまり、つながりの手触り –」
-UID:682e15b7-18b3-4a12-acf3-4a08ade2d576@682e.org
-URL:https://www.tokyoartbeat.com/events/-/Cookie-Cosmos-A-Body-of-Records-The-Texture-of-Communication/7-A6-A4-D90/2027-01-07
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20270222
-DESCRIPTION:会場: BnA Alter Museum\n\nhttps://www.tokyoartbeat.com/events/-/Mon-Koutaro-Ooyama-Mandala-ish-Studies-in-Moving-Zen/bna-alter-museum/2026-12-19
-LOCATION:BnA Alter Museum
-SUMMARY:Mon Koutaro Ooyama 「マンダラ的な。| Mandala-ish. / Studies in Moving Zen.」
-UID:a7c4e375-8035-43f0-88dc-b5b3b694e753@a7c4.org
-URL:https://www.tokyoartbeat.com/events/-/Mon-Koutaro-Ooyama-Mandala-ish-Studies-in-Moving-Zen/bna-alter-museum/2026-12-19
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261228
-DESCRIPTION:会場: Place M\n\nhttps://www.tokyoartbeat.com/events/-/Kohei-Maekawa-Risa-Uzuki-The-Peeled-House/B6-A6-C71-B/2026-12-21
-LOCATION:Place M
-SUMMARY:前川光平 + 卯月梨沙 「めくれた家 -The Peeled House-」
-UID:1e3eccb0-9960-410a-8923-41c54c68821c@1e3e.org
-URL:https://www.tokyoartbeat.com/events/-/Kohei-Maekawa-Risa-Uzuki-The-Peeled-House/B6-A6-C71-B/2026-12-21
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20270118
-DESCRIPTION:会場: ギャラリー ターンアラウンド\n\nhttps://www.tokyoartbeat.com/events/-/Fumiaki-Aono-Exhibition/F5-DD7-D7-E/2026-12-23
-LOCATION:ギャラリー ターンアラウンド
-SUMMARY:青野文昭 「それぞれの惑星とその住人達 － 2」
-UID:b9522fcd-cae6-4729-ba37-d6d6e1750b62@b952.org
-URL:https://www.tokyoartbeat.com/events/-/Fumiaki-Aono-Exhibition/F5-DD7-D7-E/2026-12-23
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20270131
+DESCRIPTION:会場: Satoko Oe Contemporary\n\nhttps://www.tokyoartbeat.com/events/-/Yoshinori-Niwa-Fabricated-Fait-Accompli/20-E29-B45/2026-11-24
+LOCATION:Satoko Oe Contemporary
+SUMMARY:丹羽良徳 「捏造的既成事実化」
+UID:58f57111-3094-4e9c-ba37-f0c0a2e5c8d8@58f5.org
+URL:https://www.tokyoartbeat.com/events/-/Yoshinori-Niwa-Fabricated-Fait-Accompli/20-E29-B45/2026-11-24
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270122
@@ -394,79 +34,8 @@ DTEND;VALUE=DATE:20270412
 DESCRIPTION:会場: 下瀬美術館\n\nhttps://www.tokyoartbeat.com/events/-/J-Young-Memory-and-Glimmer/simose-art-museum/2027-01-22
 LOCATION:下瀬美術館
 SUMMARY:J YOUNG 「記憶と微光」
-UID:83422866-06bb-4ce2-bea3-19eb0c7abb62@8342.org
+UID:b8f04475-83e2-4c6a-bdcd-cd3152f427d0@b8f0.org
 URL:https://www.tokyoartbeat.com/events/-/J-Young-Memory-and-Glimmer/simose-art-museum/2027-01-22
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270129
-DTEND;VALUE=DATE:20270405
-DESCRIPTION:会場: 愛知県美術館\n\nhttps://www.tokyoartbeat.com/events/-/Where-Do-We-Stand-Art-in-Our-Time/D06-CCC1-D/2027-01-29
-LOCATION:愛知県美術館
-SUMMARY:「セカイノコトワリ──私たちの時代の美術」
-UID:2ad103ac-f4c7-40a8-affb-2f5eaa9a4ef0@2ad1.org
-URL:https://www.tokyoartbeat.com/events/-/Where-Do-We-Stand-Art-in-Our-Time/D06-CCC1-D/2027-01-29
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20270329
-DESCRIPTION:会場: アートアジェンダ\n\nhttps://www.artagenda.jp/exhibition/detail/13062
-LOCATION:アートアジェンダ
-SUMMARY:1920-30 モダン楽譜イラストレーション　―音楽を表現する女性・東京・アールデコの美―
-UID:7623ae1b-410e-4aaf-84d7-b8ad1db9b3de@7623.org
-URL:https://www.artagenda.jp/exhibition/detail/13062
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270208
-DESCRIPTION:会場: 京都府京都文化博物館\n\nhttps://www.tokyoartbeat.com/events/-/Kyoto-Art-for-Tomorrow-2027/FFEE128-A/2027-01-23
-LOCATION:京都府京都文化博物館
-SUMMARY:「Kyoto Art for Tomorrow 2027 －京都府新鋭選抜展－」
-UID:a99c60fb-3f95-4add-86db-4b721a5eb2ae@a99c.org
-URL:https://www.tokyoartbeat.com/events/-/Kyoto-Art-for-Tomorrow-2027/FFEE128-A/2027-01-23
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270114
-DESCRIPTION:会場: Spotify O-EAST\n\nhttps://www.tokyoartbeat.com/events/-/Dark-Matter/spotify-o-east/2027-01-14
-LOCATION:Spotify O-EAST
-SUMMARY:「DARK MATTER」
-UID:c03b1e2a-22cc-46e8-9ecc-138ccf6a3f3a@c03b.org
-URL:https://www.tokyoartbeat.com/events/-/Dark-Matter/spotify-o-east/2027-01-14
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270119
-DESCRIPTION:会場: 美学校スタジオ\n\nhttps://www.tokyoartbeat.com/events/-/Fumika-Nagano-Bring-Your-Own-Sunshine/bigakko-studio/2027-01-15
-LOCATION:美学校スタジオ
-SUMMARY:永野史佳 「晴れは各自で」
-UID:baad4d40-9923-4ce9-b617-106f5bffbd03@baad.org
-URL:https://www.tokyoartbeat.com/events/-/Fumika-Nagano-Bring-Your-Own-Sunshine/bigakko-studio/2027-01-15
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270118
-DESCRIPTION:会場: Gallery NOOOG（ギャラリーノーグ）\n\nhttps://www.tokyoartbeat.com/events/-/Mana-Yamane-A-Townscape-of-Ceramic-Towers/gallery-nooog/2027-01-09
-LOCATION:Gallery NOOOG（ギャラリーノーグ）
-SUMMARY:山根真奈 「陶の塔の街の風景」
-UID:3655267a-c227-461e-b556-28a0e165601b@3655.org
-URL:https://www.tokyoartbeat.com/events/-/Mana-Yamane-A-Townscape-of-Ceramic-Towers/gallery-nooog/2027-01-09
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20270329
-DESCRIPTION:会場: 竹久夢二美術館\n\nhttps://www.tokyoartbeat.com/events/-/1920s30s-Modern-Sheet-Music-Art-Women-Tokyo-and-Art-Deco/4002-E2-B3/2026-12-26
-LOCATION:竹久夢二美術館
-SUMMARY:「1920-30 モダン楽譜イラストレーション ―音楽を表現する女性・東京・アールデコの美―」
-UID:4268cf92-6c91-4b45-85d3-4bf19dbc3d96@4268.org
-URL:https://www.tokyoartbeat.com/events/-/1920s30s-Modern-Sheet-Music-Art-Women-Tokyo-and-Art-Deco/4002-E2-B3/2026-12-26
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261228
-DESCRIPTION:会場: JITSUZAISEI\n\nhttps://www.tokyoartbeat.com/events/-/Smiling4rainbow-Want-to-be-a-Machine/jitsuzaisei/2026-12-12
-LOCATION:JITSUZAISEI
-SUMMARY:笑うが虹へ 「WANT TO BE A MACHINE?」
-UID:a221c060-b0d8-4bee-8d58-d76b7bef156e@a221.org
-URL:https://www.tokyoartbeat.com/events/-/Smiling4rainbow-Want-to-be-a-Machine/jitsuzaisei/2026-12-12
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270109
@@ -474,278 +43,26 @@ DTEND;VALUE=DATE:20270323
 DESCRIPTION:会場: たましん美術館\n\nhttps://www.tokyoartbeat.com/events/-/On-Being-Three-Artists-in-Tama-II-Saeko-KuwanaYukie-SatohToshikazu-Masukawa/806-A89-FE/2027-01-09
 LOCATION:たましん美術館
 SUMMARY:「存在を問う―多摩の美術家3人展Ⅱ　桑名紗衣子／佐藤幸恵／増川寿一」
-UID:705e0212-137e-4f1a-b44a-b319dd4a9620@705e.org
+UID:05a1f83a-66e9-4a6e-9c3d-b1dc59919e9b@05a1.org
 URL:https://www.tokyoartbeat.com/events/-/On-Being-Three-Artists-in-Tama-II-Saeko-KuwanaYukie-SatohToshikazu-Masukawa/806-A89-FE/2027-01-09
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20270301
-DESCRIPTION:会場: 埼玉県立近代美術館\n\nhttps://www.tokyoartbeat.com/events/-/MOMAS-Collection/25-A28-FDD/2026-12-05
-LOCATION:埼玉県立近代美術館
-SUMMARY:「MOMASコレクション モネ没後100年によせて －光を描く/ 雪月風花を愛でる ―大熊家コレクションから」
-UID:10a3606e-f82e-4a87-872f-3c2cd1e79680@10a3.org
-URL:https://www.tokyoartbeat.com/events/-/MOMAS-Collection/25-A28-FDD/2026-12-05
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261031
-DTEND;VALUE=DATE:21000129
-DESCRIPTION:会場: SKAC（SKWAT KAMEARI ART CENTRE）\n\nhttps://www.tokyoartbeat.com/events/-/Takuro-Tamayama-Static-Lights-Alignment/098-E012-E/2026-10-31
-LOCATION:SKAC（SKWAT KAMEARI ART CENTRE）
-SUMMARY:玉山拓郎 「Static Lights: Alignment」
-UID:a8d7e853-74aa-4826-8309-74b91eb48171@a8d7.org
-URL:https://www.tokyoartbeat.com/events/-/Takuro-Tamayama-Static-Lights-Alignment/098-E012-E/2026-10-31
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20270118
-DESCRIPTION:会場: シビック・クリエイティブ・ベース東京（CCBT）\n\nhttps://www.tokyoartbeat.com/events/-/Daily-Tous-Les-Jours-CCBT-Enchanted-Moments-as-Resistance/civic-creative-base-tokyo-ccbt/2026-11-14
-LOCATION:シビック・クリエイティブ・ベース東京（CCBT）
-SUMMARY:「Daily tous les jours × CCBT Enchanted Moments as Resistance —その上で踊る」
-UID:4de357a8-b60c-4e4a-a3f6-1e79d706839a@4de3.org
-URL:https://www.tokyoartbeat.com/events/-/Daily-Tous-Les-Jours-CCBT-Enchanted-Moments-as-Resistance/civic-creative-base-tokyo-ccbt/2026-11-14
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20270110
-DESCRIPTION:会場: Take Ninagawa\n\nhttps://www.tokyoartbeat.com/events/-/Koji-Kamoji-Everyday-Life/FA8-AE572/2026-11-04
-LOCATION:Take Ninagawa
-SUMMARY:鴨治晃次 「Everyday Life」
-UID:c1eea759-d401-4358-a0e8-d8b6a5f941f5@c1ee.org
-URL:https://www.tokyoartbeat.com/events/-/Koji-Kamoji-Everyday-Life/FA8-AE572/2026-11-04
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270129
-DTEND;VALUE=DATE:20270308
-DESCRIPTION:会場: 別府市美術館\n\nhttps://www.tokyoartbeat.com/events/-/Gensen-Hook/Beppu-City-Art-Museum/2027-01-29
-LOCATION:別府市美術館
-SUMMARY:「GENSEN HOOK」
-UID:5dcaf512-99b5-41b6-ae20-8d17db77c1e9@5dca.org
-URL:https://www.tokyoartbeat.com/events/-/Gensen-Hook/Beppu-City-Art-Museum/2027-01-29
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20270301
-DESCRIPTION:会場: 山梨県立美術館\n\nhttps://www.tokyoartbeat.com/events/-/Curators-Eye-Takahisa-Furuya-Exhibition/E4-E9-D653/2026-12-08
-LOCATION:山梨県立美術館
-SUMMARY:「キュレーターズ・アイ 「古屋崇久展 工作放棄地」」
-UID:b5a492d7-345e-4a61-8b51-0bb11ac1db50@b5a4.org
-URL:https://www.tokyoartbeat.com/events/-/Curators-Eye-Takahisa-Furuya-Exhibition/E4-E9-D653/2026-12-08
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261230
-DESCRIPTION:会場: lulu HOSTEL & SPACE\n\nhttps://www.tokyoartbeat.com/events/-/Yuchi-Hsiao-Landscape-of-Duvet-Mountain/lulu-hostel-and-space/2026-12-06
-LOCATION:lulu HOSTEL & SPACE
-SUMMARY:蕭禹琦 「Landscape of Duvet Mountain」
-UID:2139c0e6-7d85-45af-b0ed-34775e59a7b3@2139.org
-URL:https://www.tokyoartbeat.com/events/-/Yuchi-Hsiao-Landscape-of-Duvet-Mountain/lulu-hostel-and-space/2026-12-06
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20270329
-DESCRIPTION:会場: NTTインターコミュニケーション・センター [ICC]\n\nhttps://www.ntticc.or.jp/ja/exhibitions/2026/5th-floor-lobby-from-dec-05-2026/
-LOCATION:東京都新宿区西新宿3-20-2 東京オペラシティタワー4F
-SUMMARY:5Fロビー 無料展示エリア
-UID:7833e3d7-8f78-450b-a7c6-fbd60c6ff8df@7833.org
-URL:https://www.ntticc.or.jp/ja/exhibitions/2026/5th-floor-lobby-from-dec-05-2026/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270429
-DTEND;VALUE=DATE:20270621
-DESCRIPTION:会場: 鳥取県立美術館\n\nhttps://www.tokyoartbeat.com/events/-/Yoichi-Ochiai-Exhibition/tottori-prefectural-museum-of-art/2027-04-29
-LOCATION:鳥取県立美術館
-SUMMARY:落合陽一 「ﾇﾙ葉集是何物耶：ぬるぬると とぎすりみがく いなばすな いやしけ吉事 万代の祈り」
-UID:6f6692cb-4b02-4cab-9f0d-3ec68196259d@6f66.org
-URL:https://www.tokyoartbeat.com/events/-/Yoichi-Ochiai-Exhibition/tottori-prefectural-museum-of-art/2027-04-29
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261107
-DTEND;VALUE=DATE:20270124
-DESCRIPTION:会場: YOD Gallery（天王洲）\n\nhttps://www.tokyoartbeat.com/events/-/Kouzo-Takeuchi-Grit/yod-gallery-tennozu/2026-11-07
-LOCATION:YOD Gallery（天王洲）
-SUMMARY:竹内紘三 「Grit」
-UID:1eb95296-d8f5-4bf4-a500-a634e5dea099@1eb9.org
-URL:https://www.tokyoartbeat.com/events/-/Kouzo-Takeuchi-Grit/yod-gallery-tennozu/2026-11-07
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261010
-DTEND;VALUE=DATE:20270125
-DESCRIPTION:会場: 本郷新記念札幌彫刻美術館\n\nhttps://www.tokyoartbeat.com/events/-/Tactile-Sensation-A-Window-Linking-Self-and-Outside-World/hongo-shin-memorial-museum-of-sculpture-sapporo/2026-10-10
-LOCATION:本郷新記念札幌彫刻美術館
-SUMMARY:「触覚的感覚―私と外をつなぐ窓」
-UID:cb187157-1a54-489c-b6fa-ee52ab221782@cb18.org
-URL:https://www.tokyoartbeat.com/events/-/Tactile-Sensation-A-Window-Linking-Self-and-Outside-World/hongo-shin-memorial-museum-of-sculpture-sapporo/2026-10-10
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20270202
-DESCRIPTION:会場: PARCO MUSEUM TOKYO\n\nhttps://www.tokyoartbeat.com/events/-/Queer-Art-Lessons/75584-A70/2026-12-25
-LOCATION:PARCO MUSEUM TOKYO
-SUMMARY:「Queer Art Lessons クィアな生とアートの星座」
-UID:5b9d85a2-d885-4778-ba71-1479e10fceed@5b9d.org
-URL:https://www.tokyoartbeat.com/events/-/Queer-Art-Lessons/75584-A70/2026-12-25
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270201
-DESCRIPTION:会場: gallery cobaco（ギャラリーコバコ）\n\nhttps://www.tokyoartbeat.com/events/-/Kanae-Ohgiwo-The-Smile-Journey-Project-Hello-Hello-AsakuraCobaco-Relocating-Smile/Gallery-Cobaco/2027-01-08
-LOCATION:gallery cobaco（ギャラリーコバコ）
-SUMMARY:オーギカナエ 「スマイルの旅プロジェクト　ハローハローASAKURA・ COBACO! スマイルのお引越し」
-UID:6c5ad158-e116-4604-bf40-9d637a80625a@6c5a.org
-URL:https://www.tokyoartbeat.com/events/-/Kanae-Ohgiwo-The-Smile-Journey-Project-Hello-Hello-AsakuraCobaco-Relocating-Smile/Gallery-Cobaco/2027-01-08
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20270121
-DESCRIPTION:会場: チェコセンター東京\n\nhttps://www.tokyoartbeat.com/events/-/Adam-Vit-Sofie-Tobiasova-Performance/55-A0-BC58/2026-12-10
-LOCATION:チェコセンター東京
-SUMMARY:アダム・ヴィート + ソフィエ・トビアーショヴァ 「Performance」
-UID:57d7348c-e97d-4707-b51f-c95e9dc3b41b@57d7.org
-URL:https://www.tokyoartbeat.com/events/-/Adam-Vit-Sofie-Tobiasova-Performance/55-A0-BC58/2026-12-10
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270124
-DESCRIPTION:会場: あをば荘\n\nhttps://www.tokyoartbeat.com/events/-/Tide-Pool-Club/87803-BFF/2027-01-16
-LOCATION:あをば荘
-SUMMARY:「TIDE POOL CLUB」
-UID:cd5f7b76-8a14-4de9-8ff0-d63c64a00253@cd5f.org
-URL:https://www.tokyoartbeat.com/events/-/Tide-Pool-Club/87803-BFF/2027-01-16
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20270329
-DESCRIPTION:会場: NTTインターコミュニケーション・センター [ICC]\n\nhttps://www.ntticc.or.jp/ja/exhibitions/2026/beyond-embodiment-from-dec-05-2026/
-LOCATION:東京都新宿区西新宿3-20-2 東京オペラシティタワー4F
-SUMMARY:リサーチ・コンプレックス NTT R＆D @ICC「身体性BEYOND」
-UID:efc1c28d-dfd6-4646-a818-29bcb914df16@efc1.org
-URL:https://www.ntticc.or.jp/ja/exhibitions/2026/beyond-embodiment-from-dec-05-2026/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270222
-DESCRIPTION:会場: NT加賀\n\nhttps://wiki.nicotech.jp/nico_tech/?NT%E5%8A%A0%E8%B3%802027
-LOCATION:NT加賀
-SUMMARY:NT加賀2027
-UID:eecba710-5b17-40b3-86cf-082fefbf7395@eecb.org
-URL:https://wiki.nicotech.jp/nico_tech/?NT%E5%8A%A0%E8%B3%802027
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270112
-DESCRIPTION:会場: 金沢市民芸術村\n\nhttps://www.tokyoartbeat.com/events/-/Eiya-Eiya-De-Lou-Lou-Lo/3-FCB6749/2027-01-08
-LOCATION:金沢市民芸術村
-SUMMARY:「営や営やで露う露うろ」
-UID:40603518-d2cb-4a76-8bf3-9462c81d1ca5@4060.org
-URL:https://www.tokyoartbeat.com/events/-/Eiya-Eiya-De-Lou-Lou-Lo/3-FCB6749/2027-01-08
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20270328
-DESCRIPTION:会場: 竹久夢二美術館\n\nhttps://bijutsutecho.com/exhibitions/19267
-LOCATION:竹久夢二美術館
-SUMMARY:1920-30 モダン楽譜イラストレーション　―音楽を表現する女性・東京・アールデコの美―
-UID:bd190058-01c4-46f5-8430-7b00b8193379@bd19.org
-URL:https://bijutsutecho.com/exhibitions/19267
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20270111
-DESCRIPTION:会場: 埼玉県立近代美術館\n\nhttps://www.tokyoartbeat.com/events/-/Invisible-Contour/25-A28-FDD/2026-12-23
-LOCATION:埼玉県立近代美術館
-SUMMARY:「アーティスト・イン・レジデンスさいたま 成果発表展 みえない輪郭 ｜ Invisible Contour」
-UID:3b6ae0d4-7ae4-40af-bb2d-e2c04632a943@3b6a.org
-URL:https://www.tokyoartbeat.com/events/-/Invisible-Contour/25-A28-FDD/2026-12-23
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270405
-DESCRIPTION:会場: 名古屋市美術館\n\nhttps://www.tokyoartbeat.com/events/-/Antonio-Fontanesi-Transcending-Landscape-A-European-Artist-at-the-Opening-of-Japan/0-FFD4-CE4/2027-02-06
-LOCATION:名古屋市美術館
-SUMMARY:「日本イタリア国交樹立160周年記念／フォンタネージ来日150周年記念　フォンタネージ －イタリアの光・心の風景」
-UID:0e44a902-716c-4ee2-91d8-0bb234060570@0e44.org
-URL:https://www.tokyoartbeat.com/events/-/Antonio-Fontanesi-Transcending-Landscape-A-European-Artist-at-the-Opening-of-Japan/0-FFD4-CE4/2027-02-06
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270323
-DESCRIPTION:会場: SKY GALLERY\n\nhttps://www.tokyoartbeat.com/events/-/Enrico-Isamu-Oyama-Resolution-in-the-Air/sky-gallery/2027-01-20
-LOCATION:SKY GALLERY
-SUMMARY:大山エンリコイサム 「Resolution in the Air　空の解像｜くうのかいぞう」
-UID:5b46c208-4b59-4be2-ba40-c003d52eb91e@5b46.org
-URL:https://www.tokyoartbeat.com/events/-/Enrico-Isamu-Oyama-Resolution-in-the-Air/sky-gallery/2027-01-20
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20270111
-DESCRIPTION:会場: セントラル画材\n\nhttps://www.tokyoartbeat.com/events/-/Haru-Otomi-Exhibition/Central-Gazai/2026-12-15
-LOCATION:セントラル画材
-SUMMARY:音海はる 「息遣い」
-UID:f961f646-bcd9-456e-910d-9c611f578c5c@f961.org
-URL:https://www.tokyoartbeat.com/events/-/Haru-Otomi-Exhibition/Central-Gazai/2026-12-15
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20270524
-DESCRIPTION:会場: 早稲田大学 国際文学館（村上春樹ライブラリー）\n\nhttps://www.tokyoartbeat.com/events/-/One-of-a-Kind-Editions-of-Haruki-Murakamis-What-I-Talk-About-When-I-Talk-About-Running/EC4-E249-E/2026-11-19
-LOCATION:早稲田大学 国際文学館（村上春樹ライブラリー）
-SUMMARY:「ものづくりが物語に生命を宿す 村上春樹『走ることについて語るときに僕の語ること』特装版の世界」
-UID:67edd67b-be42-4501-b0fd-08f2974c8df0@67ed.org
-URL:https://www.tokyoartbeat.com/events/-/One-of-a-Kind-Editions-of-Haruki-Murakamis-What-I-Talk-About-When-I-Talk-About-Running/EC4-E249-E/2026-11-19
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270111
-DESCRIPTION:会場: Artist Cafe Fukuoka\n\nhttps://www.tokyoartbeat.com/events/-/Yudai-Nakaya-One-is-many/artist-cafe-fukuoka/2027-01-06
-LOCATION:Artist Cafe Fukuoka
-SUMMARY:中谷優大 「One is many - ひとつは、いくつでもある」
-UID:ad03db3a-7737-446b-ab62-6db8db4a5cc3@ad03.org
-URL:https://www.tokyoartbeat.com/events/-/Yudai-Nakaya-One-is-many/artist-cafe-fukuoka/2027-01-06
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270125
-DESCRIPTION:会場: 東京藝術大学 上野キャンパス\n\nhttps://www.tokyoartbeat.com/events/-/Tokyo-University-of-the-Arts-Graduate-School-of-Film-and-New-Media-Game-Course-Masters-Program-Completion-Works-Exhibition-Department-of-Games-and-Interactive-Arts-First-Year-Masters-Student-Works-Presentation-Sprout/B60-BDF95/2027-01-22
-LOCATION:東京藝術大学 上野キャンパス
-SUMMARY:「東京藝術大学大学院映像研究科 ゲームコース 修士課程修了制作展｜ゲーム・インタラクティブアート専攻 修士一年次成果発表『SPROUT』」
-UID:978dc8a0-e471-44ae-bbd7-66f2483d3cfa@978d.org
-URL:https://www.tokyoartbeat.com/events/-/Tokyo-University-of-the-Arts-Graduate-School-of-Film-and-New-Media-Game-Course-Masters-Program-Completion-Works-Exhibition-Department-of-Games-and-Interactive-Arts-First-Year-Masters-Student-Works-Presentation-Sprout/B60-BDF95/2027-01-22
+DESCRIPTION:会場: 元映画館\n\nhttps://www.tokyoartbeat.com/events/-/Noema-NoesisMembrane/5-CA747-D2/2027-01-16
+LOCATION:元映画館
+SUMMARY:「NOEMA / NOESIS: Membrane」
+UID:a46bc852-0d88-4453-804b-f257dc6150ac@a46b.org
+URL:https://www.tokyoartbeat.com/events/-/Noema-NoesisMembrane/5-CA747-D2/2027-01-16
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20270831
-DESCRIPTION:会場: 角川武蔵野ミュージアム\n\nhttps://www.tokyoartbeat.com/events/-/Van-Gogh-Passion-of-Sunflowers-The-Story-of-My-Brother-and-Me/895-CD5-AD/2026-12-19
-LOCATION:角川武蔵野ミュージアム
-SUMMARY:「ファン・ゴッホ　ひまわりの情熱　ー 兄と僕と《ひまわり》の物語 ー」
-UID:5b44d7e9-8a49-4c65-9eec-41b05e97caab@5b44.org
-URL:https://www.tokyoartbeat.com/events/-/Van-Gogh-Passion-of-Sunflowers-The-Story-of-My-Brother-and-Me/895-CD5-AD/2026-12-19
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20270308
-DESCRIPTION:会場: NTTインターコミュニケーション・センター [ICC]\n\nhttps://www.tokyoartbeat.com/events/-/Who-Decides-What-This-Body-Is/08-BF3-F48/2026-12-05
-LOCATION:NTTインターコミュニケーション・センター [ICC]
-SUMMARY:「わたしの身体はだれのもの？」
-UID:e5107a94-5dd0-4e8c-a2b2-d4a998aff49b@e510.org
-URL:https://www.tokyoartbeat.com/events/-/Who-Decides-What-This-Body-Is/08-BF3-F48/2026-12-05
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20270125
-DESCRIPTION:会場: 田辺市立美術館\n\nhttps://www.tokyoartbeat.com/events/-/Contemporary-Painting-from-the-Collection-From-Flat-to-Three-Dimensional/tanabe-city-museum-of-art/2026-12-05
-LOCATION:田辺市立美術館
-SUMMARY:「現代絵画コレクション展 平面から立体へ」
-UID:c684f747-e378-4aa9-825d-333d61c6687b@c684.org
-URL:https://www.tokyoartbeat.com/events/-/Contemporary-Painting-from-the-Collection-From-Flat-to-Three-Dimensional/tanabe-city-museum-of-art/2026-12-05
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261228
-DESCRIPTION:会場: 横浜市民ギャラリーあざみ野\n\nhttps://www.tokyoartbeat.com/events/-/Fair-is-Foul-and-Foul-is-Fair/1-D6-D7375/2026-12-23
-LOCATION:横浜市民ギャラリーあざみ野
-SUMMARY:「女子美術大学大学院 冨安ゼミ展 fair is foul\, and foul is fair」
-UID:5efda79c-615f-427f-9cbd-6dbcd451dba3@5efd.org
-URL:https://www.tokyoartbeat.com/events/-/Fair-is-Foul-and-Foul-is-Fair/1-D6-D7375/2026-12-23
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20270215
+DESCRIPTION:会場: Sculpture Center Tokyo\n\nhttps://www.tokyoartbeat.com/events/-/When-Water-Falls-Up/sculpture-center-tokyo/2026-12-04
+LOCATION:Sculpture Center Tokyo
+SUMMARY:「When Water Falls Up」
+UID:bddbcff8-876e-44a5-a9ab-f1d73cefdb29@bddb.org
+URL:https://www.tokyoartbeat.com/events/-/When-Water-Falls-Up/sculpture-center-tokyo/2026-12-04
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270109
@@ -753,26 +70,89 @@ DTEND;VALUE=DATE:20270215
 DESCRIPTION:会場: Up & Coming\n\nhttps://www.tokyoartbeat.com/events/-/The-Threads-of-Everyday-Life/FC0040-F7/2027-01-09
 LOCATION:Up & Coming
 SUMMARY:「結び目のしつらえ」
-UID:15b2d5cb-dd3c-4104-a595-ba1fcfc78084@15b2.org
+UID:89416594-5b64-4331-94e0-42234dd362f6@8941.org
 URL:https://www.tokyoartbeat.com/events/-/The-Threads-of-Everyday-Life/FC0040-F7/2027-01-09
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270308
-DESCRIPTION:会場: 金津創作の森美術館\n\nhttps://www.tokyoartbeat.com/events/-/Akari-Image-Light-in-Nature/kanaz-forest-of-creation/2027-01-16
-LOCATION:金津創作の森美術館
-SUMMARY:「akari image　- あかり‘と’ 光の森 LIGHT IN NATURE」
-UID:5d8aca1e-9bbe-4870-bc21-bfe56025d0ae@5d8a.org
-URL:https://www.tokyoartbeat.com/events/-/Akari-Image-Light-in-Nature/kanaz-forest-of-creation/2027-01-16
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261228
+DESCRIPTION:会場: PARALLEL CROSS GALLERY\n\nhttps://www.tokyoartbeat.com/events/-/Shiroyama-Shiroco-Jokei-Blue/parallel-cross-gallery/2026-12-16
+LOCATION:PARALLEL CROSS GALLERY
+SUMMARY:白山（shiroco） 「情景　Blue」
+UID:2b360dcd-f13f-4c8e-8d14-f5c9868c4ae1@2b36.org
+URL:https://www.tokyoartbeat.com/events/-/Shiroyama-Shiroco-Jokei-Blue/parallel-cross-gallery/2026-12-16
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20270114
-DESCRIPTION:会場: MoN Takanawa: The Museum of Narratives\n\nhttps://www.tokyoartbeat.com/events/-/Record-Jackets-Memories-of-Music-That-Shaped-an-Era/mon-takanawa-the-museum-of-narratives/2026-12-24
-LOCATION:MoN Takanawa: The Museum of Narratives
-SUMMARY:「レコード・ジャケット～時代を彩った音楽の記憶～」
-UID:e4a48382-01ee-4174-b1c6-6dcfeb60368f@e4a4.org
-URL:https://www.tokyoartbeat.com/events/-/Record-Jackets-Memories-of-Music-That-Shaped-an-Era/mon-takanawa-the-museum-of-narratives/2026-12-24
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20271126
+DESCRIPTION:会場: ポーラ美術館\n\nhttps://www.tokyoartbeat.com/events/-/Reflections-Views-of-the-World-from-Impressionism-to-Contemporary-Art/B4-BF1-F55/2027-04-27
+LOCATION:ポーラ美術館
+SUMMARY:「リフレクション—アートは世界を映しだす：印象派から現代美術」
+UID:db3918b6-de5d-4d6e-b68b-1e267947b8e4@db39.org
+URL:https://www.tokyoartbeat.com/events/-/Reflections-Views-of-the-World-from-Impressionism-to-Contemporary-Art/B4-BF1-F55/2027-04-27
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270125
+DESCRIPTION:会場: 駒場博物館\n\nhttps://www.tokyoartbeat.com/events/-/AI-for-All-Rethinking-Society-and-Art-from-Asia/843586-B6/2026-12-19
+LOCATION:駒場博物館
+SUMMARY:「AI for All　アジアから問い直す社会と芸術 展」
+UID:6302e9ce-1052-42d9-88be-e841ead3fee9@6302.org
+URL:https://www.tokyoartbeat.com/events/-/AI-for-All-Rethinking-Society-and-Art-from-Asia/843586-B6/2026-12-19
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270202
+DESCRIPTION:会場: PARCO MUSEUM TOKYO\n\nhttps://www.tokyoartbeat.com/events/-/Queer-Art-Lessons/75584-A70/2026-12-25
+LOCATION:PARCO MUSEUM TOKYO
+SUMMARY:「Queer Art Lessons クィアな生とアートの星座」
+UID:abf68988-53fb-4730-b8f9-9cf783feec1f@abf6.org
+URL:https://www.tokyoartbeat.com/events/-/Queer-Art-Lessons/75584-A70/2026-12-25
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20270323
+DESCRIPTION:会場: 高知県立牧野植物園\n\nhttps://www.tokyoartbeat.com/events/-/Yukiko-Iwatani-Encountering-Plants/The-Kochi-Prefectural-Makino-Botanical-Garden/2026-10-03
+LOCATION:高知県立牧野植物園
+SUMMARY:岩谷雪子 「草木と出会う−Encountering Plants」
+UID:0c2f44d6-7155-4634-ade9-b403eb32d9bf@0c2f.org
+URL:https://www.tokyoartbeat.com/events/-/Yukiko-Iwatani-Encountering-Plants/The-Kochi-Prefectural-Makino-Botanical-Garden/2026-10-03
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20270118
+DESCRIPTION:会場: ギャラリー ターンアラウンド\n\nhttps://www.tokyoartbeat.com/events/-/Fumiaki-Aono-Exhibition/F5-DD7-D7-E/2026-12-23
+LOCATION:ギャラリー ターンアラウンド
+SUMMARY:青野文昭 「それぞれの惑星とその住人達 － 2」
+UID:5e5b980f-f2a7-449f-b15a-77eaa8f4e6af@5e5b.org
+URL:https://www.tokyoartbeat.com/events/-/Fumiaki-Aono-Exhibition/F5-DD7-D7-E/2026-12-23
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270328
+DESCRIPTION:東京・上野の竹久夢二美術館で「1920-30 モダン楽譜イラストレーション ―音楽を表現する女性・東京・アールデコの美―」展が開催される。会期は12月26日〜2027年3月28日。 約100年前、音楽を楽しむための身近な存在であった楽譜は、その表紙を飾るイラストレーションが注目を集め、竹久夢二をはじめとする多くの図案家が視覚面から音楽を表現しようと試みた。\n\n会場: 竹久夢二美術館\n\nhttps://bijutsutecho.com/exhibitions/19267
+LOCATION:竹久夢二美術館
+SUMMARY:1920-30 モダン楽譜イラストレーション　―音楽を表現する女性・東京・アールデコの美―
+UID:6464c533-79f0-4eec-b367-a5b32f2010a8@6464.org
+URL:https://bijutsutecho.com/exhibitions/19267
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261228
+DESCRIPTION:会場: ギャラリイK\n\nhttps://www.tokyoartbeat.com/events/-/Kaoru-shibahara-The-Journey-of-Mario-Spencer-Captain-of-the-Rainbow-Squirrel/1-D5-C57-EB/2026-12-21
+LOCATION:ギャラリイK
+SUMMARY:柴原薫 「レインボー・スクワール号艦長・マリオ・スペンサーの旅路」
+UID:0dad9321-9d4a-4bf5-8961-874abb04e879@0dad.org
+URL:https://www.tokyoartbeat.com/events/-/Kaoru-shibahara-The-Journey-of-Mario-Spencer-Captain-of-the-Rainbow-Squirrel/1-D5-C57-EB/2026-12-21
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20270118
+DESCRIPTION:会場: KVS\n\nhttps://www.tokyoartbeat.com/events/-/Santiago-Sierra-5000-Flies/KVS/2026-11-04
+LOCATION:KVS
+SUMMARY:サンティアゴ・シエラ 「5\,000 Flies」
+UID:61bb2d6f-e386-47d8-a4a0-5f6bf81fa0fa@61bb.org
+URL:https://www.tokyoartbeat.com/events/-/Santiago-Sierra-5000-Flies/KVS/2026-11-04
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270619
@@ -780,17 +160,476 @@ DTEND;VALUE=DATE:20270921
 DESCRIPTION:会場: アーティゾン美術館\n\nhttps://www.tokyoartbeat.com/events/-/Japan-Pavilion-Exhibition-in-Tokyo-From-the-61st-International-Art-Exhibition-La-Biennale-di-Venezia-Ei-Arakawa-Nash-Grass-Babies-Moon-BabiesAs-a-discontinuous-unity/FA482-B8-B/2027-06-19
 LOCATION:アーティゾン美術館
 SUMMARY:「第61回ヴェネチア・ビエンナーレ国際美術展日本館展示帰国展　荒川ナッシュ医｜草の赤ちゃん、月の赤ちゃん / 不連続統一体のように」
-UID:61af9496-e884-4f8f-aa59-4bbbb760fe9a@61af.org
+UID:99d088c3-31b9-41b3-ba82-aa9d79774ef9@99d0.org
 URL:https://www.tokyoartbeat.com/events/-/Japan-Pavilion-Exhibition-in-Tokyo-From-the-61st-International-Art-Exhibition-La-Biennale-di-Venezia-Ei-Arakawa-Nash-Grass-Babies-Moon-BabiesAs-a-discontinuous-unity/FA482-B8-B/2027-06-19
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270523
+DESCRIPTION:広島市現代美術館で「ソム・スパパリンヤ：ノンフィクション」が開催される。会期は2027年2月13日〜5月23日。本展は、タイを拠点に国際的に活動するアーティスト、ソム・スパパリンヤによる日本初の個展であり、20年以上におよぶ制作活動の軌跡を一望する機会となる。 スパパリンヤは1973年タイ・チェンマイ生まれ。\n\n会場: 広島市現代美術館\n\nhttps://bijutsutecho.com/exhibitions/19298
+LOCATION:広島市現代美術館
+SUMMARY:ソム・スパパリンヤ：ノンフィクション
+UID:5756b8bc-6ed1-409a-9756-b1d1a56a1b38@5756.org
+URL:https://bijutsutecho.com/exhibitions/19298
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270112
+DESCRIPTION:会場: 北千住BUoY\n\nhttps://www.tokyoartbeat.com/events/-/Compo/704-F9579/2027-01-07
+LOCATION:北千住BUoY
+SUMMARY:「根歩」
+UID:ac7dd17b-4708-49f3-9506-780e28f9349d@ac7d.org
+URL:https://www.tokyoartbeat.com/events/-/Compo/704-F9579/2027-01-07
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20270531
-DESCRIPTION:会場: 石本藤雄デザインミュージアム\n\nhttps://www.tokyoartbeat.com/events/-/Opening-Commemorative-Exhibition-The-Story-of-Fujiwo-Ishimoto-I-little-things-afoot/Fujiwo-Ishimoto-Design-Museum/2026-12-19
-LOCATION:石本藤雄デザインミュージアム
-SUMMARY:「開館記念展｜いしもとふじお物語 I　−あしもとへのまなざし−」
-UID:fc0939a0-665d-4863-bd02-5f99874f0379@fc09.org
-URL:https://www.tokyoartbeat.com/events/-/Opening-Commemorative-Exhibition-The-Story-of-Fujiwo-Ishimoto-I-little-things-afoot/Fujiwo-Ishimoto-Design-Museum/2026-12-19
+DTEND;VALUE=DATE:20270201
+DESCRIPTION:会場: The 5th Floor（花園アレイ）\n\nhttps://www.tokyoartbeat.com/events/-/Annual-Brake-2026/5-C2-E814-D/2026-12-19
+LOCATION:The 5th Floor（花園アレイ）
+SUMMARY:「ANNUAL BRAKE 2026」
+UID:08908311-201d-4f46-8c07-27c068be783e@0890.org
+URL:https://www.tokyoartbeat.com/events/-/Annual-Brake-2026/5-C2-E814-D/2026-12-19
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270130
+DESCRIPTION:会場: 女子美術大学 女子美アートミュージアム\n\nhttps://www.tokyoartbeat.com/events/-/2026-Joshibi-University-of-Art-and-Design-Junior-College-Division-Retired-Faculty-Memorial-Exhibition/BE25-E256/2027-01-07
+LOCATION:女子美術大学 女子美アートミュージアム
+SUMMARY:「2026年度女子美術大学・女子美術大学短期大学部退職教員記念展」
+UID:627ca37a-a94f-4e02-9ccf-2a10e0eb96ce@627c.org
+URL:https://www.tokyoartbeat.com/events/-/2026-Joshibi-University-of-Art-and-Design-Junior-College-Division-Retired-Faculty-Memorial-Exhibition/BE25-E256/2027-01-07
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270119
+DESCRIPTION:会場: 美学校スタジオ\n\nhttps://www.tokyoartbeat.com/events/-/Fumika-Nagano-Bring-Your-Own-Sunshine/bigakko-studio/2027-01-15
+LOCATION:美学校スタジオ
+SUMMARY:永野史佳 「晴れは各自で」
+UID:bf265ec2-a728-4763-aa85-66a42dbd16e1@bf26.org
+URL:https://www.tokyoartbeat.com/events/-/Fumika-Nagano-Bring-Your-Own-Sunshine/bigakko-studio/2027-01-15
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270222
+DESCRIPTION:会場: BnA Alter Museum\n\nhttps://www.tokyoartbeat.com/events/-/Mon-Koutaro-Ooyama-Mandala-ish-Studies-in-Moving-Zen/bna-alter-museum/2026-12-19
+LOCATION:BnA Alter Museum
+SUMMARY:Mon Koutaro Ooyama 「マンダラ的な。| Mandala-ish. / Studies in Moving Zen.」
+UID:e30350c1-b0a2-4c54-bb6b-ece2398e8fd3@e303.org
+URL:https://www.tokyoartbeat.com/events/-/Mon-Koutaro-Ooyama-Mandala-ish-Studies-in-Moving-Zen/bna-alter-museum/2026-12-19
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20270201
+DESCRIPTION:会場: DDD ART 苑・凪\n\nhttps://www.tokyoartbeat.com/events/-/Closing-Exhibition-Part2/ddd-art-sono-nagi/2026-12-12
+LOCATION:DDD ART 苑・凪
+SUMMARY:「Closing Exhibition Part2『企 -誰も知らない物語-』」
+UID:6a4582c6-b617-448f-9134-2dc7e3c18a7d@6a45.org
+URL:https://www.tokyoartbeat.com/events/-/Closing-Exhibition-Part2/ddd-art-sono-nagi/2026-12-12
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270118
+DESCRIPTION:会場: MoN Takanawa: The Museum of Narratives\n\nhttps://www.tokyoartbeat.com/events/-/Ryuichi-Sakamoto-Dialogue/mon-takanawa-the-museum-of-narratives/2026-12-24
+LOCATION:MoN Takanawa: The Museum of Narratives
+SUMMARY:「Ryuichi Sakamoto | Dialogue」
+UID:274d5443-5454-4185-93a2-15874f007515@274d.org
+URL:https://www.tokyoartbeat.com/events/-/Ryuichi-Sakamoto-Dialogue/mon-takanawa-the-museum-of-narratives/2026-12-24
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270323
+DESCRIPTION:会場: SKY GALLERY\n\nhttps://www.tokyoartbeat.com/events/-/Enrico-Isamu-Oyama-Resolution-in-the-Air/sky-gallery/2027-01-20
+LOCATION:SKY GALLERY
+SUMMARY:大山エンリコイサム 「Resolution in the Air　空の解像｜くうのかいぞう」
+UID:839d0784-ad36-4533-a269-b539480e1aab@839d.org
+URL:https://www.tokyoartbeat.com/events/-/Enrico-Isamu-Oyama-Resolution-in-the-Air/sky-gallery/2027-01-20
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270308
+DESCRIPTION:生物学的なカテゴリーや制度的な境界など，いくつものレイヤーを引き受ける，私たち自身が逃れることのできない身体．本展で紹介する5人のアーティストの作品は，細胞培養と生殖，生の気配，精神のゆらぎやそ…\n\n会場: NTTインターコミュニケーション・センター [ICC]\n\nhttps://www.ntticc.or.jp/ja/exhibitions/2026/who-decides-what-this-body-is/
+LOCATION:東京都新宿区西新宿3-20-2 東京オペラシティタワー4F
+SUMMARY:わたしの身体はだれのもの？
+UID:c73b33d4-3206-43d9-8094-d02f15e9227c@c73b.org
+URL:https://www.ntticc.or.jp/ja/exhibitions/2026/who-decides-what-this-body-is/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20270118
+DESCRIPTION:会場: 淀屋橋見本帖\n\nhttps://www.tokyoartbeat.com/events/-/Junko-Tsuda-Designer-Project/yodoyabashi-mihoncho/2026-11-20
+LOCATION:淀屋橋見本帖
+SUMMARY:津田淳子 「DESIGNER × PROJECT ─デザインのひきだしと試行錯誤─」
+UID:cc0e56c0-8a41-4ae6-8fbe-21b317669fd4@cc0e.org
+URL:https://www.tokyoartbeat.com/events/-/Junko-Tsuda-Designer-Project/yodoyabashi-mihoncho/2026-11-20
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20270212
+DESCRIPTION:会場: 和歌山県立近代美術館\n\nhttps://www.tokyoartbeat.com/events/-/Takashi-Suzuki-Mono-No-Wokashi-All-Is-Not-As-It-Seems/637-D1207/2026-10-14
+LOCATION:和歌山県立近代美術館
+SUMMARY:鈴木崇 「もののをかし」
+UID:be417c91-c81e-484b-b602-8284eccd5496@be41.org
+URL:https://www.tokyoartbeat.com/events/-/Takashi-Suzuki-Mono-No-Wokashi-All-Is-Not-As-It-Seems/637-D1207/2026-10-14
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270405
+DESCRIPTION:会場: 愛知県美術館\n\nhttps://www.tokyoartbeat.com/events/-/Where-Do-We-Stand-Art-in-Our-Time/D06-CCC1-D/2027-01-29
+LOCATION:愛知県美術館
+SUMMARY:「セカイノコトワリ──私たちの時代の美術」
+UID:4b1473e2-5c7b-4ddb-83e8-98c513242775@4b14.org
+URL:https://www.tokyoartbeat.com/events/-/Where-Do-We-Stand-Art-in-Our-Time/D06-CCC1-D/2027-01-29
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270524
+DESCRIPTION:会場: 広島市現代美術館\n\nhttps://www.tokyoartbeat.com/events/-/Som-Supaparinya-Non-Fiction/8-BA9-D036/2027-02-13
+LOCATION:広島市現代美術館
+SUMMARY:「ソム・スパパリンヤ：ノンフィクション」
+UID:df3ea993-e09a-4895-bf0c-fc3e0954d873@df3e.org
+URL:https://www.tokyoartbeat.com/events/-/Som-Supaparinya-Non-Fiction/8-BA9-D036/2027-02-13
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20270322
+DESCRIPTION:会場: LGSA by EIOS（ラグサ バイ エイオス）\n\nhttps://www.tokyoartbeat.com/events/-/Chris-Mendoza-Indelible-Light-Mechanism/lgsa-by-eios/2026-11-12
+LOCATION:LGSA by EIOS（ラグサ バイ エイオス）
+SUMMARY:クリス・メンドーザ 「消えない光のメカニズム」
+UID:3194afdf-e0c2-42c5-928b-068f7324f857@3194.org
+URL:https://www.tokyoartbeat.com/events/-/Chris-Mendoza-Indelible-Light-Mechanism/lgsa-by-eios/2026-11-12
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20270118
+DESCRIPTION:会場: Pocko Gallery Tokyo（ポコギャラリー東京）\n\nhttps://www.tokyoartbeat.com/events/-/Qianhui-Yu-Moonlight-Orbiter/pocko-gallery-tokyo/2026-12-04
+LOCATION:Pocko Gallery Tokyo（ポコギャラリー東京）
+SUMMARY:チエンフイ・ユー 「Moonlight Orbiter（ムーンライト・オービター）」
+UID:081bbf55-5067-4936-9407-d6dc9d1bd0bb@081b.org
+URL:https://www.tokyoartbeat.com/events/-/Qianhui-Yu-Moonlight-Orbiter/pocko-gallery-tokyo/2026-12-04
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20270329
+DESCRIPTION:今から100年前、楽譜は音楽を楽しむための最も身近な存在でした。当時はその表紙を飾るイラストレーションが大きな注目を集め、竹久夢二をはじめとする多くの図案家が、視覚面から音楽を多彩に表現しようと絵筆をとりました。 特に大正末期から昭和初期にかけ、映画音楽、ジャズ、流行小唄はハーモニカで演奏するための楽譜が多数刊行され、時代を投影するモダンなデザインが花開きます。\n\n会場: アートアジェンダ\n\nhttps://www.artagenda.jp/exhibition/detail/13062
+LOCATION:アートアジェンダ
+SUMMARY:1920-30 モダン楽譜イラストレーション　―音楽を表現する女性・東京・アールデコの美―
+UID:e8062a9e-ede6-468d-9bb8-b4638f89ec7e@e806.org
+URL:https://www.artagenda.jp/exhibition/detail/13062
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20270201
+DESCRIPTION:会場: MISAKO & ROSEN\n\nhttps://www.tokyoartbeat.com/events/-/Yuki-Okumura-Lofty-White-Playground/AA4-C0-E94/2026-12-20
+LOCATION:MISAKO & ROSEN
+SUMMARY:奥村雄樹「丈高く白い遊び場」
+UID:23c71d78-b426-435f-8047-5d7fdce16e1c@23c7.org
+URL:https://www.tokyoartbeat.com/events/-/Yuki-Okumura-Lofty-White-Playground/AA4-C0-E94/2026-12-20
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270831
+DESCRIPTION:会場: 角川武蔵野ミュージアム\n\nhttps://www.tokyoartbeat.com/events/-/Van-Gogh-Passion-of-Sunflowers-The-Story-of-My-Brother-and-Me/895-CD5-AD/2026-12-19
+LOCATION:角川武蔵野ミュージアム
+SUMMARY:「ファン・ゴッホ　ひまわりの情熱　ー 兄と僕と《ひまわり》の物語 ー」
+UID:c243fad9-af42-4b7f-9b66-1e659abf85af@c243.org
+URL:https://www.tokyoartbeat.com/events/-/Van-Gogh-Passion-of-Sunflowers-The-Story-of-My-Brother-and-Me/895-CD5-AD/2026-12-19
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20270331
+DESCRIPTION:会場: STUDIO 伽藍裡 garali\n\nhttps://www.tokyoartbeat.com/events/-/Daiki-Toyama-Jiku/studio-garali/2026-11-20
+LOCATION:STUDIO 伽藍裡 garali
+SUMMARY:Daiki Toyama 「JIKU-心浴-」
+UID:3785625d-2ef5-47c2-aa4c-f9d63a0b45e2@3785.org
+URL:https://www.tokyoartbeat.com/events/-/Daiki-Toyama-Jiku/studio-garali/2026-11-20
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261228
+DESCRIPTION:会場: 横浜市民ギャラリーあざみ野\n\nhttps://www.tokyoartbeat.com/events/-/Fair-is-Foul-and-Foul-is-Fair/1-D6-D7375/2026-12-23
+LOCATION:横浜市民ギャラリーあざみ野
+SUMMARY:「女子美術大学大学院 冨安ゼミ展 fair is foul\, and foul is fair」
+UID:f22688f9-607e-41c9-b9ab-be384813d703@f226.org
+URL:https://www.tokyoartbeat.com/events/-/Fair-is-Foul-and-Foul-is-Fair/1-D6-D7375/2026-12-23
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20270131
+DESCRIPTION:会場: Gallery Momo Ryogoku\n\nhttps://www.tokyoartbeat.com/events/-/Chika-Osaka-Itadakimasu-Kakimasu-I-Eat-I-Draw-/4618-CE31/2026-12-12
+LOCATION:Gallery Momo Ryogoku
+SUMMARY:大坂秩加 「いただきます、描きます」
+UID:b3df919e-fc6a-4b5d-ad70-7528e69ee0b6@b3df.org
+URL:https://www.tokyoartbeat.com/events/-/Chika-Osaka-Itadakimasu-Kakimasu-I-Eat-I-Draw-/4618-CE31/2026-12-12
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+DESCRIPTION:会場: 東京藝術大学 上野キャンパス\n\nhttps://www.tokyoartbeat.com/events/-/Tokyo-University-of-the-Arts-Graduate-School-of-Film-and-New-Media-Game-Course-Masters-Program-Completion-Works-Exhibition-Department-of-Games-and-Interactive-Arts-First-Year-Masters-Student-Works-Presentation-Sprout/B60-BDF95/2027-01-22
+LOCATION:東京藝術大学 上野キャンパス
+SUMMARY:「東京藝術大学大学院映像研究科 ゲームコース 修士課程修了制作展｜ゲーム・インタラクティブアート専攻 修士一年次成果発表『SPROUT』」
+UID:491d00a1-f009-4f19-9ba6-f7bd4ed35e87@491d.org
+URL:https://www.tokyoartbeat.com/events/-/Tokyo-University-of-the-Arts-Graduate-School-of-Film-and-New-Media-Game-Course-Masters-Program-Completion-Works-Exhibition-Department-of-Games-and-Interactive-Arts-First-Year-Masters-Student-Works-Presentation-Sprout/B60-BDF95/2027-01-22
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261228
+DESCRIPTION:会場: 秋田県立美術館\n\nhttps://www.tokyoartbeat.com/events/-/Ana-DApuzzo-Another-Hand/1-CA3263-E/2026-12-16
+LOCATION:秋田県立美術館
+SUMMARY:アナ・ダプッツォ 「もう一つの手」
+UID:ea642f66-e694-4c3b-b5c4-c9d0896d18e3@ea64.org
+URL:https://www.tokyoartbeat.com/events/-/Ana-DApuzzo-Another-Hand/1-CA3263-E/2026-12-16
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270222
+DESCRIPTION:会場: NT加賀\n\nhttps://wiki.nicotech.jp/nico_tech/?NT%E5%8A%A0%E8%B3%802027
+LOCATION:NT加賀
+SUMMARY:NT加賀2027
+UID:e14130c7-2a52-46fa-8687-81e3b7147d8e@e141.org
+URL:https://wiki.nicotech.jp/nico_tech/?NT%E5%8A%A0%E8%B3%802027
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270329
+DESCRIPTION:会場: 堺 アルフォンス･ミュシャ館（堺市立文化館）\n\nhttps://www.tokyoartbeat.com/events/-/Mucha-Depicts-Light-and-Shadow/sakai-alphonse-mucha-museum-sakai-city-cultural-hall/2026-12-05
+LOCATION:堺 アルフォンス･ミュシャ館（堺市立文化館）
+SUMMARY:「ミュシャが描いた光と影」
+UID:44f4366c-b1b3-4c8b-93f0-3e50f1764ec4@44f4.org
+URL:https://www.tokyoartbeat.com/events/-/Mucha-Depicts-Light-and-Shadow/sakai-alphonse-mucha-museum-sakai-city-cultural-hall/2026-12-05
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20270124
+DESCRIPTION:東京都江戸東京博物館で、同館のリニューアル記念特別展「円山応挙 リアルの先へ 空間革命」が開催される。会期は11月28日〜2027年1月24日。 本展では、江戸時代の絵師・円山応挙（1733〜95）の画業の全貌に、初期から晩年まで120点を超える作品で迫る。 応挙は江戸時代後期に活躍した絵師で、円山派の祖。1733年に丹波国桑田郡穴太村（現京都府亀岡市）の農家の次男として生まれる。\n\n会場: 東京都江戸東京博物館\n\nhttps://bijutsutecho.com/exhibitions/19137
+LOCATION:東京都江戸東京博物館
+SUMMARY:円山応挙　リアルの先へ 空間革命
+UID:e623a146-514a-47cc-bb79-717f2ad8b090@e623.org
+URL:https://bijutsutecho.com/exhibitions/19137
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261228
+DESCRIPTION:会場: Art Center Ongoing\n\nhttps://www.tokyoartbeat.com/events/-/Tetsushi-Higashino-Calling-at-Fifty-Part-2-Ramen-Daisuke-Solo-Exhibition/685-EA742/2026-12-09
+LOCATION:Art Center Ongoing
+SUMMARY:東野哲史 「五十知命 その2 ラーメン大助個展」
+UID:8326bce0-8eec-48e1-aaf0-e43d84ccd150@8326.org
+URL:https://www.tokyoartbeat.com/events/-/Tetsushi-Higashino-Calling-at-Fifty-Part-2-Ramen-Daisuke-Solo-Exhibition/685-EA742/2026-12-09
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270124
+DESCRIPTION:会場: あをば荘\n\nhttps://www.tokyoartbeat.com/events/-/Tide-Pool-Club/87803-BFF/2027-01-16
+LOCATION:あをば荘
+SUMMARY:「TIDE POOL CLUB」
+UID:c2a33d34-4ab0-4d2b-9c45-e5e8ce0d22ed@c2a3.org
+URL:https://www.tokyoartbeat.com/events/-/Tide-Pool-Club/87803-BFF/2027-01-16
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270201
+DESCRIPTION:会場: gallery cobaco（ギャラリーコバコ）\n\nhttps://www.tokyoartbeat.com/events/-/Kanae-Ohgiwo-The-Smile-Journey-Project-Hello-Hello-AsakuraCobaco-Relocating-Smile/Gallery-Cobaco/2027-01-08
+LOCATION:gallery cobaco（ギャラリーコバコ）
+SUMMARY:オーギカナエ 「スマイルの旅プロジェクト　ハローハローASAKURA・ COBACO! スマイルのお引越し」
+UID:620c8386-9bb9-4be3-9a2d-2968f297c326@620c.org
+URL:https://www.tokyoartbeat.com/events/-/Kanae-Ohgiwo-The-Smile-Journey-Project-Hello-Hello-AsakuraCobaco-Relocating-Smile/Gallery-Cobaco/2027-01-08
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270118
+DESCRIPTION:会場: Gallery Conceal Shibuya\n\nhttps://www.tokyoartbeat.com/events/-/Takayuki-Yoshino-Beyond-the-Lines-Boundaries-of-Light/8-A47-C58-E/2027-01-09
+LOCATION:Gallery Conceal Shibuya
+SUMMARY:吉野孝行 「Beyond the Lines — 光の境界 —」
+UID:78866d49-2572-4881-b81e-7acd03fcfd0e@7886.org
+URL:https://www.tokyoartbeat.com/events/-/Takayuki-Yoshino-Beyond-the-Lines-Boundaries-of-Light/8-A47-C58-E/2027-01-09
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270301
+DESCRIPTION:会場: 山梨県立美術館\n\nhttps://www.tokyoartbeat.com/events/-/Curators-Eye-Takahisa-Furuya-Exhibition/E4-E9-D653/2026-12-08
+LOCATION:山梨県立美術館
+SUMMARY:「キュレーターズ・アイ 「古屋崇久展 工作放棄地」」
+UID:7afdd911-488b-4aa3-9d2d-661903601529@7afd.org
+URL:https://www.tokyoartbeat.com/events/-/Curators-Eye-Takahisa-Furuya-Exhibition/E4-E9-D653/2026-12-08
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270308
+DESCRIPTION:会場: NTTインターコミュニケーション・センター [ICC]\n\nhttps://www.tokyoartbeat.com/events/-/Who-Decides-What-This-Body-Is/08-BF3-F48/2026-12-05
+LOCATION:NTTインターコミュニケーション・センター [ICC]
+SUMMARY:「わたしの身体はだれのもの？」
+UID:f00bfaaa-f06c-4a97-96ca-5510b6e1437c@f00b.org
+URL:https://www.tokyoartbeat.com/events/-/Who-Decides-What-This-Body-Is/08-BF3-F48/2026-12-05
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:21000129
+DESCRIPTION:会場: SKAC（SKWAT KAMEARI ART CENTRE）\n\nhttps://www.tokyoartbeat.com/events/-/Takuro-Tamayama-Static-Lights-Alignment/098-E012-E/2026-10-31
+LOCATION:SKAC（SKWAT KAMEARI ART CENTRE）
+SUMMARY:玉山拓郎 「Static Lights: Alignment」
+UID:5599066c-1ef8-4949-981d-251e91e081f5@5599.org
+URL:https://www.tokyoartbeat.com/events/-/Takuro-Tamayama-Static-Lights-Alignment/098-E012-E/2026-10-31
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270202
+DESCRIPTION:会場: Amu\n\nhttps://www.tokyoartbeat.com/events/-/Art-Fair-Beppu-Spring-2027/Amu/2027-01-30
+LOCATION:Amu
+SUMMARY:「Art Fair Beppu Spring 2027」
+UID:9ad7fb80-234e-4090-8815-a2b478f6915b@9ad7.org
+URL:https://www.tokyoartbeat.com/events/-/Art-Fair-Beppu-Spring-2027/Amu/2027-01-30
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270405
+DESCRIPTION:会場: 名古屋市美術館\n\nhttps://www.tokyoartbeat.com/events/-/Antonio-Fontanesi-Transcending-Landscape-A-European-Artist-at-the-Opening-of-Japan/0-FFD4-CE4/2027-02-06
+LOCATION:名古屋市美術館
+SUMMARY:「日本イタリア国交樹立160周年記念／フォンタネージ来日150周年記念　フォンタネージ －イタリアの光・心の風景」
+UID:cd98e4a3-2aba-4e0b-b19b-0357164bf773@cd98.org
+URL:https://www.tokyoartbeat.com/events/-/Antonio-Fontanesi-Transcending-Landscape-A-European-Artist-at-the-Opening-of-Japan/0-FFD4-CE4/2027-02-06
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270125
+DESCRIPTION:会場: KYOK\n\nhttps://www.tokyoartbeat.com/events/-/Chihiro-Yamazaki-Permanent-Heating-System/kyok/2027-01-16
+LOCATION:KYOK
+SUMMARY:山﨑千尋 「PERMANENT HEATING SYSTEM」
+UID:00034751-9ee7-473d-b188-f962d945d392@0003.org
+URL:https://www.tokyoartbeat.com/events/-/Chihiro-Yamazaki-Permanent-Heating-System/kyok/2027-01-16
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270607
+DESCRIPTION:会場: 第一工業製薬株式会社 本店（旧本社ビル）\n\nhttps://www.tokyoartbeat.com/events/-/Rei-Harakami-Ambient-Kyoto/DKS-Co-Ltd-Registered-Head-Office-Former-Headquarters-Building/2027-03-05
+LOCATION:第一工業製薬株式会社 本店（旧本社ビル）
+SUMMARY:「rei harakami AMBIENT KYOTO」
+UID:d3cd16f3-35d0-4fed-8005-709100b56bf7@d3cd.org
+URL:https://www.tokyoartbeat.com/events/-/Rei-Harakami-Ambient-Kyoto/DKS-Co-Ltd-Registered-Head-Office-Former-Headquarters-Building/2027-03-05
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270117
+DESCRIPTION:会場: 京都精華大学ギャラリー Terra-S\n\nhttps://www.tokyoartbeat.com/events/-/The-Constitution-of-JAPAN-Students-2027/gallery-terra-s-at-kyoto-seika-university/2027-01-08
+LOCATION:京都精華大学ギャラリー Terra-S
+SUMMARY:「日本国憲法展 students 2027」
+UID:f0f78dc5-1275-4295-b802-5c375e0f11b0@f0f7.org
+URL:https://www.tokyoartbeat.com/events/-/The-Constitution-of-JAPAN-Students-2027/gallery-terra-s-at-kyoto-seika-university/2027-01-08
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270221
+DESCRIPTION:会場: gallery αM\n\nhttps://www.tokyoartbeat.com/events/-/Stop-Look-Back-Face-Forward-Vol-8-Yuki-Hayashi-Light-Place-Time-and-Touch/46-DB4-F93/2026-12-05
+LOCATION:gallery αM
+SUMMARY:「立ち止まり振り返る、そして前を向く vol. 8 林勇気｜光、場所、時間、それから手ざわり」
+UID:bbbd2362-7784-4a94-8f3b-73f7fb61b02e@bbbd.org
+URL:https://www.tokyoartbeat.com/events/-/Stop-Look-Back-Face-Forward-Vol-8-Yuki-Hayashi-Light-Place-Time-and-Touch/46-DB4-F93/2026-12-05
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270329
+DESCRIPTION:会場: GYRE GALLERY\n\nhttps://www.tokyoartbeat.com/events/-/Nanao-Kobayashi-Hole-Mechanism-of-Creation/886471-D5/2027-01-16
+LOCATION:GYRE GALLERY
+SUMMARY:小林七生 「HOLE: Mechanism of Creation　穴 - 創造の構造-」
+UID:563b3466-1218-4a43-914e-957691656b63@563b.org
+URL:https://www.tokyoartbeat.com/events/-/Nanao-Kobayashi-Hole-Mechanism-of-Creation/886471-D5/2027-01-16
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20270124
+DESCRIPTION:会場: YOD Gallery（天王洲）\n\nhttps://www.tokyoartbeat.com/events/-/Kouzo-Takeuchi-Grit/yod-gallery-tennozu/2026-11-07
+LOCATION:YOD Gallery（天王洲）
+SUMMARY:竹内紘三 「Grit」
+UID:6cabd7e7-6754-40e3-8df6-1d03c102104e@6cab.org
+URL:https://www.tokyoartbeat.com/events/-/Kouzo-Takeuchi-Grit/yod-gallery-tennozu/2026-11-07
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20270125
+DESCRIPTION:会場: space Un\n\nhttps://www.tokyoartbeat.com/events/-/Julianknxx-How-Much-Light-Must-I-Consume/space-un/2026-11-04
+LOCATION:space Un
+SUMMARY:ジュリアンノックス 「How Much Light Must I Consume?」
+UID:81ee7491-e282-48b1-85ad-e46f4715e84e@81ee.org
+URL:https://www.tokyoartbeat.com/events/-/Julianknxx-How-Much-Light-Must-I-Consume/space-un/2026-11-04
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20270125
+DESCRIPTION:会場: L-AIR Art Storage（エルエア アートストレージ）\n\nhttps://www.tokyoartbeat.com/events/-/2026-S4-Final-Exhibition-Miron-Rabetskii-Rebecca-Merlic/l-air-art-storage/2026-12-18
+LOCATION:L-AIR Art Storage（エルエア アートストレージ）
+SUMMARY:「2026 S4『FINAL EXHIBITION – Miron RABETSKII & Rebecca MERLIC –』」
+UID:2a72207b-f71f-420e-8e6a-2dc4a0bedf7e@2a72.org
+URL:https://www.tokyoartbeat.com/events/-/2026-S4-Final-Exhibition-Miron-Rabetskii-Rebecca-Merlic/l-air-art-storage/2026-12-18
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20270329
+DESCRIPTION:会場: 竹久夢二美術館\n\nhttps://www.tokyoartbeat.com/events/-/1920s30s-Modern-Sheet-Music-Art-Women-Tokyo-and-Art-Deco/4002-E2-B3/2026-12-26
+LOCATION:竹久夢二美術館
+SUMMARY:「1920-30 モダン楽譜イラストレーション ―音楽を表現する女性・東京・アールデコの美―」
+UID:aa142811-bcea-4f30-bf71-5fcd78ee7bf4@aa14.org
+URL:https://www.tokyoartbeat.com/events/-/1920s30s-Modern-Sheet-Music-Art-Women-Tokyo-and-Art-Deco/4002-E2-B3/2026-12-26
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261228
+DESCRIPTION:会場: Nowhere Hajinosato（ノーウェア土師ノ里）\n\nhttps://www.tokyoartbeat.com/events/-/Moeka-Shimoura-Visiting-Olga-and-Anna/Nowhere-Hajinosato/2026-12-09
+LOCATION:Nowhere Hajinosato（ノーウェア土師ノ里）
+SUMMARY:下浦萌香 「オリガさんとアンナさんを訪ねて」
+UID:ba410d3d-dec9-44c9-8736-d3504e4e2ad2@ba41.org
+URL:https://www.tokyoartbeat.com/events/-/Moeka-Shimoura-Visiting-Olga-and-Anna/Nowhere-Hajinosato/2026-12-09
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20270112
+DESCRIPTION:会場: COMMON BASE GALLERY\n\nhttps://www.tokyoartbeat.com/events/-/Shingo-Nakata-Seams-of-the-Unseen/common-base-gallery/2026-12-23
+LOCATION:COMMON BASE GALLERY
+SUMMARY:仲田慎吾 「Seams of the Unseen」
+UID:8828befc-6140-4954-bb36-6638b6598586@8828.org
+URL:https://www.tokyoartbeat.com/events/-/Shingo-Nakata-Seams-of-the-Unseen/common-base-gallery/2026-12-23
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270111
+DESCRIPTION:会場: Artist Cafe Fukuoka\n\nhttps://www.tokyoartbeat.com/events/-/Yudai-Nakaya-One-is-many/artist-cafe-fukuoka/2027-01-06
+LOCATION:Artist Cafe Fukuoka
+SUMMARY:中谷優大 「One is many - ひとつは、いくつでもある」
+UID:4f53e46e-3707-419d-84de-658decb28ab6@4f53.org
+URL:https://www.tokyoartbeat.com/events/-/Yudai-Nakaya-One-is-many/artist-cafe-fukuoka/2027-01-06
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261228
+DESCRIPTION:会場: FRINGE\n\nhttps://www.tokyoartbeat.com/events/-/Marie-Karasawa-Shiori-Nomura-Window-Across-the-Water/fringe/2026-12-09
+LOCATION:FRINGE
+SUMMARY:唐沢茉理絵 + 野村栞 「対岸の窓辺」
+UID:f92c789d-0494-420e-a206-af47b6427ffc@f92c.org
+URL:https://www.tokyoartbeat.com/events/-/Marie-Karasawa-Shiori-Nomura-Window-Across-the-Water/fringe/2026-12-09
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:21000129
+DESCRIPTION:会場: SKAC（SKWAT KAMEARI ART CENTRE）\n\nhttps://www.tokyoartbeat.com/events/-/Quarry-to-Hand/098-E012-E/2026-10-31
+LOCATION:SKAC（SKWAT KAMEARI ART CENTRE）
+SUMMARY:「QUARRY TO HAND」
+UID:347336c9-a966-448b-97ea-7ffb0d8b523d@3473.org
+URL:https://www.tokyoartbeat.com/events/-/Quarry-to-Hand/098-E012-E/2026-10-31
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261228
+DESCRIPTION:会場: YAU CENTER ぜにがめ\n\nhttps://www.tokyoartbeat.com/events/-/Presentation-Vol-2-What-I-Am-Becoming-What-I-Once-Was/yau-center-zenigame/2026-12-12
+LOCATION:YAU CENTER ぜにがめ
+SUMMARY:「Presentation Vol.2 『わたしになるもの、わたしだったもの』」
+UID:a6f64b98-b8d0-4634-a6bc-25a83b966925@a6f6.org
+URL:https://www.tokyoartbeat.com/events/-/Presentation-Vol-2-What-I-Am-Becoming-What-I-Once-Was/yau-center-zenigame/2026-12-12
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261228
+DESCRIPTION:会場: 元映画館\n\nhttps://www.tokyoartbeat.com/events/-/Contemplating-Chaos-Dream/5-CA747-D2/2026-12-11
+LOCATION:元映画館
+SUMMARY:「混沌熟視 （夢）」
+UID:25cb1c93-cecd-4eb1-94af-c757478b432f@25cb.org
+URL:https://www.tokyoartbeat.com/events/-/Contemplating-Chaos-Dream/5-CA747-D2/2026-12-11
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261125
@@ -798,7 +637,7 @@ DTEND;VALUE=DATE:20270117
 DESCRIPTION:会場: Gallery 地動説\n\nhttps://www.tokyoartbeat.com/events/-/Yoshirotten-Heliocentric-Light/gallery-heliocentral/2026-11-25
 LOCATION:Gallery 地動説
 SUMMARY:YOSHIROTTEN 「光の地動説」
-UID:2ec5f111-fdab-455e-8689-fb4281531f5f@2ec5.org
+UID:03bfeb16-4f07-460f-9b01-1e235a6aa1bd@03bf.org
 URL:https://www.tokyoartbeat.com/events/-/Yoshirotten-Heliocentric-Light/gallery-heliocentral/2026-11-25
 END:VEVENT
 BEGIN:VEVENT
@@ -807,142 +646,8 @@ DTEND;VALUE=DATE:20270517
 DESCRIPTION:会場: 東京都現代美術館\n\nhttps://www.tokyoartbeat.com/events/-/Spectrosynthesis-V-Which-Is-Why-We-Invent/4-A4-AABB8/2027-02-06
 LOCATION:東京都現代美術館
 SUMMARY:「サンプライド財団共催展　スペクトロシンセシスⅤ｜ならば、発明せよ」
-UID:89a80110-a69a-4f42-a0d4-66553998cda2@89a8.org
+UID:6c81e1bb-e03f-455d-bcdd-54e1ff6551f2@6c81.org
 URL:https://www.tokyoartbeat.com/events/-/Spectrosynthesis-V-Which-Is-Why-We-Invent/4-A4-AABB8/2027-02-06
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20270201
-DESCRIPTION:会場: ハイパーミュージアム飯能\n\nhttps://www.tokyoartbeat.com/events/-/Emi-Kusano-End-of-Nostalgia/hyper-museum-hanno/2026-11-14
-LOCATION:ハイパーミュージアム飯能
-SUMMARY:草野絵美 「エンド・オブ・ノスタルジア」
-UID:f3832869-e190-46f0-a168-8c4ad5580316@f383.org
-URL:https://www.tokyoartbeat.com/events/-/Emi-Kusano-End-of-Nostalgia/hyper-museum-hanno/2026-11-14
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261228
-DESCRIPTION:会場: Kusakabe Gallery\n\nhttps://www.tokyoartbeat.com/events/-/Ng-Kaho-Exhibition/kusakabe-gallery/2026-12-17
-LOCATION:Kusakabe Gallery
-SUMMARY:伍嘉浩 「光を通す、光を象る」
-UID:d019ef8a-e46a-45fe-b5b9-53aa15b1fd0d@d019.org
-URL:https://www.tokyoartbeat.com/events/-/Ng-Kaho-Exhibition/kusakabe-gallery/2026-12-17
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20270125
-DESCRIPTION:会場: アートギャラリーミヤウチ\n\nhttps://www.tokyoartbeat.com/events/-/Ryoko-Yashima-Pig-Elder-Marriage/art-gallery-miyauchi/2026-11-14
-LOCATION:アートギャラリーミヤウチ
-SUMMARY:八島良子 「豚と老人、結婚」
-UID:3fe8ae13-7ae9-4000-98e5-9cd8532c971f@3fe8.org
-URL:https://www.tokyoartbeat.com/events/-/Ryoko-Yashima-Pig-Elder-Marriage/art-gallery-miyauchi/2026-11-14
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20270330
-DESCRIPTION:会場: 大谷グランド・センター\n\nhttps://www.tokyoartbeat.com/events/-/Kazuki-Takakura-Dennoji-PlayPray/oya-grand-center/2026-11-21
-LOCATION:大谷グランド・センター
-SUMMARY:たかくらかずき 「電脳寺 PLAY＝PRAY」
-UID:ed9189c4-3b0b-4100-900d-533b7a029a02@ed91.org
-URL:https://www.tokyoartbeat.com/events/-/Kazuki-Takakura-Dennoji-PlayPray/oya-grand-center/2026-11-21
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261106
-DTEND;VALUE=DATE:20270321
-DESCRIPTION:会場: HOSOO GALLERY\n\nhttps://www.tokyoartbeat.com/events/-/Shinichiro-Yoshida-The-White-of-Consciousness/3-C499056/2026-11-06
-LOCATION:HOSOO GALLERY
-SUMMARY:吉田真一郎 「意識の白」
-UID:6ea7c011-28f1-4d38-92c8-7f1732cb82fe@6ea7.org
-URL:https://www.tokyoartbeat.com/events/-/Shinichiro-Yoshida-The-White-of-Consciousness/3-C499056/2026-11-06
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20270405
-DESCRIPTION:会場: 益子陶芸美術館 / 陶芸メッセ・益子\n\nhttps://www.tokyoartbeat.com/events/-/Jennifer-Lee-Shades-of-Earth/20-CF85-B6/2026-12-13
-LOCATION:益子陶芸美術館 / 陶芸メッセ・益子
-SUMMARY:「ジェニファー・リー　土の陰影」
-UID:dae191a2-6aab-416f-a6a4-c6c106b12220@dae1.org
-URL:https://www.tokyoartbeat.com/events/-/Jennifer-Lee-Shades-of-Earth/20-CF85-B6/2026-12-13
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270201
-DESCRIPTION:会場: 九州国立博物館\n\nhttps://www.tokyoartbeat.com/events/-/New-Year-Special-Display-Hatsune-Maki-e-Lacquer-Trousseau-National-Treasure-from-the-Tokugawa-Art-Museum/8-FED61-EB/2027-01-01
-LOCATION:九州国立博物館
-SUMMARY:「新春特別公開 徳川美術館所蔵 国宝 初音の調度」
-UID:c2efcdb3-6b03-4098-ae82-575c34038520@c2ef.org
-URL:https://www.tokyoartbeat.com/events/-/New-Year-Special-Display-Hatsune-Maki-e-Lacquer-Trousseau-National-Treasure-from-the-Tokugawa-Art-Museum/8-FED61-EB/2027-01-01
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20270110
-DESCRIPTION:会場: AKIINOUE\n\nhttps://www.tokyoartbeat.com/events/-/Matthias-Garcia-Garden-Alchemica/akiinoue/2026-11-21
-LOCATION:AKIINOUE
-SUMMARY:マティアス・ガルシア 「庭アルケミカ」
-UID:36dc2039-8df0-47c7-9d16-cdce4a943fd5@36dc.org
-URL:https://www.tokyoartbeat.com/events/-/Matthias-Garcia-Garden-Alchemica/akiinoue/2026-11-21
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261017
-DTEND;VALUE=DATE:20270201
-DESCRIPTION:会場: 千葉市美術館\n\nhttps://www.tokyoartbeat.com/events/-/Art-Lab-22-Satoru-Tamura-Adding-Up-to-One-Ton/B41-FF3-AF/2026-10-17
-LOCATION:千葉市美術館
-SUMMARY:「つくりかけラボ22 タムラサトル｜1トンになる」
-UID:eb365d3f-95d1-4110-8538-a92c08d2db80@eb36.org
-URL:https://www.tokyoartbeat.com/events/-/Art-Lab-22-Satoru-Tamura-Adding-Up-to-One-Ton/B41-FF3-AF/2026-10-17
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20270215
-DESCRIPTION:会場: 大垣市スイトピアセンター\n\nhttps://www.tokyoartbeat.com/events/-/Kosei-Komatsu-Light-and-Shadow-Mobiles-Installation-Overlapping-Becoming-Rain/ogaki-city-suitopia-center/2026-12-19
-LOCATION:大垣市スイトピアセンター
-SUMMARY:小松宏誠 「光と影のモビール 重なって雨になる」
-UID:1eb5c77a-cc3f-49d2-a914-31513ad59e7e@1eb5.org
-URL:https://www.tokyoartbeat.com/events/-/Kosei-Komatsu-Light-and-Shadow-Mobiles-Installation-Overlapping-Becoming-Rain/ogaki-city-suitopia-center/2026-12-19
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270329
-DESCRIPTION:会場: 神戸市立小磯記念美術館\n\nhttps://www.tokyoartbeat.com/events/-/Collection-Exhibition-Light-in-Interiors/kobe-city-koiso-memorial-museum-of-art/2027-01-09
-LOCATION:神戸市立小磯記念美術館
-SUMMARY:「コレクション企画展示『室内の光』」
-UID:df5992e1-3d38-4680-9b1f-090a378d2b06@df59.org
-URL:https://www.tokyoartbeat.com/events/-/Collection-Exhibition-Light-in-Interiors/kobe-city-koiso-memorial-museum-of-art/2027-01-09
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20270112
-DESCRIPTION:会場: COMMON BASE GALLERY\n\nhttps://www.tokyoartbeat.com/events/-/Shingo-Nakata-Seams-of-the-Unseen/common-base-gallery/2026-12-23
-LOCATION:COMMON BASE GALLERY
-SUMMARY:仲田慎吾 「Seams of the Unseen」
-UID:f48d04e6-e841-4dc7-a994-d4ca491b0326@f48d.org
-URL:https://www.tokyoartbeat.com/events/-/Shingo-Nakata-Seams-of-the-Unseen/common-base-gallery/2026-12-23
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270717
-DTEND;VALUE=DATE:20270830
-DESCRIPTION:会場: SOMPO美術館\n\nhttps://www.tokyoartbeat.com/events/-/Gateway-to-Tech-Art/9-FE5-F8-B4/2027-07-17
-LOCATION:SOMPO美術館
-SUMMARY:　「テクノロジー×アートの扉」
-UID:add74856-5bf9-4902-ae4b-f53ff680f7ec@add7.org
-URL:https://www.tokyoartbeat.com/events/-/Gateway-to-Tech-Art/9-FE5-F8-B4/2027-07-17
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20270118
-DESCRIPTION:会場: MoN Takanawa: The Museum of Narratives\n\nhttps://www.tokyoartbeat.com/events/-/Ryuichi-Sakamoto-Dialogue/mon-takanawa-the-museum-of-narratives/2026-12-24
-LOCATION:MoN Takanawa: The Museum of Narratives
-SUMMARY:「Ryuichi Sakamoto | Dialogue」
-UID:06c7e45d-7d96-4ac3-8285-f3ecd87b40dd@06c7.org
-URL:https://www.tokyoartbeat.com/events/-/Ryuichi-Sakamoto-Dialogue/mon-takanawa-the-museum-of-narratives/2026-12-24
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270912
-DESCRIPTION:会場: 2027VR学会\n\nhttps://wiki.nicotech.jp/nico_tech/?2027VR%E5%AD%A6%E4%BC%9A
-LOCATION:2027VR学会
-SUMMARY:2027VR学会
-UID:c57a17f4-dc06-4781-a609-c6c5db37eeba@c57a.org
-URL:https://wiki.nicotech.jp/nico_tech/?2027VR%E5%AD%A6%E4%BC%9A
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270214
@@ -950,250 +655,8 @@ DTEND;VALUE=DATE:20270323
 DESCRIPTION:会場: 美術館「えき」KYOTO\n\nhttps://www.tokyoartbeat.com/events/-/Eugene-Boudin-Exhibition/004-CF69-C/2027-02-14
 LOCATION:美術館「えき」KYOTO
 SUMMARY:「ウジェーヌ・ブーダン展 瞬間の美学、光の探求」
-UID:a4d57122-009b-4f7a-90bf-da816f50d209@a4d5.org
+UID:6e185379-1c32-460d-b2c4-ae573d266533@6e18.org
 URL:https://www.tokyoartbeat.com/events/-/Eugene-Boudin-Exhibition/004-CF69-C/2027-02-14
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261228
-DESCRIPTION:会場: FRINGE\n\nhttps://www.tokyoartbeat.com/events/-/Marie-Karasawa-Shiori-Nomura-Window-Across-the-Water/fringe/2026-12-09
-LOCATION:FRINGE
-SUMMARY:唐沢茉理絵 + 野村栞 「対岸の窓辺」
-UID:10ee6803-4522-45bc-9dc5-09da57fe22f9@10ee.org
-URL:https://www.tokyoartbeat.com/events/-/Marie-Karasawa-Shiori-Nomura-Window-Across-the-Water/fringe/2026-12-09
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270214
-DESCRIPTION:会場: Gallery Nomart（ギャラリーノマル）\n\nhttps://www.tokyoartbeat.com/events/-/Asako-Tanaka-Skyful/gallery-nomart/2027-01-16
-LOCATION:Gallery Nomart（ギャラリーノマル）
-SUMMARY:田中朝子 「skyful」
-UID:02a8c457-0faf-496e-95de-35d4e43f9a72@02a8.org
-URL:https://www.tokyoartbeat.com/events/-/Asako-Tanaka-Skyful/gallery-nomart/2027-01-16
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261228
-DESCRIPTION:会場: gallery Unfold\n\nhttps://www.tokyoartbeat.com/events/-/Katie-Strachan-Ya-Wen-Tang-Paper-Afterimage/gallery-unfold/2026-12-12
-LOCATION:gallery Unfold
-SUMMARY:ケイト・ストラカン + 湯雅雯 「紙、イメージの先に」
-UID:cabde1b7-ea0a-4ca6-a181-326b0a042699@cabd.org
-URL:https://www.tokyoartbeat.com/events/-/Katie-Strachan-Ya-Wen-Tang-Paper-Afterimage/gallery-unfold/2026-12-12
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270209
-DESCRIPTION:会場: 慶應義塾ミュージアム・コモンズ\n\nhttps://www.tokyoartbeat.com/events/-/Where-Sheep-Slumber/A76-D4-BB1/2027-01-09
-LOCATION:慶應義塾ミュージアム・コモンズ
-SUMMARY:「ひつじのまどろむ空き地」
-UID:f3bef51e-0dc9-4907-9ecf-88fbc17c882c@f3be.org
-URL:https://www.tokyoartbeat.com/events/-/Where-Sheep-Slumber/A76-D4-BB1/2027-01-09
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270206
-DESCRIPTION:会場: NT松戸\n\nhttps://wiki.nicotech.jp/nico_tech/?NT%E6%9D%BE%E6%88%B82027
-LOCATION:NT松戸
-SUMMARY:NT松戸2027
-UID:0ac4728a-6a34-4d33-9037-c5602632db99@0ac4.org
-URL:https://wiki.nicotech.jp/nico_tech/?NT%E6%9D%BE%E6%88%B82027
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270227
-DTEND;VALUE=DATE:20270531
-DESCRIPTION:会場: 豊田市美術館\n\nhttps://www.tokyoartbeat.com/events/-/Haru-to-Un-nun-Spring-Into-Vagueness/4152-D332/2027-02-27
-LOCATION:豊田市美術館
-SUMMARY:「春と云々」
-UID:25b927a2-8a28-4923-8b18-8ca115e24b82@25b9.org
-URL:https://www.tokyoartbeat.com/events/-/Haru-to-Un-nun-Spring-Into-Vagueness/4152-D332/2027-02-27
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261228
-DESCRIPTION:会場: Nowhere Hajinosato（ノーウェア土師ノ里）\n\nhttps://www.tokyoartbeat.com/events/-/Moeka-Shimoura-Visiting-Olga-and-Anna/Nowhere-Hajinosato/2026-12-09
-LOCATION:Nowhere Hajinosato（ノーウェア土師ノ里）
-SUMMARY:下浦萌香 「オリガさんとアンナさんを訪ねて」
-UID:f1692625-05e0-4047-9405-acd7b4264c91@f169.org
-URL:https://www.tokyoartbeat.com/events/-/Moeka-Shimoura-Visiting-Olga-and-Anna/Nowhere-Hajinosato/2026-12-09
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270125
-DESCRIPTION:会場: KYOK\n\nhttps://www.tokyoartbeat.com/events/-/Chihiro-Yamazaki-Permanent-Heating-System/kyok/2027-01-16
-LOCATION:KYOK
-SUMMARY:山﨑千尋 「PERMANENT HEATING SYSTEM」
-UID:027ce062-db0f-4899-b064-645cd0a188ff@027c.org
-URL:https://www.tokyoartbeat.com/events/-/Chihiro-Yamazaki-Permanent-Heating-System/kyok/2027-01-16
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270227
-DTEND;VALUE=DATE:20270510
-DESCRIPTION:会場: 水戸芸術館 現代美術ギャラリー\n\nhttps://www.tokyoartbeat.com/events/-/True-Flower-Flower-of-Today/3-CBAD717/2027-02-27
-LOCATION:水戸芸術館 現代美術ギャラリー
-SUMMARY:「まことのはな　いまようのはな―美をめぐる旅　民藝　古道具　現代美術」
-UID:2055a141-ee1b-4596-a169-185f95b14584@2055.org
-URL:https://www.tokyoartbeat.com/events/-/True-Flower-Flower-of-Today/3-CBAD717/2027-02-27
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270201
-DESCRIPTION:会場: アートスペース　月だいたい八日\n\nhttps://www.tokyoartbeat.com/events/-/Toshiki-Horibe-ONI-On-Ichikawa-Beginning-with-A-A-Dialogue-of-Sensibilities/tsukihachigallery/2027-01-10
-LOCATION:アートスペース　月だいたい八日
-SUMMARY:堀部敏樹 + O.N.I.（On Ichikawa） 「はじまりのA 〜感性の対話」展
-UID:f1a587a6-843f-40a7-aa1d-e00798f9fdeb@f1a5.org
-URL:https://www.tokyoartbeat.com/events/-/Toshiki-Horibe-ONI-On-Ichikawa-Beginning-with-A-A-Dialogue-of-Sensibilities/tsukihachigallery/2027-01-10
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270517
-DESCRIPTION:会場: 東京都現代美術館\n\nhttps://www.tokyoartbeat.com/events/-/Hans-Haacke-Information-Flow/4-A4-AABB8/2027-02-06
-LOCATION:東京都現代美術館
-SUMMARY: 「ハンス・ハーケ：インフォメーション・フロー」
-UID:42113c9b-de96-4d4d-92d9-dc8bc36dcd46@4211.org
-URL:https://www.tokyoartbeat.com/events/-/Hans-Haacke-Information-Flow/4-A4-AABB8/2027-02-06
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20270123
-DESCRIPTION:会場: アートフロントギャラリー\n\nhttps://www.tokyoartbeat.com/events/-/Tadashi-Kawamata-Kawamata-Archive-2026/C72-F2623/2026-11-03
-LOCATION:アートフロントギャラリー
-SUMMARY:川俣正 「Kawamata Archive 2026」
-UID:46344dc2-b398-4f1b-80b9-524bc604da0f@4634.org
-URL:https://www.tokyoartbeat.com/events/-/Tadashi-Kawamata-Kawamata-Archive-2026/C72-F2623/2026-11-03
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20270125
-DESCRIPTION:会場: L-AIR Art Storage（エルエア アートストレージ）\n\nhttps://www.tokyoartbeat.com/events/-/2026-S4-Final-Exhibition-Miron-Rabetskii-Rebecca-Merlic/l-air-art-storage/2026-12-18
-LOCATION:L-AIR Art Storage（エルエア アートストレージ）
-SUMMARY:「2026 S4『FINAL EXHIBITION – Miron RABETSKII & Rebecca MERLIC –』」
-UID:22d341a9-a861-4607-8586-fe623f02b5a4@22d3.org
-URL:https://www.tokyoartbeat.com/events/-/2026-S4-Final-Exhibition-Miron-Rabetskii-Rebecca-Merlic/l-air-art-storage/2026-12-18
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20270201
-DESCRIPTION:会場: The 5th Floor（花園アレイ）\n\nhttps://www.tokyoartbeat.com/events/-/Annual-Brake-2026/5-C2-E814-D/2026-12-19
-LOCATION:The 5th Floor（花園アレイ）
-SUMMARY:「ANNUAL BRAKE 2026」
-UID:61ef2928-a789-485d-ad02-a2ffde2f9140@61ef.org
-URL:https://www.tokyoartbeat.com/events/-/Annual-Brake-2026/5-C2-E814-D/2026-12-19
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20270131
-DESCRIPTION:会場: Gallery Momo Ryogoku\n\nhttps://www.tokyoartbeat.com/events/-/Chika-Osaka-Itadakimasu-Kakimasu-I-Eat-I-Draw-/4618-CE31/2026-12-12
-LOCATION:Gallery Momo Ryogoku
-SUMMARY:大坂秩加 「いただきます、描きます」
-UID:9adc610e-8056-4934-8597-00f9b23d548a@9adc.org
-URL:https://www.tokyoartbeat.com/events/-/Chika-Osaka-Itadakimasu-Kakimasu-I-Eat-I-Draw-/4618-CE31/2026-12-12
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20270101
-DESCRIPTION:会場: PARALLEL CROSS GALLERY\n\nhttps://www.tokyoartbeat.com/events/-/Kazuyoshi-Karasawa-Ririka-Yamamoto-Footsteps-in-an-Empty-Valley/parallel-cross-gallery/2026-12-30
-LOCATION:PARALLEL CROSS GALLERY
-SUMMARY:柄澤知良 + 山本梨々香 「空谷の跫音」
-UID:68b224e4-169d-4776-97c6-3e6350b3b0a8@68b2.org
-URL:https://www.tokyoartbeat.com/events/-/Kazuyoshi-Karasawa-Ririka-Yamamoto-Footsteps-in-an-Empty-Valley/parallel-cross-gallery/2026-12-30
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20270323
-DESCRIPTION:会場: MoN Takanawa: The Museum of Narratives\n\nhttps://www.tokyoartbeat.com/events/-/Feel-the-Sound/mon-takanawa-the-museum-of-narratives/2026-11-20
-LOCATION:MoN Takanawa: The Museum of Narratives
-SUMMARY:「Feel the Sound」
-UID:559ad75b-cf5b-44f2-a2a0-33647566aa80@559a.org
-URL:https://www.tokyoartbeat.com/events/-/Feel-the-Sound/mon-takanawa-the-museum-of-narratives/2026-11-20
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20270106
-DESCRIPTION:会場: NEUTRAL（堀川新文化ビルヂング）\n\nhttps://www.tokyoartbeat.com/events/-/Mone-Kamishiraishi-Somosomo-Photo-Panel-Exhibition/neutral-horikawa-new-culture-bldg-kyoto/2026-12-09
-LOCATION:NEUTRAL（堀川新文化ビルヂング）
-SUMMARY:上白石萌音 「『そもそも』 写真パネル展」
-UID:96b36a3b-eaa3-476d-9eec-5ae0e81dc349@96b3.org
-URL:https://www.tokyoartbeat.com/events/-/Mone-Kamishiraishi-Somosomo-Photo-Panel-Exhibition/neutral-horikawa-new-culture-bldg-kyoto/2026-12-09
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261228
-DESCRIPTION:会場: callbox\n\nhttps://www.tokyoartbeat.com/events/-/Akiko-Iijima-Exhibition/callbox/2026-12-05
-LOCATION:callbox
-SUMMARY:飯島暉子 「都会」
-UID:9a4782b8-fa37-46a9-bf8c-398a1e779ae3@9a47.org
-URL:https://www.tokyoartbeat.com/events/-/Akiko-Iijima-Exhibition/callbox/2026-12-05
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20270131
-DESCRIPTION:会場: HARMAS GALLERY\n\nhttps://www.tokyoartbeat.com/events/-/Rintaro-Kageyama-Gassho/B257-D4-EE/2026-12-05
-LOCATION:HARMAS GALLERY
-SUMMARY:影山凜太郎 「合掌」
-UID:736550a1-2e33-4784-9117-51c5587bd784@7365.org
-URL:https://www.tokyoartbeat.com/events/-/Rintaro-Kageyama-Gassho/B257-D4-EE/2026-12-05
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270112
-DESCRIPTION:会場: 北千住BUoY\n\nhttps://www.tokyoartbeat.com/events/-/Compo/704-F9579/2027-01-07
-LOCATION:北千住BUoY
-SUMMARY:「根歩」
-UID:3dfdcd85-07f4-4682-9739-ce677e740cad@3dfd.org
-URL:https://www.tokyoartbeat.com/events/-/Compo/704-F9579/2027-01-07
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20270118
-DESCRIPTION:会場: 淀屋橋見本帖\n\nhttps://www.tokyoartbeat.com/events/-/Junko-Tsuda-Designer-Project/yodoyabashi-mihoncho/2026-11-20
-LOCATION:淀屋橋見本帖
-SUMMARY:津田淳子 「DESIGNER × PROJECT ─デザインのひきだしと試行錯誤─」
-UID:48e4dd26-112c-4852-a6c1-3309417cfced@48e4.org
-URL:https://www.tokyoartbeat.com/events/-/Junko-Tsuda-Designer-Project/yodoyabashi-mihoncho/2026-11-20
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270118
-DESCRIPTION:会場: 東京藝術大学 横浜校地 元町中華街校舎\n\nhttps://www.tokyoartbeat.com/events/-/Media-Practice-26-27/tokyo-university-of-the-arts-yokohama-campus-motomachi-chukagai-building/2027-01-15
-LOCATION:東京藝術大学 横浜校地 元町中華街校舎
-SUMMARY:「MEDIA PRACTICE 26-27」
-UID:c47ceac9-2387-4ef0-92fb-3f5f518300af@c47c.org
-URL:https://www.tokyoartbeat.com/events/-/Media-Practice-26-27/tokyo-university-of-the-arts-yokohama-campus-motomachi-chukagai-building/2027-01-15
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20270329
-DESCRIPTION:会場: アソビル\n\nhttps://www.tokyoartbeat.com/events/-/World-of-Eric-Carle-Very-Immersive-Experience/8-BC2-FE72/2026-12-25
-LOCATION:アソビル
-SUMMARY:「ワールド・オブ・エリックカール　ベリー・イマーシブ・エクスペリエンス」
-UID:a476fe04-f9ab-4877-b39f-639b38177225@a476.org
-URL:https://www.tokyoartbeat.com/events/-/World-of-Eric-Carle-Very-Immersive-Experience/8-BC2-FE72/2026-12-25
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261228
-DESCRIPTION:会場: E&Y Gallery\n\nhttps://www.tokyoartbeat.com/events/-/Wade-and-Leta-DOT-DOT-DOT/EY-Gallery/2026-12-11
-LOCATION:E&Y Gallery
-SUMMARY:ウェイドアンドリタ 「DOT\, DOT\, DOT」
-UID:567f7131-9855-4ff6-834a-58983b02898f@567f.org
-URL:https://www.tokyoartbeat.com/events/-/Wade-and-Leta-DOT-DOT-DOT/EY-Gallery/2026-12-11
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261229
-DESCRIPTION:会場: NOBI\n\nhttps://www.tokyoartbeat.com/events/-/Rumen-Tripe-Omasum-Abomasum/nobi/2026-11-28
-LOCATION:NOBI
-SUMMARY:「ミノ、ハチノス、センマイ、ギアラ」
-UID:09500904-f8dd-482e-8733-756423cebc33@0950.org
-URL:https://www.tokyoartbeat.com/events/-/Rumen-Tripe-Omasum-Abomasum/nobi/2026-11-28
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270322
-DESCRIPTION:会場: トーキョーアーツアンドスペース本郷\n\nhttps://www.tokyoartbeat.com/events/-/Artists-Contemporary-TOKAS-Vol9-In-all-this-uncertainty/BECBA25-F/2027-02-20
-LOCATION:トーキョーアーツアンドスペース本郷
-SUMMARY:「ACT (Artists Contemporary TOKAS) Vol. 9『どうしましょうか、この不確かな世界で』」
-UID:ade170c9-e1e3-48db-839f-95167a76f0ae@ade1.org
-URL:https://www.tokyoartbeat.com/events/-/Artists-Contemporary-TOKAS-Vol9-In-all-this-uncertainty/BECBA25-F/2027-02-20
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261226
@@ -1201,106 +664,35 @@ DTEND;VALUE=DATE:20270125
 DESCRIPTION:会場: L gallery\n\nhttps://www.tokyoartbeat.com/events/-/Rando-Aso-The-Sound-of-the-Void/l-gallery-aichi/2026-12-26
 LOCATION:L gallery
 SUMMARY:阿曽藍人 「虚空の音」
-UID:85019925-cf9c-4d9a-b83c-06092565fc6e@8501.org
+UID:fb2892cf-0fc8-45c5-b53c-e174fbf9ea75@fb28.org
 URL:https://www.tokyoartbeat.com/events/-/Rando-Aso-The-Sound-of-the-Void/l-gallery-aichi/2026-12-26
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20270125
-DESCRIPTION:会場: 8 1/2\n\nhttps://www.tokyoartbeat.com/events/-/Keito-Mitoma-Dont-feel-like-walking-dont-feel-like-sitting/8-1-2/2026-12-19
-LOCATION:8 1/2
-SUMMARY:三苫ケイト 「歩きたくもないけど座りたくもない」
-UID:135b81a1-b96b-4866-a1ae-ff78a5d92dd3@135b.org
-URL:https://www.tokyoartbeat.com/events/-/Keito-Mitoma-Dont-feel-like-walking-dont-feel-like-sitting/8-1-2/2026-12-19
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20270112
-DESCRIPTION:会場: Cyg art gallery（シグアートギャラリー）\n\nhttps://www.tokyoartbeat.com/events/-/Northern-Cross/cyg-art-gallery/2026-12-05
-LOCATION:Cyg art gallery（シグアートギャラリー）
-SUMMARY:「Cyg15周年企画展 北の十字星」
-UID:549ca662-f94e-4736-a8c0-bce194729065@549c.org
-URL:https://www.tokyoartbeat.com/events/-/Northern-Cross/cyg-art-gallery/2026-12-05
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261205
+DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20270329
-DESCRIPTION:会場: 堺 アルフォンス･ミュシャ館（堺市立文化館）\n\nhttps://www.tokyoartbeat.com/events/-/Mucha-Depicts-Light-and-Shadow/sakai-alphonse-mucha-museum-sakai-city-cultural-hall/2026-12-05
-LOCATION:堺 アルフォンス･ミュシャ館（堺市立文化館）
-SUMMARY:「ミュシャが描いた光と影」
-UID:89520215-6525-4a03-a327-88f896e11e77@8952.org
-URL:https://www.tokyoartbeat.com/events/-/Mucha-Depicts-Light-and-Shadow/sakai-alphonse-mucha-museum-sakai-city-cultural-hall/2026-12-05
+DESCRIPTION:会場: NTTインターコミュニケーション・センター [ICC]\n\nhttps://www.tokyoartbeat.com/events/-/Digital-Hokusai-in-Collaboration-with-the-Smithsonians-National-Museum-of-Asian-Art/08-BF3-F48/2026-12-15
+LOCATION:NTTインターコミュニケーション・センター [ICC]
+SUMMARY:「Digital×北斎 with チャールズ・ラング・フリーア寄贈コレクション」
+UID:70e92909-bc3b-4351-a342-472bb0ee4ee4@70e9.org
+URL:https://www.tokyoartbeat.com/events/-/Digital-Hokusai-in-Collaboration-with-the-Smithsonians-National-Museum-of-Asian-Art/08-BF3-F48/2026-12-15
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270801
-DESCRIPTION:会場: NT札幌\n\nhttps://wiki.nicotech.jp/nico_tech/?NT%E6%9C%AD%E5%B9%8C2027
-LOCATION:NT札幌
-SUMMARY:NT札幌2027
-UID:74609048-2aa7-4bac-80f0-f7ec69aa1bec@7460.org
-URL:https://wiki.nicotech.jp/nico_tech/?NT%E6%9C%AD%E5%B9%8C2027
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20270419
+DESCRIPTION:2027年5月からの長期休館を前に、金沢21世紀美術館の現在地を見つめ、作品を未来へ継承することの意味を問い直す展覧会です。タイトルの「今日」は、現代美術における「現代」、すなわち「いま」であると同時に、当館が2004年に開館して以来積み重ねてきた20余年を指します。「明日」は、休館とリニューアルを経た後の20年、さらにその先へと続く時間を示します。\n\n会場: 金沢21世紀美術館\n\nhttps://www.kanazawa21.jp/data_list.php?g=17&d=1853
+LOCATION:石川県金沢市広坂1-2-1
+SUMMARY:今日から明日へ作品を継承すること
+UID:763f15fa-0bb8-42f5-b64a-cccd8bc55820@763f.org
+URL:https://www.kanazawa21.jp/data_list.php?g=17&d=1853
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270405
-DESCRIPTION:会場: 群馬県立近代美術館\n\nhttps://www.tokyoartbeat.com/events/-/Guo-Jialing-Blank-Line/DDBF061-C/2027-01-23
-LOCATION:群馬県立近代美術館
-SUMMARY:「郭家伶 空白行」
-UID:82438b7b-f2ff-46b8-87eb-a4778cf5b3d4@8243.org
-URL:https://www.tokyoartbeat.com/events/-/Guo-Jialing-Blank-Line/DDBF061-C/2027-01-23
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270427
-DTEND;VALUE=DATE:20271126
-DESCRIPTION:会場: ポーラ美術館\n\nhttps://www.tokyoartbeat.com/events/-/Reflections-Views-of-the-World-from-Impressionism-to-Contemporary-Art/B4-BF1-F55/2027-04-27
-LOCATION:ポーラ美術館
-SUMMARY:「リフレクション—アートは世界を映しだす：印象派から現代美術」
-UID:e30afdf2-d1f7-49ae-b36e-7cff5a66b150@e30a.org
-URL:https://www.tokyoartbeat.com/events/-/Reflections-Views-of-the-World-from-Impressionism-to-Contemporary-Art/B4-BF1-F55/2027-04-27
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20270308
-DESCRIPTION:会場: 北海道立旭川美術館\n\nhttps://www.tokyoartbeat.com/events/-/Asahikawas-Pottery-Handcrafted-Woodworks-The-Artistry-Shines/77-A587-C3/2026-12-12
-LOCATION:北海道立旭川美術館
-SUMMARY:「旭川のやきもの / 技が光る　木の手しごと」
-UID:436f6b91-66bf-4a0f-a0f8-47a8728901ef@436f.org
-URL:https://www.tokyoartbeat.com/events/-/Asahikawas-Pottery-Handcrafted-Woodworks-The-Artistry-Shines/77-A587-C3/2026-12-12
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261228
-DESCRIPTION:会場: 秋田県立美術館\n\nhttps://www.tokyoartbeat.com/events/-/Ana-DApuzzo-Another-Hand/1-CA3263-E/2026-12-16
-LOCATION:秋田県立美術館
-SUMMARY:アナ・ダプッツォ 「もう一つの手」
-UID:2532f3a0-c635-4fda-8cce-808d65a2502a@2532.org
-URL:https://www.tokyoartbeat.com/events/-/Ana-DApuzzo-Another-Hand/1-CA3263-E/2026-12-16
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270222
-DESCRIPTION:会場: 龍谷ミュージアム\n\nhttps://www.tokyoartbeat.com/events/-/Thought-and-Culture-of-Buddhism-From-India-to-Japan-Indian-Miniature-Paintings-From-Kokyo-Hatanaka-Collction/ryukoku-museum/2027-01-09
-LOCATION:龍谷ミュージアム
-SUMMARY:「仏教の思想と文化 ―インドから日本へ― 特集展示：インドの神仏 ―畠中光享コレクションより―」
-UID:4c8238f3-b870-495b-acf8-9ba53c7c9138@4c82.org
-URL:https://www.tokyoartbeat.com/events/-/Thought-and-Culture-of-Buddhism-From-India-to-Japan-Indian-Miniature-Paintings-From-Kokyo-Hatanaka-Collction/ryukoku-museum/2027-01-09
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261023
-DTEND;VALUE=DATE:20270225
-DESCRIPTION:会場: とらや 東京ミッドタウン店ギャラリー\n\nhttps://www.tokyoartbeat.com/events/-/Delicious-Smell-Delicious-Scent/toraya-tokyo-midtown-store-gallery/2026-10-23
-LOCATION:とらや 東京ミッドタウン店ギャラリー
-SUMMARY:「おいしいにおい、おいしい香り」
-UID:31be67e7-2007-469a-915b-0171e4e4a200@31be.org
-URL:https://www.tokyoartbeat.com/events/-/Delicious-Smell-Delicious-Scent/toraya-tokyo-midtown-store-gallery/2026-10-23
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20270125
-DESCRIPTION:会場: 駒場博物館\n\nhttps://www.tokyoartbeat.com/events/-/AI-for-All-Rethinking-Society-and-Art-from-Asia/843586-B6/2026-12-19
-LOCATION:駒場博物館
-SUMMARY:「AI for All　アジアから問い直す社会と芸術 展」
-UID:f0612afc-1eb3-4d2d-9547-36374bf1c843@f061.org
-URL:https://www.tokyoartbeat.com/events/-/AI-for-All-Rethinking-Society-and-Art-from-Asia/843586-B6/2026-12-19
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20270330
+DESCRIPTION:会場: 大谷グランド・センター\n\nhttps://www.tokyoartbeat.com/events/-/Kazuki-Takakura-Dennoji-PlayPray/oya-grand-center/2026-11-21
+LOCATION:大谷グランド・センター
+SUMMARY:たかくらかずき 「電脳寺 PLAY＝PRAY」
+UID:2d3efbcf-7e0b-431d-9a6f-84fd480f9303@2d3e.org
+URL:https://www.tokyoartbeat.com/events/-/Kazuki-Takakura-Dennoji-PlayPray/oya-grand-center/2026-11-21
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270103
@@ -1308,62 +700,17 @@ DTEND;VALUE=DATE:20270112
 DESCRIPTION:会場: 渋谷ヒカリエ 8/ CUBE 1\, 2\, 3\n\nhttps://www.tokyoartbeat.com/events/-/Spira-Suura-Math-Art-Museum/E7327-FD8
 LOCATION:渋谷ヒカリエ 8/ CUBE 1\, 2\, 3
 SUMMARY:SPIRA SUURA 「数学美術館」
-UID:f221dbff-a9f1-4d2a-81bb-8b96cea6ced4@f221.org
+UID:5d8bd155-9dad-4637-9e81-2a3381bb4216@5d8b.org
 URL:https://www.tokyoartbeat.com/events/-/Spira-Suura-Math-Art-Museum/E7327-FD8
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261228
-DESCRIPTION:会場: ギャラリイK\n\nhttps://www.tokyoartbeat.com/events/-/Kaoru-shibahara-The-Journey-of-Mario-Spencer-Captain-of-the-Rainbow-Squirrel/1-D5-C57-EB/2026-12-21
-LOCATION:ギャラリイK
-SUMMARY:柴原薫 「レインボー・スクワール号艦長・マリオ・スペンサーの旅路」
-UID:4e00c694-41a0-49e0-96c7-f918c82eea3d@4e00.org
-URL:https://www.tokyoartbeat.com/events/-/Kaoru-shibahara-The-Journey-of-Mario-Spencer-Captain-of-the-Rainbow-Squirrel/1-D5-C57-EB/2026-12-21
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261031
-DTEND;VALUE=DATE:21000129
-DESCRIPTION:会場: SKAC（SKWAT KAMEARI ART CENTRE）\n\nhttps://www.tokyoartbeat.com/events/-/Quarry-to-Hand/098-E012-E/2026-10-31
-LOCATION:SKAC（SKWAT KAMEARI ART CENTRE）
-SUMMARY:「QUARRY TO HAND」
-UID:f83af543-95b0-4adc-8960-bc68a7580d1e@f83a.org
-URL:https://www.tokyoartbeat.com/events/-/Quarry-to-Hand/098-E012-E/2026-10-31
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20270118
-DESCRIPTION:会場: soco1010（ソウコセンジュ）\n\nhttps://www.tokyoartbeat.com/events/-/Lina-Uchida-Solo-Vacation/049-BB075/2026-12-27
-LOCATION:soco1010（ソウコセンジュ）
-SUMMARY:ウチダリナ 「Solo Vacation」
-UID:9c8d8c4a-719d-408e-ac61-f65aaea10b63@9c8d.org
-URL:https://www.tokyoartbeat.com/events/-/Lina-Uchida-Solo-Vacation/049-BB075/2026-12-27
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270412
-DESCRIPTION:会場: 茨城県近代美術館\n\nhttps://www.tokyoartbeat.com/events/-/Pop-Art-The-FAB-4-4-Special-Guests/D8689437/2027-01-30
-LOCATION:茨城県近代美術館
-SUMMARY:「ポップ・アート 時代を変えた4人 POP ART: THE FAB 4！& 4 SPECIAL GUESTS」
-UID:0a5c58b1-bdda-43c2-be2f-6fda227fe238@0a5c.org
-URL:https://www.tokyoartbeat.com/events/-/Pop-Art-The-FAB-4-4-Special-Guests/D8689437/2027-01-30
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270130
-DESCRIPTION:会場: 女子美術大学 女子美アートミュージアム\n\nhttps://www.tokyoartbeat.com/events/-/2026-Joshibi-University-of-Art-and-Design-Junior-College-Division-Retired-Faculty-Memorial-Exhibition/BE25-E256/2027-01-07
-LOCATION:女子美術大学 女子美アートミュージアム
-SUMMARY:「2026年度女子美術大学・女子美術大学短期大学部退職教員記念展」
-UID:442ca6ea-6089-4ff9-947e-f81e3b19bfa2@442c.org
-URL:https://www.tokyoartbeat.com/events/-/2026-Joshibi-University-of-Art-and-Design-Junior-College-Division-Retired-Faculty-Memorial-Exhibition/BE25-E256/2027-01-07
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261212
+DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20270125
-DESCRIPTION:会場: 大和文華館\n\nhttps://www.tokyoartbeat.com/events/-/Singing-Dancing-and-Music-in-Art/582-DCF83/2026-12-12
-LOCATION:大和文華館
-SUMMARY:「歌舞音曲の美術」
-UID:66acbf18-baf8-4dc7-b1bf-720d0debdefb@66ac.org
-URL:https://www.tokyoartbeat.com/events/-/Singing-Dancing-and-Music-in-Art/582-DCF83/2026-12-12
+DESCRIPTION:会場: 田辺市立美術館\n\nhttps://www.tokyoartbeat.com/events/-/Contemporary-Painting-from-the-Collection-From-Flat-to-Three-Dimensional/tanabe-city-museum-of-art/2026-12-05
+LOCATION:田辺市立美術館
+SUMMARY:「現代絵画コレクション展 平面から立体へ」
+UID:195c4b64-1d83-4285-a3b2-d627cd3c0d3d@195c.org
+URL:https://www.tokyoartbeat.com/events/-/Contemporary-Painting-from-the-Collection-From-Flat-to-Three-Dimensional/tanabe-city-museum-of-art/2026-12-05
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261014
@@ -1371,376 +718,35 @@ DTEND;VALUE=DATE:20270112
 DESCRIPTION:会場: 中原悌二郎記念旭川市彫刻美術館 ステーションギャラリー\n\nhttps://www.tokyoartbeat.com/events/-/Kazuya-Fujiwara-At-the-Moment-of-Birth-Light/asahikawa-museum-of-sculpture-in-honor-of-teijiro-nakahara-station-gallery/2026-10-14
 LOCATION:中原悌二郎記念旭川市彫刻美術館 ステーションギャラリー
 SUMMARY:藤原千也 「生まれようとするとき、光」
-UID:44e7c5b9-4bdc-4e9b-bdcf-b93778f99fcc@44e7.org
+UID:a68c52dc-4a39-424c-a09c-09a7354d6a55@a68c.org
 URL:https://www.tokyoartbeat.com/events/-/Kazuya-Fujiwara-At-the-Moment-of-Birth-Light/asahikawa-museum-of-sculpture-in-honor-of-teijiro-nakahara-station-gallery/2026-10-14
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270405
-DESCRIPTION:会場: 東京国立博物館\n\nhttps://www.tokyoartbeat.com/events/-/Neverending-Journeys-FINAL-FANTASY-40th-Anniversary-Exhibition/1-DC8-EF86/2027-01-08
-LOCATION:東京国立博物館
-SUMMARY:「終わりなきファンタジーの世界」
-UID:74a47fad-7c55-4020-b617-cdcf07763a14@74a4.org
-URL:https://www.tokyoartbeat.com/events/-/Neverending-Journeys-FINAL-FANTASY-40th-Anniversary-Exhibition/1-DC8-EF86/2027-01-08
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20270225
+DESCRIPTION:会場: とらや 東京ミッドタウン店ギャラリー\n\nhttps://www.tokyoartbeat.com/events/-/Delicious-Smell-Delicious-Scent/toraya-tokyo-midtown-store-gallery/2026-10-23
+LOCATION:とらや 東京ミッドタウン店ギャラリー
+SUMMARY:「おいしいにおい、おいしい香り」
+UID:8d08e024-e318-4eb3-a821-1ceb6e71b563@8d08.org
+URL:https://www.tokyoartbeat.com/events/-/Delicious-Smell-Delicious-Scent/toraya-tokyo-midtown-store-gallery/2026-10-23
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261228
-DESCRIPTION:会場: Art Center Ongoing\n\nhttps://www.tokyoartbeat.com/events/-/Tetsushi-Higashino-Calling-at-Fifty-Part-2-Ramen-Daisuke-Solo-Exhibition/685-EA742/2026-12-09
-LOCATION:Art Center Ongoing
-SUMMARY:東野哲史 「五十知命 その2 ラーメン大助個展」
-UID:6238606e-ae68-4eca-8eb5-996f22276bb7@6238.org
-URL:https://www.tokyoartbeat.com/events/-/Tetsushi-Higashino-Calling-at-Fifty-Part-2-Ramen-Daisuke-Solo-Exhibition/685-EA742/2026-12-09
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20270101
+DESCRIPTION:会場: PARALLEL CROSS GALLERY\n\nhttps://www.tokyoartbeat.com/events/-/Kazuyoshi-Karasawa-Ririka-Yamamoto-Footsteps-in-an-Empty-Valley/parallel-cross-gallery/2026-12-30
+LOCATION:PARALLEL CROSS GALLERY
+SUMMARY:柄澤知良 + 山本梨々香 「空谷の跫音」
+UID:332bc67b-3691-45c7-8c2a-49734f7fd5ee@332b.org
+URL:https://www.tokyoartbeat.com/events/-/Kazuyoshi-Karasawa-Ririka-Yamamoto-Footsteps-in-an-Empty-Valley/parallel-cross-gallery/2026-12-30
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270429
-DTEND;VALUE=DATE:20270927
-DESCRIPTION:会場: TOKYO NODE\n\nhttps://www.tokyoartbeat.com/events/-/Mika-Ninagawa-with-Ei-M-Exhibition-The-Desired-World-and-Things-That-Disappear/tokyo-node/2027-04-29
-LOCATION:TOKYO NODE
-SUMMARY:「蜷川実花 with EiM展 望む世界、そして消えるもの Still\, we are longing」
-UID:123efdac-8301-4274-8445-c88b43530c5d@123e.org
-URL:https://www.tokyoartbeat.com/events/-/Mika-Ninagawa-with-Ei-M-Exhibition-The-Desired-World-and-Things-That-Disappear/tokyo-node/2027-04-29
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20270301
-DESCRIPTION:会場: 清春芸術村\n\nhttps://www.tokyoartbeat.com/events/-/Side-Core-Twilight-Objects/5-DA4-C3-CA/2026-11-14
-LOCATION:清春芸術村
-SUMMARY:SIDE CORE 「Twilight Objects」
-UID:da05388e-d6c9-4f72-a09e-5305a6d107ee@da05.org
-URL:https://www.tokyoartbeat.com/events/-/Side-Core-Twilight-Objects/5-DA4-C3-CA/2026-11-14
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20270401
-DESCRIPTION:会場: 十和田市現代美術館\n\nhttps://www.tokyoartbeat.com/events/-/Steve-Bishop-3-Films-About-Buildings/676-BEFE4/2026-12-05
-LOCATION:十和田市現代美術館
-SUMMARY:「スティーヴ・ビショップ　建物をめぐる3つのフィルム 」
-UID:50046b00-eee9-416c-9d9d-f12eb149b3c4@5004.org
-URL:https://www.tokyoartbeat.com/events/-/Steve-Bishop-3-Films-About-Buildings/676-BEFE4/2026-12-05
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20270301
-DESCRIPTION:会場: 資生堂ギャラリー\n\nhttps://www.tokyoartbeat.com/events/-/From-When-is-Now-Settai-Komura-and-Takuro-Tamayama/8-FD4795-B/2026-11-03
-LOCATION:資生堂ギャラリー
-SUMMARY:「今はいつのことか―小村雪岱と玉山拓郎」
-UID:e9d63811-60ed-4ad0-baf5-5cfffa9e46f0@e9d6.org
-URL:https://www.tokyoartbeat.com/events/-/From-When-is-Now-Settai-Komura-and-Takuro-Tamayama/8-FD4795-B/2026-11-03
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270329
-DESCRIPTION:会場: GYRE GALLERY\n\nhttps://www.tokyoartbeat.com/events/-/Nanao-Kobayashi-Hole-Mechanism-of-Creation/886471-D5/2027-01-16
-LOCATION:GYRE GALLERY
-SUMMARY:小林七生 「HOLE: Mechanism of Creation　穴 - 創造の構造-」
-UID:1ab02bbb-7547-4cb9-8573-0feb15ea70c5@1ab0.org
-URL:https://www.tokyoartbeat.com/events/-/Nanao-Kobayashi-Hole-Mechanism-of-Creation/886471-D5/2027-01-16
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20270323
-DESCRIPTION:会場: 西脇市岡之山美術館\n\nhttps://www.tokyoartbeat.com/events/-/Yokoo-Tadanori-Collection-VII/nishiwaki-okanoyama-museum-of-art/2026-12-20
-LOCATION:西脇市岡之山美術館
-SUMMARY:「『にしわき横尾忠則コレクションⅦ』展　－光と闇のユートピア－」
-UID:f9ebb4fc-948e-4491-9ed4-47acf0bb337b@f9eb.org
-URL:https://www.tokyoartbeat.com/events/-/Yokoo-Tadanori-Collection-VII/nishiwaki-okanoyama-museum-of-art/2026-12-20
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261106
-DTEND;VALUE=DATE:20270112
-DESCRIPTION:会場: 京都芸術センター\n\nhttps://www.tokyoartbeat.com/events/-/Koki-Tanaka-No-Time-to-Sleep-Time-to-Sleep/5-AC3-CED1/2026-11-06
-LOCATION:京都芸術センター
-SUMMARY:田中功起 「時間がない（ときに眠ること）」
-UID:0080ab7b-f24b-4d43-85d1-3c0bc81d3aac@0080.org
-URL:https://www.tokyoartbeat.com/events/-/Koki-Tanaka-No-Time-to-Sleep-Time-to-Sleep/5-AC3-CED1/2026-11-06
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20270118
-DESCRIPTION:会場: MOMENT Contemporary Art Center\n\nhttps://www.tokyoartbeat.com/events/-/Fanny-Terno-Look-After/moment-contemporary-art-center/2026-11-28
-LOCATION:MOMENT Contemporary Art Center
-SUMMARY:ファニー・テルノ 「LOOKING AFTER」
-UID:71954b0c-b6a0-49a4-88a1-f5c9fd4aaba1@7195.org
-URL:https://www.tokyoartbeat.com/events/-/Fanny-Terno-Look-After/moment-contemporary-art-center/2026-11-28
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270228
-DESCRIPTION:会場: NT広島\n\nhttps://wiki.nicotech.jp/nico_tech/?NT%E5%BA%83%E5%B3%B62027
-LOCATION:NT広島
-SUMMARY:NT広島2027
-UID:493744e7-17fc-48d8-bc73-b895722bdaed@4937.org
-URL:https://wiki.nicotech.jp/nico_tech/?NT%E5%BA%83%E5%B3%B62027
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20270125
-DESCRIPTION:会場: 調布市文化会館たづくり\n\nhttps://www.tokyoartbeat.com/events/-/Tenjishitsu-Project-Exhibition-Even-when-you-cant-see-it-something-is-always-going-on/5-BF28-E3-D/2026-10-15
-LOCATION:調布市文化会館たづくり
-SUMMARY:「テンジシツプロジェクト展　見えないところでも、いつも何かは起こっている」
-UID:faba8a85-0722-4559-ac46-a851f79a3ea8@faba.org
-URL:https://www.tokyoartbeat.com/events/-/Tenjishitsu-Project-Exhibition-Even-when-you-cant-see-it-something-is-always-going-on/5-BF28-E3-D/2026-10-15
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270102
-DESCRIPTION:会場: ゴリラの森\n\nhttps://www.tokyoartbeat.com/events/-/Rakuraku-Gregorio-Next-Year-Is-Right-Around-the-Corner-Get-It-Off-Your-Chest-Before-the-Year-Ends/goriranomori/2026-12-31
-LOCATION:ゴリラの森
-SUMMARY:楽々グレゴリオ 「来年はすぐそこだ！言いたいことは此処に言い残してケ！！」
-UID:920ce26f-dae8-419a-840e-84ff8708ae91@920c.org
-URL:https://www.tokyoartbeat.com/events/-/Rakuraku-Gregorio-Next-Year-Is-Right-Around-the-Corner-Get-It-Off-Your-Chest-Before-the-Year-Ends/goriranomori/2026-12-31
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20270124
-DESCRIPTION:会場: 東京都江戸東京博物館\n\nhttps://bijutsutecho.com/exhibitions/19137
-LOCATION:東京都江戸東京博物館
-SUMMARY:円山応挙　リアルの先へ 空間革命
-UID:538bbd4c-5115-4fc8-968f-c9dbdfad832a@538b.org
-URL:https://bijutsutecho.com/exhibitions/19137
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20270112
-DESCRIPTION:会場: ALDO\n\nhttps://www.tokyoartbeat.com/events/-/Yuri-Miyauchi-Yoti-ComposeCollage/Aldo/2026-12-18
-LOCATION:ALDO
-SUMMARY:宮内優里 + 余地｜yoti 「Compose&Collage」
-UID:6d3a56c3-0651-4538-839a-4c2a8396e020@6d3a.org
-URL:https://www.tokyoartbeat.com/events/-/Yuri-Miyauchi-Yoti-ComposeCollage/Aldo/2026-12-18
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270118
-DESCRIPTION:会場: CONTRAST\n\nhttps://www.tokyoartbeat.com/events/-/Atsuya-Tsuchida-The-Banana-of-Wall-Street/contrast/2027-01-16
-LOCATION:CONTRAST
-SUMMARY:土田篤弥 「THE BANANA OF WALL STREET」
-UID:e93f9c0f-df60-4714-80c5-204850b45b31@e93f.org
-URL:https://www.tokyoartbeat.com/events/-/Atsuya-Tsuchida-The-Banana-of-Wall-Street/contrast/2027-01-16
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270214
-DESCRIPTION:会場: KANA KAWANISHI GALLERY\n\nhttps://www.tokyoartbeat.com/events/-/Elsewhere-Here/B95-BD06-E/2027-01-16
-LOCATION:KANA KAWANISHI GALLERY
-SUMMARY:「Elsewhere\, Here—ここにある、どこか」
-UID:8d1b8847-25a7-4817-b39a-f08d6843534b@8d1b.org
-URL:https://www.tokyoartbeat.com/events/-/Elsewhere-Here/B95-BD06-E/2027-01-16
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270323
-DESCRIPTION:会場: 彫刻の森美術館\n\nhttps://www.tokyoartbeat.com/events/-/Kanagawa-Photograph-Masashi-Asada-Exhibition/A575-A177/2027-01-16
-LOCATION:彫刻の森美術館
-SUMMARY:「カナガワポトガラヒー　出張浅田撮影局｜箱根編」
-UID:b30ac5ef-c89f-418f-bbee-8e600724bc9e@b30a.org
-URL:https://www.tokyoartbeat.com/events/-/Kanagawa-Photograph-Masashi-Asada-Exhibition/A575-A177/2027-01-16
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20270131
-DESCRIPTION:会場: Satoko Oe Contemporary\n\nhttps://www.tokyoartbeat.com/events/-/Yoshinori-Niwa-Fabricated-Fait-Accompli/20-E29-B45/2026-11-24
-LOCATION:Satoko Oe Contemporary
-SUMMARY:丹羽良徳 「捏造的既成事実化」
-UID:7bdc9241-5052-40cf-b3a2-513fe790d9c6@7bdc.org
-URL:https://www.tokyoartbeat.com/events/-/Yoshinori-Niwa-Fabricated-Fait-Accompli/20-E29-B45/2026-11-24
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270323
-DESCRIPTION:会場: 大阪中之島美術館\n\nhttps://www.tokyoartbeat.com/events/-/Creative-Woman-in-Japan-Paving-the-Way-for-100-Years/nakanoshima-museum-of-art-osaka/2027-01-09
-LOCATION:大阪中之島美術館
-SUMMARY:「つくる女性の100年」
-UID:d38191de-6c22-4c86-b5de-898320e52a37@d381.org
-URL:https://www.tokyoartbeat.com/events/-/Creative-Woman-in-Japan-Paving-the-Way-for-100-Years/nakanoshima-museum-of-art-osaka/2027-01-09
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270110
-DESCRIPTION:会場: Artist Cafe Fukuoka\n\nhttps://www.tokyoartbeat.com/events/-/Haku-Kato-One-with-many/artist-cafe-fukuoka/2027-01-06
-LOCATION:Artist Cafe Fukuoka
-SUMMARY:加藤白 「One with many - ひとつは、いくつもとまざる」
-UID:eb3274a7-0e16-4e37-ac88-b5027ca6a9ab@eb32.org
-URL:https://www.tokyoartbeat.com/events/-/Haku-Kato-One-with-many/artist-cafe-fukuoka/2027-01-06
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270125
-DESCRIPTION:会場: 元映画館\n\nhttps://www.tokyoartbeat.com/events/-/Noema-NoesisMembrane/5-CA747-D2/2027-01-16
-LOCATION:元映画館
-SUMMARY:「NOEMA / NOESIS: Membrane」
-UID:bc7367af-839e-4706-b887-048d26d0a02f@bc73.org
-URL:https://www.tokyoartbeat.com/events/-/Noema-NoesisMembrane/5-CA747-D2/2027-01-16
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270122
-DESCRIPTION:会場: art Truth（アートトゥルース）\n\nhttps://www.tokyoartbeat.com/events/-/Kazune-Imaguchi-Exhibition/art-truth/2027-01-14
-LOCATION:art Truth（アートトゥルース）
-SUMMARY:今口和音 「ゆるやかなとき」
-UID:5fb1af92-4977-4613-a611-193cf360b9c2@5fb1.org
-URL:https://www.tokyoartbeat.com/events/-/Kazune-Imaguchi-Exhibition/art-truth/2027-01-14
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20270112
-DESCRIPTION:会場: 青山｜目黒\n\nhttps://www.tokyoartbeat.com/events/-/Osamu-Matsuda-Surabaya-Kawasaki/51-F0-DCEE/2026-12-12
-LOCATION:青山｜目黒
-SUMMARY:松田修 「泗水｜川崎」
-UID:ecbe3280-639b-43f0-9a9d-36d5155bed09@ecbe.org
-URL:https://www.tokyoartbeat.com/events/-/Osamu-Matsuda-Surabaya-Kawasaki/51-F0-DCEE/2026-12-12
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270226
-DESCRIPTION:会場: 清須市はるひ美術館\n\nhttps://www.tokyoartbeat.com/events/-/Nobuyuki-Takahashi-Exhibition/kiyosu-city-haruhi-museum-of-art/2027-01-08
-LOCATION:清須市はるひ美術館
-SUMMARY:髙橋伸行 「つむじとへそのお　隔離の海を突き抜けて」
-UID:871429e4-7a14-4958-b548-64103f2da2a0@8714.org
-URL:https://www.tokyoartbeat.com/events/-/Nobuyuki-Takahashi-Exhibition/kiyosu-city-haruhi-museum-of-art/2027-01-08
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270106
-DESCRIPTION:会場: Room_412\n\nhttps://www.tokyoartbeat.com/events/-/Whitney-George-After-Dark-Tokyo/5-FC5-DEBA/2027-01-02
-LOCATION:Room_412
-SUMMARY:ホイットニー・ジョージ 「AFTER DARK: Tokyo」
-UID:f1b8d7e8-b3bb-4c77-9cc6-86dc6d5411c1@f1b8.org
-URL:https://www.tokyoartbeat.com/events/-/Whitney-George-After-Dark-Tokyo/5-FC5-DEBA/2027-01-02
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270611
-DTEND;VALUE=DATE:20271108
-DESCRIPTION:会場: 弘前れんが倉庫美術館\n\nhttps://www.tokyoartbeat.com/events/-/Takashi-Kuribayashi-Exhibition/B3-D4-A9-E2/2027-06-11
-LOCATION:弘前れんが倉庫美術館
-SUMMARY:栗林隆 展
-UID:06bb0736-cb2e-473a-aeae-8f5e3d9559c2@06bb.org
-URL:https://www.tokyoartbeat.com/events/-/Takashi-Kuribayashi-Exhibition/B3-D4-A9-E2/2027-06-11
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20270215
-DESCRIPTION:会場: Sculpture Center Tokyo\n\nhttps://www.tokyoartbeat.com/events/-/When-Water-Falls-Up/sculpture-center-tokyo/2026-12-04
-LOCATION:Sculpture Center Tokyo
-SUMMARY:「When Water Falls Up」
-UID:58243f92-c530-4b7f-b476-b2bb1c02b3ff@5824.org
-URL:https://www.tokyoartbeat.com/events/-/When-Water-Falls-Up/sculpture-center-tokyo/2026-12-04
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270524
-DESCRIPTION:会場: 広島市現代美術館\n\nhttps://www.tokyoartbeat.com/events/-/Som-Supaparinya-Non-Fiction/8-BA9-D036/2027-02-13
-LOCATION:広島市現代美術館
-SUMMARY:「ソム・スパパリンヤ：ノンフィクション」
-UID:36f47418-233d-481d-a0b7-5ca6cbe85153@36f4.org
-URL:https://www.tokyoartbeat.com/events/-/Som-Supaparinya-Non-Fiction/8-BA9-D036/2027-02-13
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261228
-DESCRIPTION:会場: MEDIA SHOP | gallery\n\nhttps://www.tokyoartbeat.com/events/-/Chihiro-Homuta-Watermelon-and-Infrastructure/media-shop-or-gallery/2026-12-23
-LOCATION:MEDIA SHOP | gallery
-SUMMARY:誉田千尋 「西瓜と下部構造」
-UID:da3af524-288b-4b63-976f-ac6551e54191@da3a.org
-URL:https://www.tokyoartbeat.com/events/-/Chihiro-Homuta-Watermelon-and-Infrastructure/media-shop-or-gallery/2026-12-23
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270308
-DESCRIPTION:会場: 岐阜県美術館\n\nhttps://www.tokyoartbeat.com/events/-/Artist-In-Museum-Ai-M-Vol20-Masashi-Kato/E5094-A72/2027-01-21
-LOCATION:岐阜県美術館
-SUMMARY:「アーティスト・イン・ミュージアム AiM Vol.20 加藤真史」
-UID:ef3e6e1a-dc18-431b-8281-cce3af89d37d@ef3e.org
-URL:https://www.tokyoartbeat.com/events/-/Artist-In-Museum-Ai-M-Vol20-Masashi-Kato/E5094-A72/2027-01-21
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261107
-DTEND;VALUE=DATE:20270118
-DESCRIPTION:会場: 高知県立美術館\n\nhttps://www.tokyoartbeat.com/events/-/Artist-Focus-06-Akiko-Nakayama-Foaming-and-Forming/5-D2-C28-BD/2026-11-07
-LOCATION:高知県立美術館
-SUMMARY:「ARTIST FOCUS #06 中山晃子 泡沫の形」
-UID:4c0a1c8e-43f4-463f-b8a0-0381345698f4@4c0a.org
-URL:https://www.tokyoartbeat.com/events/-/Artist-Focus-06-Akiko-Nakayama-Foaming-and-Forming/5-D2-C28-BD/2026-11-07
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261228
-DESCRIPTION:会場: LET'S STAR LOUNGE\n\nhttps://www.tokyoartbeat.com/events/-/Car-Painting-Music-PhotographyLe-Corbusier/Lets-Star-Lounge/2026-11-22
-LOCATION:LET'S STAR LOUNGE
-SUMMARY:「クルマ・絵画・音楽・写真｜ル・コルビュジエ」
-UID:228f63cb-8cca-489c-8147-7ae41751844b@228f.org
-URL:https://www.tokyoartbeat.com/events/-/Car-Painting-Music-PhotographyLe-Corbusier/Lets-Star-Lounge/2026-11-22
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261228
-DESCRIPTION:会場: LOOPHOLE\n\nhttps://www.tokyoartbeat.com/events/-/Lagoon-Autumn/5-F8-FC906/2026-11-21
-LOCATION:LOOPHOLE
-SUMMARY:「ラグーンオータム」
-UID:624a6cc9-c279-47b9-ab50-3f6ea3045e5d@624a.org
-URL:https://www.tokyoartbeat.com/events/-/Lagoon-Autumn/5-F8-FC906/2026-11-21
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20270331
-DESCRIPTION:会場: STUDIO 伽藍裡 garali\n\nhttps://www.tokyoartbeat.com/events/-/Daiki-Toyama-Jiku/studio-garali/2026-11-20
-LOCATION:STUDIO 伽藍裡 garali
-SUMMARY:Daiki Toyama 「JIKU-心浴-」
-UID:6caa5325-3aa2-481d-b02c-450e7190b1c3@6caa.org
-URL:https://www.tokyoartbeat.com/events/-/Daiki-Toyama-Jiku/studio-garali/2026-11-20
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20270112
-DESCRIPTION:会場: アートラボあいち\n\nhttps://www.tokyoartbeat.com/events/-/Resonant-Undercurrents/art-lab-aichi/2026-11-13
-LOCATION:アートラボあいち
-SUMMARY:「通奏する気配 / Resonant Undercurrents」
-UID:958bf00d-ec52-43e1-90d6-e36a5070d6d6@958b.org
-URL:https://www.tokyoartbeat.com/events/-/Resonant-Undercurrents/art-lab-aichi/2026-11-13
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270113
-DESCRIPTION:会場: ギャラリー国立\n\nhttps://www.tokyoartbeat.com/events/-/Monochrome-Exhibition-2027/gallery-kunitachi/2027-01-07
-LOCATION:ギャラリー国立
-SUMMARY:「モノクローム展 2027」
-UID:c0314150-db53-4a41-ae3d-56955e18d067@c031.org
-URL:https://www.tokyoartbeat.com/events/-/Monochrome-Exhibition-2027/gallery-kunitachi/2027-01-07
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20270221
-DESCRIPTION:会場: gallery αM\n\nhttps://www.tokyoartbeat.com/events/-/Stop-Look-Back-Face-Forward-Vol-8-Yuki-Hayashi-Light-Place-Time-and-Touch/46-DB4-F93/2026-12-05
-LOCATION:gallery αM
-SUMMARY:「立ち止まり振り返る、そして前を向く vol. 8 林勇気｜光、場所、時間、それから手ざわり」
-UID:96c0e693-4da7-49de-b86d-2ecc5019c6bf@96c0.org
-URL:https://www.tokyoartbeat.com/events/-/Stop-Look-Back-Face-Forward-Vol-8-Yuki-Hayashi-Light-Place-Time-and-Touch/46-DB4-F93/2026-12-05
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270417
-DTEND;VALUE=DATE:20270816
-DESCRIPTION:会場: 国立国際美術館\n\nhttps://www.tokyoartbeat.com/events/-/Lovers/B4547132/2027-04-17
-LOCATION:国立国際美術館
-SUMMARY:「国立国際美術館開館50周年記念展　Lovers」
-UID:7946f902-9274-4881-aaf0-f44f95da1742@7946.org
-URL:https://www.tokyoartbeat.com/events/-/Lovers/B4547132/2027-04-17
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270125
-DESCRIPTION:会場: monade contemporary | 単子現代\n\nhttps://www.tokyoartbeat.com/events/-/Shino-Yanai-Haunted-Listening/monade-contemporary/2027-01-16
-LOCATION:monade contemporary | 単子現代
-SUMMARY:ヤナイシノ 「ホーンテッド・リスニング」
-UID:e5ee3df3-ba72-4b9e-8481-a51bfff3e886@e5ee.org
-URL:https://www.tokyoartbeat.com/events/-/Shino-Yanai-Haunted-Listening/monade-contemporary/2027-01-16
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261228
-DESCRIPTION:会場: sōma（ソーマ）\n\nhttps://www.tokyoartbeat.com/events/-/Whitney-E-George-After-Dark-Kyoto/Soma/2026-12-26
-LOCATION:sōma（ソーマ）
-SUMMARY:ホイットニー・E・ジョージ 「AFTER DARK: KYOTO」
-UID:8ef762ed-ffbd-430c-abcc-5c6134ccdbad@8ef7.org
-URL:https://www.tokyoartbeat.com/events/-/Whitney-E-George-After-Dark-Kyoto/Soma/2026-12-26
+DTEND;VALUE=DATE:20270621
+DESCRIPTION:会場: 鳥取県立美術館\n\nhttps://www.tokyoartbeat.com/events/-/Yoichi-Ochiai-Exhibition/tottori-prefectural-museum-of-art/2027-04-29
+LOCATION:鳥取県立美術館
+SUMMARY:落合陽一 「ﾇﾙ葉集是何物耶：ぬるぬると とぎすりみがく いなばすな いやしけ吉事 万代の祈り」
+UID:2d83e79e-f7ee-40c1-87dd-8b952dc34528@2d83.org
+URL:https://www.tokyoartbeat.com/events/-/Yoichi-Ochiai-Exhibition/tottori-prefectural-museum-of-art/2027-04-29
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261228
@@ -1748,44 +754,98 @@ DTEND;VALUE=DATE:20270102
 DESCRIPTION:会場: KAGANHOTEL\n\nhttps://www.tokyoartbeat.com/events/-/Whitney-E-George-After-Dark-Kyoto/D8-C017-B5/2026-12-28
 LOCATION:KAGANHOTEL
 SUMMARY:ホイットニー・E・ジョージ 「AFTER DARK: KYOTO」
-UID:8cc1e623-f327-415c-a8d4-05de0bc424e7@8cc1.org
+UID:a79aa6ea-e769-4157-bf2b-685e7d015b11@a79a.org
 URL:https://www.tokyoartbeat.com/events/-/Whitney-E-George-After-Dark-Kyoto/D8-C017-B5/2026-12-28
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261205
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270214
+DESCRIPTION:会場: Gallery Nomart（ギャラリーノマル）\n\nhttps://www.tokyoartbeat.com/events/-/Asako-Tanaka-Skyful/gallery-nomart/2027-01-16
+LOCATION:Gallery Nomart（ギャラリーノマル）
+SUMMARY:田中朝子 「skyful」
+UID:dcf391a8-170d-407d-8436-77cc406c625f@dcf3.org
+URL:https://www.tokyoartbeat.com/events/-/Asako-Tanaka-Skyful/gallery-nomart/2027-01-16
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270125
+DESCRIPTION:会場: 8 1/2\n\nhttps://www.tokyoartbeat.com/events/-/Keito-Mitoma-Dont-feel-like-walking-dont-feel-like-sitting/8-1-2/2026-12-19
+LOCATION:8 1/2
+SUMMARY:三苫ケイト 「歩きたくもないけど座りたくもない」
+UID:276f5d4e-564b-49a9-bc5a-0a74bec499df@276f.org
+URL:https://www.tokyoartbeat.com/events/-/Keito-Mitoma-Dont-feel-like-walking-dont-feel-like-sitting/8-1-2/2026-12-19
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270323
+DESCRIPTION:会場: WHAT MUSEUM\n\nhttps://www.tokyoartbeat.com/events/-/We-Are-The-House-Tomoko-Mukaiyama-Fuyuhiko-Takata/37-F34-B73/2027-01-19
+LOCATION:WHAT MUSEUM
+SUMMARY:「WE ARE THE HOUSE―向井山朋子＋高田冬彦（居候）」
+UID:2ee30d79-5509-48d0-9be6-2d848e10a4a2@2ee3.org
+URL:https://www.tokyoartbeat.com/events/-/We-Are-The-House-Tomoko-Mukaiyama-Fuyuhiko-Takata/37-F34-B73/2027-01-19
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261228
+DESCRIPTION:会場: gallery Unfold\n\nhttps://www.tokyoartbeat.com/events/-/Katie-Strachan-Ya-Wen-Tang-Paper-Afterimage/gallery-unfold/2026-12-12
+LOCATION:gallery Unfold
+SUMMARY:ケイト・ストラカン + 湯雅雯 「紙、イメージの先に」
+UID:ee8960ea-485d-4ede-aabc-caf175080871@ee89.org
+URL:https://www.tokyoartbeat.com/events/-/Katie-Strachan-Ya-Wen-Tang-Paper-Afterimage/gallery-unfold/2026-12-12
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270322
+DESCRIPTION:会場: トーキョーアーツアンドスペース本郷\n\nhttps://www.tokyoartbeat.com/events/-/Artists-Contemporary-TOKAS-Vol9-In-all-this-uncertainty/BECBA25-F/2027-02-20
+LOCATION:トーキョーアーツアンドスペース本郷
+SUMMARY:「ACT (Artists Contemporary TOKAS) Vol. 9『どうしましょうか、この不確かな世界で』」
+UID:98ee4d62-89ee-44b5-bbb0-3fb1eeb26a26@98ee.org
+URL:https://www.tokyoartbeat.com/events/-/Artists-Contemporary-TOKAS-Vol9-In-all-this-uncertainty/BECBA25-F/2027-02-20
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270315
+DESCRIPTION:会場: 高松市美術館\n\nhttps://www.tokyoartbeat.com/events/-/Takamatsu-Contemporary-Art-Annual-vol13-Error-Unexpected-Disharmony/5-AC5-F3-C6/2027-01-30
+LOCATION:高松市美術館
+SUMMARY:「高松コンテンポラリーアート・アニュアルvol.13　Error― 予定不調和」
+UID:32a5cbd0-188f-4747-bf5e-1e2425825073@32a5.org
+URL:https://www.tokyoartbeat.com/events/-/Takamatsu-Contemporary-Art-Annual-vol13-Error-Unexpected-Disharmony/5-AC5-F3-C6/2027-01-30
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270308
-DESCRIPTION:会場: NTTインターコミュニケーション・センター [ICC]\n\nhttps://www.ntticc.or.jp/ja/exhibitions/2026/who-decides-what-this-body-is/
-LOCATION:東京都新宿区西新宿3-20-2 東京オペラシティタワー4F
-SUMMARY:わたしの身体はだれのもの？
-UID:be92e188-9530-40b3-88d9-35fb2194f6af@be92.org
-URL:https://www.ntticc.or.jp/ja/exhibitions/2026/who-decides-what-this-body-is/
+DESCRIPTION:会場: 金津創作の森美術館\n\nhttps://www.tokyoartbeat.com/events/-/Akari-Image-Light-in-Nature/kanaz-forest-of-creation/2027-01-16
+LOCATION:金津創作の森美術館
+SUMMARY:「akari image　- あかり‘と’ 光の森 LIGHT IN NATURE」
+UID:85930e82-758d-4d80-893f-810ff1b6a591@8593.org
+URL:https://www.tokyoartbeat.com/events/-/Akari-Image-Light-in-Nature/kanaz-forest-of-creation/2027-01-16
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261031
-DTEND;VALUE=DATE:21000129
-DESCRIPTION:会場: SKAC（SKWAT KAMEARI ART CENTRE）\n\nhttps://www.tokyoartbeat.com/events/-/Me-Space-III/098-E012-E/2026-10-31
-LOCATION:SKAC（SKWAT KAMEARI ART CENTRE）
-SUMMARY:目[mé] 「space III」
-UID:9128d006-f8d6-4299-ac7f-a955f9594089@9128.org
-URL:https://www.tokyoartbeat.com/events/-/Me-Space-III/098-E012-E/2026-10-31
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20270121
+DESCRIPTION:会場: チェコセンター東京\n\nhttps://www.tokyoartbeat.com/events/-/Adam-Vit-Sofie-Tobiasova-Performance/55-A0-BC58/2026-12-10
+LOCATION:チェコセンター東京
+SUMMARY:アダム・ヴィート + ソフィエ・トビアーショヴァ 「Performance」
+UID:7bd84657-454a-405f-a020-cc5367c2ff07@7bd8.org
+URL:https://www.tokyoartbeat.com/events/-/Adam-Vit-Sofie-Tobiasova-Performance/55-A0-BC58/2026-12-10
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270210
-DESCRIPTION:会場: タカ・イシイギャラリー前橋\n\nhttps://www.tokyoartbeat.com/events/-/Hidden-Colors/taka-ishii-gallery-maebashi/2027-01-08
-LOCATION:タカ・イシイギャラリー前橋
-SUMMARY:「隠れた色」
-UID:2ec82578-1f83-4a8b-87a6-d35871fe3bfd@2ec8.org
-URL:https://www.tokyoartbeat.com/events/-/Hidden-Colors/taka-ishii-gallery-maebashi/2027-01-08
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270214
+DESCRIPTION:会場: KANA KAWANISHI GALLERY\n\nhttps://www.tokyoartbeat.com/events/-/Elsewhere-Here/B95-BD06-E/2027-01-16
+LOCATION:KANA KAWANISHI GALLERY
+SUMMARY:「Elsewhere\, Here—ここにある、どこか」
+UID:b476b671-1a16-4df8-b13c-ed78cf90f916@b476.org
+URL:https://www.tokyoartbeat.com/events/-/Elsewhere-Here/B95-BD06-E/2027-01-16
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270117
-DESCRIPTION:会場: 京都精華大学ギャラリー Terra-S\n\nhttps://www.tokyoartbeat.com/events/-/The-Constitution-of-JAPAN-Students-2027/gallery-terra-s-at-kyoto-seika-university/2027-01-08
-LOCATION:京都精華大学ギャラリー Terra-S
-SUMMARY:「日本国憲法展 students 2027」
-UID:3d13d95b-671f-4b07-84dd-96740b777f17@3d13.org
-URL:https://www.tokyoartbeat.com/events/-/The-Constitution-of-JAPAN-Students-2027/gallery-terra-s-at-kyoto-seika-university/2027-01-08
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20270118
+DESCRIPTION:会場: パルムイベントスペース（明和電機ナンセンスファクトリーin武蔵小山）\n\nhttps://www.tokyoartbeat.com/events/-/Maywa-Denki-Machines-Made-to-Order/Palm-Event-Space-Maywa-Denki-Nonsense-Factory-in-Musashikoyama/2026-11-22
+LOCATION:パルムイベントスペース（明和電機ナンセンスファクトリーin武蔵小山）
+SUMMARY:「明和電機 受注で作った機械たち展」
+UID:932a7bf6-8bde-439f-a378-98e7840facba@932a.org
+URL:https://www.tokyoartbeat.com/events/-/Maywa-Denki-Machines-Made-to-Order/Palm-Event-Space-Maywa-Denki-Nonsense-Factory-in-Musashikoyama/2026-11-22
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261128
@@ -1793,17 +853,44 @@ DTEND;VALUE=DATE:20270201
 DESCRIPTION:会場: 群馬県立近代美術館\n\nhttps://www.tokyoartbeat.com/events/-/Eugene-Boudin-Father-of-Impressionism/DDBF061-C/2026-11-28
 LOCATION:群馬県立近代美術館
 SUMMARY:「ウジェーヌ・ブーダン展 印象派の父 ―― 光を求めて」
-UID:d397d888-d002-4e2f-9d33-09631be4b429@d397.org
+UID:7509d7de-6080-45bd-84c5-61652457fdc1@7509.org
 URL:https://www.tokyoartbeat.com/events/-/Eugene-Boudin-Father-of-Impressionism/DDBF061-C/2026-11-28
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20270117
-DESCRIPTION:会場: PARCEL\n\nhttps://www.tokyoartbeat.com/events/-/Bien-Three-Flames-1/E13-C4-A67/2026-11-04
-LOCATION:PARCEL
-SUMMARY:BIEN 「Three flames +1」
-UID:1182df66-f75d-4c5a-843d-d060b88b0166@1182.org
-URL:https://www.tokyoartbeat.com/events/-/Bien-Three-Flames-1/E13-C4-A67/2026-11-04
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270517
+DESCRIPTION:会場: 東京都現代美術館\n\nhttps://www.tokyoartbeat.com/events/-/Hans-Haacke-Information-Flow/4-A4-AABB8/2027-02-06
+LOCATION:東京都現代美術館
+SUMMARY: 「ハンス・ハーケ：インフォメーション・フロー」
+UID:f060b308-27fb-45e5-9b3c-dc6826389715@f060.org
+URL:https://www.tokyoartbeat.com/events/-/Hans-Haacke-Information-Flow/4-A4-AABB8/2027-02-06
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20270405
+DESCRIPTION:会場: 益子陶芸美術館 / 陶芸メッセ・益子\n\nhttps://www.tokyoartbeat.com/events/-/Jennifer-Lee-Shades-of-Earth/20-CF85-B6/2026-12-13
+LOCATION:益子陶芸美術館 / 陶芸メッセ・益子
+SUMMARY:「ジェニファー・リー　土の陰影」
+UID:3fde7584-abe3-417a-8041-75b3661a94b5@3fde.org
+URL:https://www.tokyoartbeat.com/events/-/Jennifer-Lee-Shades-of-Earth/20-CF85-B6/2026-12-13
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270816
+DESCRIPTION:本展では、2016年度に寄贈によって収蔵したダムタイプの中心的メンバー、古橋悌二（ふるはしていじ 1960-1995）の映像インスタレーション《LOVERS》（1994/2001）を収蔵後、国立国際美術館で初公開します。「Lovers」という展覧会タイトルはこの作品に由来しています。 「Lovers」は恋人たちや愛しあう人々を指す言葉ですが、愛はすれ違いや苦痛とも切り離すことができません。\n\n会場: アートアジェンダ\n\nhttps://www.artagenda.jp/exhibition/detail/13197
+LOCATION:アートアジェンダ
+SUMMARY:国立国際美術館開館50周年記念展「Lovers」
+UID:8be5fc9c-cc80-478a-904e-b22b3f9dda91@8be5.org
+URL:https://www.artagenda.jp/exhibition/detail/13197
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270219
+DESCRIPTION:会場: ISSEY MIYAKE KYOTO | KURA\n\nhttps://www.tokyoartbeat.com/events/-/Within-and-Without-Ma/issey-miyake-kyoto-or-kura/2027-01-05
+LOCATION:ISSEY MIYAKE KYOTO | KURA
+SUMMARY:「間のあたり」
+UID:e7308512-ef40-4038-9389-d10290d03c42@e730.org
+URL:https://www.tokyoartbeat.com/events/-/Within-and-Without-Ma/issey-miyake-kyoto-or-kura/2027-01-05
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270114
@@ -1811,17 +898,98 @@ DTEND;VALUE=DATE:20270118
 DESCRIPTION:会場: OGU MAG\n\nhttps://www.tokyoartbeat.com/events/-/Recollection-of-Layers/504-CB5-A2/2027-01-14
 LOCATION:OGU MAG
 SUMMARY:「階層の回想」
-UID:d9e7d962-f40e-4713-b127-d50b469e6be7@d9e7.org
+UID:77edfd3b-06d1-48f1-991e-720512a8772d@77ed.org
 URL:https://www.tokyoartbeat.com/events/-/Recollection-of-Layers/504-CB5-A2/2027-01-14
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270412
-DESCRIPTION:会場: 永青文庫\n\nhttps://www.tokyoartbeat.com/events/-/Four-Generations-of-the-Hosokawa-Family/EF473101/2027-01-16
-LOCATION:永青文庫
-SUMMARY:「細川家四代展 ―護立・護貞・護熙・護光―」
-UID:b64b2276-4fa3-4256-b789-4a7e3318c096@b64b.org
-URL:https://www.tokyoartbeat.com/events/-/Four-Generations-of-the-Hosokawa-Family/EF473101/2027-01-16
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270110
+DESCRIPTION:会場: Artist Cafe Fukuoka\n\nhttps://www.tokyoartbeat.com/events/-/Haku-Kato-One-with-many/artist-cafe-fukuoka/2027-01-06
+LOCATION:Artist Cafe Fukuoka
+SUMMARY:加藤白 「One with many - ひとつは、いくつもとまざる」
+UID:2965f07b-3a4f-4795-860d-4250cfdbdce8@2965.org
+URL:https://www.tokyoartbeat.com/events/-/Haku-Kato-One-with-many/artist-cafe-fukuoka/2027-01-06
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20270323
+DESCRIPTION:会場: 西脇市岡之山美術館\n\nhttps://www.tokyoartbeat.com/events/-/Yokoo-Tadanori-Collection-VII/nishiwaki-okanoyama-museum-of-art/2026-12-20
+LOCATION:西脇市岡之山美術館
+SUMMARY:「『にしわき横尾忠則コレクションⅦ』展　－光と闇のユートピア－」
+UID:3c2dfb0a-cf01-49c5-b4d2-fa2bfe5aee03@3c2d.org
+URL:https://www.tokyoartbeat.com/events/-/Yokoo-Tadanori-Collection-VII/nishiwaki-okanoyama-museum-of-art/2026-12-20
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261228
+DESCRIPTION:会場: callbox\n\nhttps://www.tokyoartbeat.com/events/-/Akiko-Iijima-Exhibition/callbox/2026-12-05
+LOCATION:callbox
+SUMMARY:飯島暉子 「都会」
+UID:6b4d6968-1400-429e-a442-ee6c232b0540@6b4d.org
+URL:https://www.tokyoartbeat.com/events/-/Akiko-Iijima-Exhibition/callbox/2026-12-05
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270201
+DESCRIPTION:ISSEY MIYAKE SHINJUKUのSHIKAKUでは、ISSEY MIYAKEによる展示「間のあたり」を開催します。 ISSEY MIYAKE 2027年春夏コレクション「Figure of Ma —間のかたち—」は、一枚の大きな布と戯れるなかで体験した「間」がもたらす豊かさと、名状しがたい心躍る感覚を、服づくりの拠り所にしています。\n\n会場: ISSEY MIYAKE SHINJUKU | SHIKAKU東京\n\nhttps://artscape.jp/exhibitions/86184/
+LOCATION:ISSEY MIYAKE SHINJUKU | SHIKAKU東京
+SUMMARY:ISSEY MIYAKE「間のあたり」
+UID:53a2184d-3996-4022-af26-0ade5c8b98c6@53a2.org
+URL:https://artscape.jp/exhibitions/86184/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270114
+DESCRIPTION:会場: FOAM CONTEMPORARY\n\nhttps://www.tokyoartbeat.com/events/-/Ayaka-Endo-Between-light-and-silence-where-the-sheep-go/foam-contemporary/2026-12-19
+LOCATION:FOAM CONTEMPORARY
+SUMMARY:遠藤文香 「羊たちのゆくえ ― 光と沈黙のあいだで」
+UID:49b18c6b-bea2-48a8-a9b5-25920633421f@49b1.org
+URL:https://www.tokyoartbeat.com/events/-/Ayaka-Endo-Between-light-and-silence-where-the-sheep-go/foam-contemporary/2026-12-19
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270208
+DESCRIPTION:会場: 京都府京都文化博物館\n\nhttps://www.tokyoartbeat.com/events/-/Kyoto-Art-for-Tomorrow-2027/FFEE128-A/2027-01-23
+LOCATION:京都府京都文化博物館
+SUMMARY:「Kyoto Art for Tomorrow 2027 －京都府新鋭選抜展－」
+UID:88e1ae49-011c-4dbf-9620-be4bea0bee31@88e1.org
+URL:https://www.tokyoartbeat.com/events/-/Kyoto-Art-for-Tomorrow-2027/FFEE128-A/2027-01-23
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20280131
+DESCRIPTION:会場: アーティゾン美術館\n\nhttps://www.tokyoartbeat.com/events/-/New-Objectivity-Art-Scene-of-1960-1970/FA482-B8-B/2027-10-16
+LOCATION:アーティゾン美術館
+SUMMARY:「New Objectivity —1960–70年代のアートシーン」
+UID:9392b4d4-2f10-46d6-b039-e39d61c33aad@9392.org
+URL:https://www.tokyoartbeat.com/events/-/New-Objectivity-Art-Scene-of-1960-1970/FA482-B8-B/2027-10-16
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270329
+DESCRIPTION:5F ロビー「アート＆サイエンス・クロノロジー」，HIVE視聴コーナーなどのご鑑賞は無料です．\n\n会場: NTTインターコミュニケーション・センター [ICC]\n\nhttps://www.ntticc.or.jp/ja/exhibitions/2026/5th-floor-lobby-from-dec-05-2026/
+LOCATION:東京都新宿区西新宿3-20-2 東京オペラシティタワー4F
+SUMMARY:5Fロビー 無料展示エリア
+UID:e16c6e40-69d0-4c79-b46f-349b9168f599@e16c.org
+URL:https://www.ntticc.or.jp/ja/exhibitions/2026/5th-floor-lobby-from-dec-05-2026/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270210
+DESCRIPTION:会場: タカ・イシイギャラリー前橋\n\nhttps://www.tokyoartbeat.com/events/-/Hidden-Colors/taka-ishii-gallery-maebashi/2027-01-08
+LOCATION:タカ・イシイギャラリー前橋
+SUMMARY:「隠れた色」
+UID:706bbaaa-2c3b-422c-b526-1f54eb31b84e@706b.org
+URL:https://www.tokyoartbeat.com/events/-/Hidden-Colors/taka-ishii-gallery-maebashi/2027-01-08
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270401
+DESCRIPTION:会場: 十和田市現代美術館\n\nhttps://www.tokyoartbeat.com/events/-/Steve-Bishop-3-Films-About-Buildings/676-BEFE4/2026-12-05
+LOCATION:十和田市現代美術館
+SUMMARY:「スティーヴ・ビショップ　建物をめぐる3つのフィルム 」
+UID:9b7eceb9-b929-4851-9cb0-caf4cf1f880b@9b7e.org
+URL:https://www.tokyoartbeat.com/events/-/Steve-Bishop-3-Films-About-Buildings/676-BEFE4/2026-12-05
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270108
@@ -1829,16 +997,759 @@ DTEND;VALUE=DATE:20270118
 DESCRIPTION:会場: 市民ギャラリー矢田\n\nhttps://www.tokyoartbeat.com/events/-/Within-the-Wrapped-Range-of-Touch/nagoya-citizens-gallery-yada/2027-01-08
 LOCATION:市民ギャラリー矢田
 SUMMARY:「包まれた触れ幅に」
-UID:cb5c6a1f-1f7f-442c-b3f5-1f484f2427da@cb5c.org
+UID:b14def23-4f76-436c-af86-ed378a3aa8c0@b14d.org
 URL:https://www.tokyoartbeat.com/events/-/Within-the-Wrapped-Range-of-Touch/nagoya-citizens-gallery-yada/2027-01-08
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20270222
-DESCRIPTION:会場: 北九州市立美術館\n\nhttps://www.tokyoartbeat.com/events/-/The-Great-Suzuki-Matsuo-Exhibition-A-Tour-of-Suzuki-Matsuos-Mind/kitakyushu-municipal-museum-of-art/2026-12-15
-LOCATION:北九州市立美術館
-SUMMARY:「大・松尾スズキ展　－松尾スズキの脳内観光－」
-UID:82e1dbf5-0b07-4bd2-bc75-afb090f82144@82e1.org
-URL:https://www.tokyoartbeat.com/events/-/The-Great-Suzuki-Matsuo-Exhibition-A-Tour-of-Suzuki-Matsuos-Mind/kitakyushu-municipal-museum-of-art/2026-12-15
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270118
+DESCRIPTION:会場: 伏見港「珊瑚庵」\n\nhttps://www.tokyoartbeat.com/events/-/Coral-Islands-Science-and-Art-Biennale-2026-27-Kyoto-Touring-Exhibition/fushimi-port-sangoan/2027-01-09
+LOCATION:伏見港「珊瑚庵」
+SUMMARY:「さんごの島科学芸術祭2026-27 京都巡回展」
+UID:39d1091d-0d72-4e18-8139-076c93ba0cc5@39d1.org
+URL:https://www.tokyoartbeat.com/events/-/Coral-Islands-Science-and-Art-Biennale-2026-27-Kyoto-Touring-Exhibition/fushimi-port-sangoan/2027-01-09
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270215
+DESCRIPTION:会場: 21_21 DESIGN SIGHT\n\nhttps://www.tokyoartbeat.com/events/-/Absent-yet-Present/F994-A9-B7/2027-01-16
+LOCATION:21_21 DESIGN SIGHT
+SUMMARY:「Absent yet Present」
+UID:7498d7bf-b620-4203-91c9-ea19c9c8b84b@7498.org
+URL:https://www.tokyoartbeat.com/events/-/Absent-yet-Present/F994-A9-B7/2027-01-16
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20270110
+DESCRIPTION:会場: Take Ninagawa\n\nhttps://www.tokyoartbeat.com/events/-/Koji-Kamoji-Everyday-Life/FA8-AE572/2026-11-04
+LOCATION:Take Ninagawa
+SUMMARY:鴨治晃次 「Everyday Life」
+UID:48c0fecf-c48a-42e0-83a7-8f502d7ac20f@48c0.org
+URL:https://www.tokyoartbeat.com/events/-/Koji-Kamoji-Everyday-Life/FA8-AE572/2026-11-04
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20270125
+DESCRIPTION:会場: 本郷新記念札幌彫刻美術館\n\nhttps://www.tokyoartbeat.com/events/-/Tactile-Sensation-A-Window-Linking-Self-and-Outside-World/hongo-shin-memorial-museum-of-sculpture-sapporo/2026-10-10
+LOCATION:本郷新記念札幌彫刻美術館
+SUMMARY:「触覚的感覚―私と外をつなぐ窓」
+UID:8498b5cc-ab37-401e-a41b-f3404c844295@8498.org
+URL:https://www.tokyoartbeat.com/events/-/Tactile-Sensation-A-Window-Linking-Self-and-Outside-World/hongo-shin-memorial-museum-of-sculpture-sapporo/2026-10-10
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20270301
+DESCRIPTION:会場: 清春芸術村\n\nhttps://www.tokyoartbeat.com/events/-/Side-Core-Twilight-Objects/5-DA4-C3-CA/2026-11-14
+LOCATION:清春芸術村
+SUMMARY:SIDE CORE 「Twilight Objects」
+UID:c92c8d6f-7363-4b1c-8b4b-efe7963e062e@c92c.org
+URL:https://www.tokyoartbeat.com/events/-/Side-Core-Twilight-Objects/5-DA4-C3-CA/2026-11-14
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270127
+DESCRIPTION:会場: CHODEMI （朝鮮大学校美術科）\n\nhttps://www.tokyoartbeat.com/events/-/DeclareInstall/F428-ECD1/2027-01-20
+LOCATION:CHODEMI （朝鮮大学校美術科）
+SUMMARY:「ディクレア/インストール」
+UID:720e8a59-2617-429c-9431-0b759c6ff232@720e.org
+URL:https://www.tokyoartbeat.com/events/-/DeclareInstall/F428-ECD1/2027-01-20
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270405
+DESCRIPTION:会場: 群馬県立近代美術館\n\nhttps://www.tokyoartbeat.com/events/-/Guo-Jialing-Blank-Line/DDBF061-C/2027-01-23
+LOCATION:群馬県立近代美術館
+SUMMARY:「郭家伶 空白行」
+UID:f9e561d5-273c-4ae6-96e1-85a80b531340@f9e5.org
+URL:https://www.tokyoartbeat.com/events/-/Guo-Jialing-Blank-Line/DDBF061-C/2027-01-23
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261228
+DESCRIPTION:会場: Kusakabe Gallery\n\nhttps://www.tokyoartbeat.com/events/-/Ng-Kaho-Exhibition/kusakabe-gallery/2026-12-17
+LOCATION:Kusakabe Gallery
+SUMMARY:伍嘉浩 「光を通す、光を象る」
+UID:12ac4d49-e062-4d02-aad7-dda32873b6c5@12ac.org
+URL:https://www.tokyoartbeat.com/events/-/Ng-Kaho-Exhibition/kusakabe-gallery/2026-12-17
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261228
+DESCRIPTION:会場: MEDIA SHOP | gallery\n\nhttps://www.tokyoartbeat.com/events/-/Chihiro-Homuta-Watermelon-and-Infrastructure/media-shop-or-gallery/2026-12-23
+LOCATION:MEDIA SHOP | gallery
+SUMMARY:誉田千尋 「西瓜と下部構造」
+UID:fae11fcf-0aa0-4657-ba6c-7c05ddd232c1@fae1.org
+URL:https://www.tokyoartbeat.com/events/-/Chihiro-Homuta-Watermelon-and-Infrastructure/media-shop-or-gallery/2026-12-23
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270531
+DESCRIPTION:会場: 豊田市美術館\n\nhttps://www.tokyoartbeat.com/events/-/Haru-to-Un-nun-Spring-Into-Vagueness/4152-D332/2027-02-27
+LOCATION:豊田市美術館
+SUMMARY:「春と云々」
+UID:2d913e95-19d2-4e1e-b9a9-5cf82d1e85e8@2d91.org
+URL:https://www.tokyoartbeat.com/events/-/Haru-to-Un-nun-Spring-Into-Vagueness/4152-D332/2027-02-27
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20270118
+DESCRIPTION:会場: HR\n\nhttps://www.tokyoartbeat.com/events/-/Tuomas-A-Laitinen-Oto-no-Genei-Phantom-Sound/hr/2026-11-28
+LOCATION:HR
+SUMMARY:トゥオマス・A・ライティネン 「Oto no Genei 音の幻影」
+UID:1dcbd121-5cfb-4d51-bce5-cd1d18a5a94b@1dcb.org
+URL:https://www.tokyoartbeat.com/events/-/Tuomas-A-Laitinen-Oto-no-Genei-Phantom-Sound/hr/2026-11-28
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270215
+DESCRIPTION:会場: 京都精華大学\n\nhttps://www.tokyoartbeat.com/events/-/Kyoto-Seika-University-Graduation-Exhibition-2027/kyoto-seika-university/2027-02-10
+LOCATION:京都精華大学
+SUMMARY:「京都精華大学展2027 ―卒業・修了発表展―」
+UID:45e7a46d-babb-4bc0-a1a2-6c4b2c336845@45e7.org
+URL:https://www.tokyoartbeat.com/events/-/Kyoto-Seika-University-Graduation-Exhibition-2027/kyoto-seika-university/2027-02-10
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20270301
+DESCRIPTION:会場: 資生堂ギャラリー\n\nhttps://www.tokyoartbeat.com/events/-/From-When-is-Now-Settai-Komura-and-Takuro-Tamayama/8-FD4795-B/2026-11-03
+LOCATION:資生堂ギャラリー
+SUMMARY:「今はいつのことか―小村雪岱と玉山拓郎」
+UID:faca622a-0d2c-44b4-a5e0-3ce67dbd969b@faca.org
+URL:https://www.tokyoartbeat.com/events/-/From-When-is-Now-Settai-Komura-and-Takuro-Tamayama/8-FD4795-B/2026-11-03
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270504
+DESCRIPTION:会場: NT函館\n\nhttps://wiki.nicotech.jp/nico_tech/?NT%E5%87%BD%E9%A4%A82027
+LOCATION:NT函館
+SUMMARY:NT函館2027
+UID:214a9f9f-2392-41a5-ba60-fabcaac3f301@214a.org
+URL:https://wiki.nicotech.jp/nico_tech/?NT%E5%87%BD%E9%A4%A82027
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20270112
+DESCRIPTION:会場: アートラボあいち\n\nhttps://www.tokyoartbeat.com/events/-/Resonant-Undercurrents/art-lab-aichi/2026-11-13
+LOCATION:アートラボあいち
+SUMMARY:「通奏する気配 / Resonant Undercurrents」
+UID:c1a1314a-e9a4-4ebd-95a6-f933b0fa16fd@c1a1.org
+URL:https://www.tokyoartbeat.com/events/-/Resonant-Undercurrents/art-lab-aichi/2026-11-13
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20270117
+DESCRIPTION:会場: PARCEL\n\nhttps://www.tokyoartbeat.com/events/-/Bien-Three-Flames-1/E13-C4-A67/2026-11-04
+LOCATION:PARCEL
+SUMMARY:BIEN 「Three flames +1」
+UID:499c4d4b-9425-49f7-a386-e6947403ddef@499c.org
+URL:https://www.tokyoartbeat.com/events/-/Bien-Three-Flames-1/E13-C4-A67/2026-11-04
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270801
+DESCRIPTION:会場: NT札幌\n\nhttps://wiki.nicotech.jp/nico_tech/?NT%E6%9C%AD%E5%B9%8C2027
+LOCATION:NT札幌
+SUMMARY:NT札幌2027
+UID:75ab2db5-3627-460d-afa9-1a8823600b0b@75ab.org
+URL:https://wiki.nicotech.jp/nico_tech/?NT%E6%9C%AD%E5%B9%8C2027
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261228
+DESCRIPTION:会場: LOOPHOLE\n\nhttps://www.tokyoartbeat.com/events/-/Lagoon-Autumn/5-F8-FC906/2026-11-21
+LOCATION:LOOPHOLE
+SUMMARY:「ラグーンオータム」
+UID:12986d64-5a41-4159-821e-f43a609a0dcd@1298.org
+URL:https://www.tokyoartbeat.com/events/-/Lagoon-Autumn/5-F8-FC906/2026-11-21
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20270314
+DESCRIPTION:会場: 駐日韓国大使館 韓国文化院\n\nhttps://www.tokyoartbeat.com/events/-/Lee-Walchong-Days-Bathed-in-Light/6068-A876/2026-11-26
+LOCATION:駐日韓国大使館 韓国文化院
+SUMMARY:「画家 李曰鐘 光に染まる日常」
+UID:61e3a4fc-799e-4f80-9328-f48060823dc9@61e3.org
+URL:https://www.tokyoartbeat.com/events/-/Lee-Walchong-Days-Bathed-in-Light/6068-A876/2026-11-26
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270210
+DESCRIPTION:会場: Gallery & Bakery Tokyo 8分\n\nhttps://www.tokyoartbeat.com/events/-/Mai-Yoneyama-Raw/gallery-and-bakery-tokyo-8min/2026-12-05
+LOCATION:Gallery & Bakery Tokyo 8分
+SUMMARY:米山舞 「RAW」
+UID:f9d70abd-7fe4-4c2a-a50d-8331e31fe610@f9d7.org
+URL:https://www.tokyoartbeat.com/events/-/Mai-Yoneyama-Raw/gallery-and-bakery-tokyo-8min/2026-12-05
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270219
+DESCRIPTION:ISSEY MIYAKE KYOTOのKURAではKURA展「間のあたり」を開催します。 ISSEY MIYAKE 2027年春夏コレクション「Figure of Ma —間のかたち—」は、一枚の大きな布と戯れるなかで体験した「間」がもたらす豊かさと、名状しがたい心躍る感覚を、服づくりの拠り所にしています。その豊かさを探るため、作曲家・ピアニストの中野公揮氏を迎え、音楽と衣服の対話を重ねました。\n\n会場: ISSEY MIYAKE KYOTO | KURA京都\n\nhttps://artscape.jp/exhibitions/86274/
+LOCATION:ISSEY MIYAKE KYOTO | KURA京都
+SUMMARY:「間のあたり」
+UID:1bd085fd-0a5c-41cb-b40c-02d8b469b499@1bd0.org
+URL:https://artscape.jp/exhibitions/86274/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20270524
+DESCRIPTION:会場: 早稲田大学 国際文学館（村上春樹ライブラリー）\n\nhttps://www.tokyoartbeat.com/events/-/One-of-a-Kind-Editions-of-Haruki-Murakamis-What-I-Talk-About-When-I-Talk-About-Running/EC4-E249-E/2026-11-19
+LOCATION:早稲田大学 国際文学館（村上春樹ライブラリー）
+SUMMARY:「ものづくりが物語に生命を宿す 村上春樹『走ることについて語るときに僕の語ること』特装版の世界」
+UID:5efec130-914a-4c2f-aeed-fab449467db4@5efe.org
+URL:https://www.tokyoartbeat.com/events/-/One-of-a-Kind-Editions-of-Haruki-Murakamis-What-I-Talk-About-When-I-Talk-About-Running/EC4-E249-E/2026-11-19
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20270112
+DESCRIPTION:会場: 京都芸術センター\n\nhttps://www.tokyoartbeat.com/events/-/Koki-Tanaka-No-Time-to-Sleep-Time-to-Sleep/5-AC3-CED1/2026-11-06
+LOCATION:京都芸術センター
+SUMMARY:田中功起 「時間がない（ときに眠ること）」
+UID:8086ea3e-d495-4188-8e94-d0e9d3d5f58e@8086.org
+URL:https://www.tokyoartbeat.com/events/-/Koki-Tanaka-No-Time-to-Sleep-Time-to-Sleep/5-AC3-CED1/2026-11-06
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270201
+DESCRIPTION:会場: アートスペース　月だいたい八日\n\nhttps://www.tokyoartbeat.com/events/-/Toshiki-Horibe-ONI-On-Ichikawa-Beginning-with-A-A-Dialogue-of-Sensibilities/tsukihachigallery/2027-01-10
+LOCATION:アートスペース　月だいたい八日
+SUMMARY:堀部敏樹 + O.N.I.（On Ichikawa） 「はじまりのA 〜感性の対話」展
+UID:65362c9b-3132-496d-aa37-97c79c4493df@6536.org
+URL:https://www.tokyoartbeat.com/events/-/Toshiki-Horibe-ONI-On-Ichikawa-Beginning-with-A-A-Dialogue-of-Sensibilities/tsukihachigallery/2027-01-10
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261228
+DESCRIPTION:会場: E&Y Gallery\n\nhttps://www.tokyoartbeat.com/events/-/Wade-and-Leta-DOT-DOT-DOT/EY-Gallery/2026-12-11
+LOCATION:E&Y Gallery
+SUMMARY:ウェイドアンドリタ 「DOT\, DOT\, DOT」
+UID:28246f37-a86c-4be0-9d3d-91a55753b0ed@2824.org
+URL:https://www.tokyoartbeat.com/events/-/Wade-and-Leta-DOT-DOT-DOT/EY-Gallery/2026-12-11
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20270323
+DESCRIPTION:会場: MoN Takanawa: The Museum of Narratives\n\nhttps://www.tokyoartbeat.com/events/-/Feel-the-Sound/mon-takanawa-the-museum-of-narratives/2026-11-20
+LOCATION:MoN Takanawa: The Museum of Narratives
+SUMMARY:「Feel the Sound」
+UID:7749f5bc-00d0-4992-9a8b-cbfe875345f7@7749.org
+URL:https://www.tokyoartbeat.com/events/-/Feel-the-Sound/mon-takanawa-the-museum-of-narratives/2026-11-20
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20270125
+DESCRIPTION:会場: アートギャラリーミヤウチ\n\nhttps://www.tokyoartbeat.com/events/-/Ryoko-Yashima-Pig-Elder-Marriage/art-gallery-miyauchi/2026-11-14
+LOCATION:アートギャラリーミヤウチ
+SUMMARY:八島良子 「豚と老人、結婚」
+UID:9ff90202-f86a-4df1-9451-e06b92df4acb@9ff9.org
+URL:https://www.tokyoartbeat.com/events/-/Ryoko-Yashima-Pig-Elder-Marriage/art-gallery-miyauchi/2026-11-14
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270912
+DESCRIPTION:会場: 2027VR学会\n\nhttps://wiki.nicotech.jp/nico_tech/?2027VR%E5%AD%A6%E4%BC%9A
+LOCATION:2027VR学会
+SUMMARY:2027VR学会
+UID:dea1d4c5-986f-489d-b858-d7e0f6c9db44@dea1.org
+URL:https://wiki.nicotech.jp/nico_tech/?2027VR%E5%AD%A6%E4%BC%9A
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270301
+DESCRIPTION:会場: 埼玉県立近代美術館\n\nhttps://www.tokyoartbeat.com/events/-/MOMAS-Collection/25-A28-FDD/2026-12-05
+LOCATION:埼玉県立近代美術館
+SUMMARY:「MOMASコレクション モネ没後100年によせて －光を描く/ 雪月風花を愛でる ―大熊家コレクションから」
+UID:50f8673b-3f89-4a5e-956e-ec8b500bbeae@50f8.org
+URL:https://www.tokyoartbeat.com/events/-/MOMAS-Collection/25-A28-FDD/2026-12-05
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20270329
+DESCRIPTION:森美術館ではニューヨークのソロモン・R・グッゲンハイム財団の協力のもと「森万里子：燦燦（さんさん）」を開催します。本展は、日本では東京都現代美術館での「森万里子 ピュアランド」（2002年）以来24年ぶりの大規模個展となり、30年以上にわたる活動のなかから40点の作品を紹介するものです。\n\n会場: 森美術館\n\nhttps://www.mori.art.museum/jp/exhibitions/marikomori/index.html
+LOCATION:東京都港区六本木6-10-1 六本木ヒルズ森タワー53F
+SUMMARY:森万里子：燦燦
+UID:70fb9218-e4ad-4f99-920d-00d21ad5451c@70fb.org
+URL:https://www.mori.art.museum/jp/exhibitions/marikomori/index.html
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20270118
+DESCRIPTION:会場: MOMENT Contemporary Art Center\n\nhttps://www.tokyoartbeat.com/events/-/Fanny-Terno-Look-After/moment-contemporary-art-center/2026-11-28
+LOCATION:MOMENT Contemporary Art Center
+SUMMARY:ファニー・テルノ 「LOOKING AFTER」
+UID:c75b2690-aa28-40e4-8dbf-3716fd515646@c75b.org
+URL:https://www.tokyoartbeat.com/events/-/Fanny-Terno-Look-After/moment-contemporary-art-center/2026-11-28
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270816
+DESCRIPTION:会場: 国立国際美術館\n\nhttps://www.tokyoartbeat.com/events/-/Lovers/B4547132/2027-04-17
+LOCATION:国立国際美術館
+SUMMARY:「国立国際美術館開館50周年記念展　Lovers」
+UID:537c786e-1870-4a76-af19-6515c22e9f64@537c.org
+URL:https://www.tokyoartbeat.com/events/-/Lovers/B4547132/2027-04-17
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270118
+DESCRIPTION:会場: Gallery NOOOG（ギャラリーノーグ）\n\nhttps://www.tokyoartbeat.com/events/-/Mana-Yamane-A-Townscape-of-Ceramic-Towers/gallery-nooog/2027-01-09
+LOCATION:Gallery NOOOG（ギャラリーノーグ）
+SUMMARY:山根真奈 「陶の塔の街の風景」
+UID:fd22e7bf-5d4b-4509-b4bc-3956f5c2ca2a@fd22.org
+URL:https://www.tokyoartbeat.com/events/-/Mana-Yamane-A-Townscape-of-Ceramic-Towers/gallery-nooog/2027-01-09
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20270209
+DESCRIPTION:会場: LAVENDER OPENER CHAIR\n\nhttps://www.tokyoartbeat.com/events/-/Jennifer-Gelardo-Word-is-precious-means/7783-BBB9/2026-12-12
+LOCATION:LAVENDER OPENER CHAIR
+SUMMARY:ジェニファー・ジェラルド 「Word is precious means」
+UID:a69cea96-4805-4d3d-a8a6-2e629c4fd773@a69c.org
+URL:https://www.tokyoartbeat.com/events/-/Jennifer-Gelardo-Word-is-precious-means/7783-BBB9/2026-12-12
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270114
+DESCRIPTION:会場: MoN Takanawa: The Museum of Narratives\n\nhttps://www.tokyoartbeat.com/events/-/Record-Jackets-Memories-of-Music-That-Shaped-an-Era/mon-takanawa-the-museum-of-narratives/2026-12-24
+LOCATION:MoN Takanawa: The Museum of Narratives
+SUMMARY:「レコード・ジャケット～時代を彩った音楽の記憶～」
+UID:3f77e954-cfe6-474a-ab7e-2134ba867b5e@3f77.org
+URL:https://www.tokyoartbeat.com/events/-/Record-Jackets-Memories-of-Music-That-Shaped-an-Era/mon-takanawa-the-museum-of-narratives/2026-12-24
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261228
+DESCRIPTION:会場: sōma（ソーマ）\n\nhttps://www.tokyoartbeat.com/events/-/Whitney-E-George-After-Dark-Kyoto/Soma/2026-12-26
+LOCATION:sōma（ソーマ）
+SUMMARY:ホイットニー・E・ジョージ 「AFTER DARK: KYOTO」
+UID:3dc1202b-01f5-4025-bbc3-8cea580379e5@3dc1.org
+URL:https://www.tokyoartbeat.com/events/-/Whitney-E-George-After-Dark-Kyoto/Soma/2026-12-26
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270531
+DESCRIPTION:会場: 石本藤雄デザインミュージアム\n\nhttps://www.tokyoartbeat.com/events/-/Opening-Commemorative-Exhibition-The-Story-of-Fujiwo-Ishimoto-I-little-things-afoot/Fujiwo-Ishimoto-Design-Museum/2026-12-19
+LOCATION:石本藤雄デザインミュージアム
+SUMMARY:「開館記念展｜いしもとふじお物語 I　−あしもとへのまなざし−」
+UID:3ecab659-354a-4041-a91b-12b8f27def50@3eca.org
+URL:https://www.tokyoartbeat.com/events/-/Opening-Commemorative-Exhibition-The-Story-of-Fujiwo-Ishimoto-I-little-things-afoot/Fujiwo-Ishimoto-Design-Museum/2026-12-19
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20270123
+DESCRIPTION:会場: アートフロントギャラリー\n\nhttps://www.tokyoartbeat.com/events/-/Tadashi-Kawamata-Kawamata-Archive-2026/C72-F2623/2026-11-03
+LOCATION:アートフロントギャラリー
+SUMMARY:川俣正 「Kawamata Archive 2026」
+UID:a04f4452-774a-4f7f-9aef-e9533a5631cc@a04f.org
+URL:https://www.tokyoartbeat.com/events/-/Tadashi-Kawamata-Kawamata-Archive-2026/C72-F2623/2026-11-03
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270329
+DESCRIPTION:「リサーチ・コンプレックス NTT R＆D @ICC」は，2017年度の展示から開始された，NTTの研究所の先進的な取り組みをICCの展示活動の中で紹介し，未来の社会へ向けたコンセプトを提案する…\n\n会場: NTTインターコミュニケーション・センター [ICC]\n\nhttps://www.ntticc.or.jp/ja/exhibitions/2026/beyond-embodiment-from-dec-05-2026/
+LOCATION:東京都新宿区西新宿3-20-2 東京オペラシティタワー4F
+SUMMARY:リサーチ・コンプレックス NTT R＆D @ICC「身体性BEYOND」
+UID:75d18b85-b24e-47c8-a9f0-a63574321766@75d1.org
+URL:https://www.ntticc.or.jp/ja/exhibitions/2026/beyond-embodiment-from-dec-05-2026/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270113
+DESCRIPTION:会場: ギャラリー国立\n\nhttps://www.tokyoartbeat.com/events/-/Monochrome-Exhibition-2027/gallery-kunitachi/2027-01-07
+LOCATION:ギャラリー国立
+SUMMARY:「モノクローム展 2027」
+UID:a8d7640d-d5eb-4659-9b0a-40713daf5b62@a8d7.org
+URL:https://www.tokyoartbeat.com/events/-/Monochrome-Exhibition-2027/gallery-kunitachi/2027-01-07
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20270118
+DESCRIPTION:会場: soco1010（ソウコセンジュ）\n\nhttps://www.tokyoartbeat.com/events/-/Lina-Uchida-Solo-Vacation/049-BB075/2026-12-27
+LOCATION:soco1010（ソウコセンジュ）
+SUMMARY:ウチダリナ 「Solo Vacation」
+UID:da821582-e2f4-44cd-91ab-988737a4fef6@da82.org
+URL:https://www.tokyoartbeat.com/events/-/Lina-Uchida-Solo-Vacation/049-BB075/2026-12-27
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261228
+DESCRIPTION:会場: JITSUZAISEI\n\nhttps://www.tokyoartbeat.com/events/-/Smiling4rainbow-Want-to-be-a-Machine/jitsuzaisei/2026-12-12
+LOCATION:JITSUZAISEI
+SUMMARY:笑うが虹へ 「WANT TO BE A MACHINE?」
+UID:9b6a33e1-9838-48f5-8e72-4c580255865e@9b6a.org
+URL:https://www.tokyoartbeat.com/events/-/Smiling4rainbow-Want-to-be-a-Machine/jitsuzaisei/2026-12-12
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20280306
+DESCRIPTION:半世紀以上にわたり音楽と視覚芸術の境界を拡張し、現代の創造的実践全般に多大な影響を与えてきたブライアン・イーノ（1948－）。本展は、イーノ本人の全面的な協力のもと、そのキャリアの全貌を検証する、世界初の美術館での本格的な回顧展となります。\n\n会場: 東京都現代美術館\n\nhttps://www.mot-art-museum.jp/exhibitions/ENO/
+LOCATION:東京都江東区三好4-1-1
+SUMMARY:ブライアン・イーノ展（仮称）
+UID:4f5e4d49-bbb0-490f-9081-cf8f43803ccc@4f5e.org
+URL:https://www.mot-art-museum.jp/exhibitions/ENO/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20270201
+DESCRIPTION:会場: ハイパーミュージアム飯能\n\nhttps://www.tokyoartbeat.com/events/-/Emi-Kusano-End-of-Nostalgia/hyper-museum-hanno/2026-11-14
+LOCATION:ハイパーミュージアム飯能
+SUMMARY:草野絵美 「エンド・オブ・ノスタルジア」
+UID:b70c1c8a-6df0-41c5-9fe8-6783ba7dd34d@b70c.org
+URL:https://www.tokyoartbeat.com/events/-/Emi-Kusano-End-of-Nostalgia/hyper-museum-hanno/2026-11-14
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20270118
+DESCRIPTION:会場: 高知県立美術館\n\nhttps://www.tokyoartbeat.com/events/-/Artist-Focus-06-Akiko-Nakayama-Foaming-and-Forming/5-D2-C28-BD/2026-11-07
+LOCATION:高知県立美術館
+SUMMARY:「ARTIST FOCUS #06 中山晃子 泡沫の形」
+UID:b43299dc-8e87-4841-9803-3b75f0dc1613@b432.org
+URL:https://www.tokyoartbeat.com/events/-/Artist-Focus-06-Akiko-Nakayama-Foaming-and-Forming/5-D2-C28-BD/2026-11-07
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270329
+DESCRIPTION:会場: 神戸市立小磯記念美術館\n\nhttps://www.tokyoartbeat.com/events/-/Collection-Exhibition-Light-in-Interiors/kobe-city-koiso-memorial-museum-of-art/2027-01-09
+LOCATION:神戸市立小磯記念美術館
+SUMMARY:「コレクション企画展示『室内の光』」
+UID:dd8c421e-2976-4ffc-b6f0-c2a444dbbcaa@dd8c.org
+URL:https://www.tokyoartbeat.com/events/-/Collection-Exhibition-Light-in-Interiors/kobe-city-koiso-memorial-museum-of-art/2027-01-09
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270323
+DESCRIPTION:会場: 大阪中之島美術館\n\nhttps://www.tokyoartbeat.com/events/-/Creative-Woman-in-Japan-Paving-the-Way-for-100-Years/nakanoshima-museum-of-art-osaka/2027-01-09
+LOCATION:大阪中之島美術館
+SUMMARY:「つくる女性の100年」
+UID:834bb305-2b1b-49f3-951b-b754e691606d@834b.org
+URL:https://www.tokyoartbeat.com/events/-/Creative-Woman-in-Japan-Paving-the-Way-for-100-Years/nakanoshima-museum-of-art-osaka/2027-01-09
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270201
+DESCRIPTION:会場: スパイラル\n\nhttps://www.tokyoartbeat.com/events/-/Cookie-Cosmos-A-Body-of-Records-The-Texture-of-Communication/7-A6-A4-D90/2027-01-07
+LOCATION:スパイラル
+SUMMARY:「クッキー宇宙 – 記録のかたまり、つながりの手触り –」
+UID:df256a74-ab1a-4f24-a04c-8ae4b4961a50@df25.org
+URL:https://www.tokyoartbeat.com/events/-/Cookie-Cosmos-A-Body-of-Records-The-Texture-of-Communication/7-A6-A4-D90/2027-01-07
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20271108
+DESCRIPTION:会場: 弘前れんが倉庫美術館\n\nhttps://www.tokyoartbeat.com/events/-/Takashi-Kuribayashi-Exhibition/B3-D4-A9-E2/2027-06-11
+LOCATION:弘前れんが倉庫美術館
+SUMMARY:栗林隆 展
+UID:6c4b75ce-4664-4d3d-b2f0-359436000070@6c4b.org
+URL:https://www.tokyoartbeat.com/events/-/Takashi-Kuribayashi-Exhibition/B3-D4-A9-E2/2027-06-11
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270315
+DESCRIPTION:会場: 藤沢市アートスペース\n\nhttps://www.tokyoartbeat.com/events/-/Artists-in-FAS-2026/255-D0719/2027-01-09
+LOCATION:藤沢市アートスペース
+SUMMARY:「Artists in FAS 2026」
+UID:54e43abe-166f-4fb1-8fea-b3ad1ef1e829@54e4.org
+URL:https://www.tokyoartbeat.com/events/-/Artists-in-FAS-2026/255-D0719/2027-01-09
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20270308
+DESCRIPTION:会場: 北海道立旭川美術館\n\nhttps://www.tokyoartbeat.com/events/-/Asahikawas-Pottery-Handcrafted-Woodworks-The-Artistry-Shines/77-A587-C3/2026-12-12
+LOCATION:北海道立旭川美術館
+SUMMARY:「旭川のやきもの / 技が光る　木の手しごと」
+UID:34a3cfca-4081-4aad-ae02-bac1ec536693@34a3.org
+URL:https://www.tokyoartbeat.com/events/-/Asahikawas-Pottery-Handcrafted-Woodworks-The-Artistry-Shines/77-A587-C3/2026-12-12
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261229
+DESCRIPTION:会場: NOBI\n\nhttps://www.tokyoartbeat.com/events/-/Rumen-Tripe-Omasum-Abomasum/nobi/2026-11-28
+LOCATION:NOBI
+SUMMARY:「ミノ、ハチノス、センマイ、ギアラ」
+UID:0410848e-7454-409b-99cb-5a3a35a48e35@0410.org
+URL:https://www.tokyoartbeat.com/events/-/Rumen-Tripe-Omasum-Abomasum/nobi/2026-11-28
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20270321
+DESCRIPTION:会場: HOSOO GALLERY\n\nhttps://www.tokyoartbeat.com/events/-/Shinichiro-Yoshida-The-White-of-Consciousness/3-C499056/2026-11-06
+LOCATION:HOSOO GALLERY
+SUMMARY:吉田真一郎 「意識の白」
+UID:83b9fe5d-39f5-40f2-a752-a581b8cbafbf@83b9.org
+URL:https://www.tokyoartbeat.com/events/-/Shinichiro-Yoshida-The-White-of-Consciousness/3-C499056/2026-11-06
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20270328
+DESCRIPTION:東京・六本木の森美術館で、森万里子による大規模個展「森万里子：燦燦」が開催される。会期は10月31日～2027年3月28日。 森は1990年代半ば、SF的なイメージやコンピューター・グラフィックスを取り入れた写真・映像作品で注目を集めた。その後、仏教の死生観や宇宙観、古代文化、科学などへと関心を広げ、テクノロジーを駆使した体験型のインスタレーションを制作。\n\n会場: 森美術館\n\nhttps://bijutsutecho.com/exhibitions/19001
+LOCATION:森美術館
+SUMMARY:森万里子：燦燦
+UID:95597afb-1c25-4d87-b128-5d004a75c5e5@9559.org
+URL:https://bijutsutecho.com/exhibitions/19001
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270308
+DESCRIPTION:会場: 岐阜県美術館\n\nhttps://www.tokyoartbeat.com/events/-/Artist-In-Museum-Ai-M-Vol20-Masashi-Kato/E5094-A72/2027-01-21
+LOCATION:岐阜県美術館
+SUMMARY:「アーティスト・イン・ミュージアム AiM Vol.20 加藤真史」
+UID:abf648fd-e860-4a55-bb41-97d2c9fc0423@abf6.org
+URL:https://www.tokyoartbeat.com/events/-/Artist-In-Museum-Ai-M-Vol20-Masashi-Kato/E5094-A72/2027-01-21
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270209
+DESCRIPTION:会場: 慶應義塾ミュージアム・コモンズ\n\nhttps://www.tokyoartbeat.com/events/-/Where-Sheep-Slumber/A76-D4-BB1/2027-01-09
+LOCATION:慶應義塾ミュージアム・コモンズ
+SUMMARY:「ひつじのまどろむ空き地」
+UID:b9edf3c5-712b-462c-84a2-d05a81895c85@b9ed.org
+URL:https://www.tokyoartbeat.com/events/-/Where-Sheep-Slumber/A76-D4-BB1/2027-01-09
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270830
+DESCRIPTION:会場: SOMPO美術館\n\nhttps://www.tokyoartbeat.com/events/-/Gateway-to-Tech-Art/9-FE5-F8-B4/2027-07-17
+LOCATION:SOMPO美術館
+SUMMARY:　「テクノロジー×アートの扉」
+UID:16a480d4-eae3-4e43-b1a2-cb3602839d14@16a4.org
+URL:https://www.tokyoartbeat.com/events/-/Gateway-to-Tech-Art/9-FE5-F8-B4/2027-07-17
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270228
+DESCRIPTION:会場: NT広島\n\nhttps://wiki.nicotech.jp/nico_tech/?NT%E5%BA%83%E5%B3%B62027
+LOCATION:NT広島
+SUMMARY:NT広島2027
+UID:6ebd4d0b-afab-4497-b1c7-2332163c0e16@6ebd.org
+URL:https://wiki.nicotech.jp/nico_tech/?NT%E5%BA%83%E5%B3%B62027
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20270118
+DESCRIPTION:会場: シビック・クリエイティブ・ベース東京（CCBT）\n\nhttps://www.tokyoartbeat.com/events/-/Daily-Tous-Les-Jours-CCBT-Enchanted-Moments-as-Resistance/civic-creative-base-tokyo-ccbt/2026-11-14
+LOCATION:シビック・クリエイティブ・ベース東京（CCBT）
+SUMMARY:「Daily tous les jours × CCBT Enchanted Moments as Resistance —その上で踊る」
+UID:a24ef6d8-a268-4705-93c1-08053172b341@a24e.org
+URL:https://www.tokyoartbeat.com/events/-/Daily-Tous-Les-Jours-CCBT-Enchanted-Moments-as-Resistance/civic-creative-base-tokyo-ccbt/2026-11-14
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20270201
+DESCRIPTION:会場: 千葉市美術館\n\nhttps://www.tokyoartbeat.com/events/-/Art-Lab-22-Satoru-Tamura-Adding-Up-to-One-Ton/B41-FF3-AF/2026-10-17
+LOCATION:千葉市美術館
+SUMMARY:「つくりかけラボ22 タムラサトル｜1トンになる」
+UID:b146b249-f2b1-4f01-b0d1-340790799ac8@b146.org
+URL:https://www.tokyoartbeat.com/events/-/Art-Lab-22-Satoru-Tamura-Adding-Up-to-One-Ton/B41-FF3-AF/2026-10-17
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+DESCRIPTION:会場: CONTRAST\n\nhttps://www.tokyoartbeat.com/events/-/Atsuya-Tsuchida-The-Banana-of-Wall-Street/contrast/2027-01-16
+LOCATION:CONTRAST
+SUMMARY:土田篤弥 「THE BANANA OF WALL STREET」
+UID:3b8ec5b7-4115-43e9-9514-3ea0482a53ec@3b8e.org
+URL:https://www.tokyoartbeat.com/events/-/Atsuya-Tsuchida-The-Banana-of-Wall-Street/contrast/2027-01-16
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20270111
+DESCRIPTION:会場: 埼玉県立近代美術館\n\nhttps://www.tokyoartbeat.com/events/-/Invisible-Contour/25-A28-FDD/2026-12-23
+LOCATION:埼玉県立近代美術館
+SUMMARY:「アーティスト・イン・レジデンスさいたま 成果発表展 みえない輪郭 ｜ Invisible Contour」
+UID:8cf8b963-2f51-47bc-9d5b-c88acbbe125c@8cf8.org
+URL:https://www.tokyoartbeat.com/events/-/Invisible-Contour/25-A28-FDD/2026-12-23
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20270125
+DESCRIPTION:会場: 調布市文化会館たづくり\n\nhttps://www.tokyoartbeat.com/events/-/Tenjishitsu-Project-Exhibition-Even-when-you-cant-see-it-something-is-always-going-on/5-BF28-E3-D/2026-10-15
+LOCATION:調布市文化会館たづくり
+SUMMARY:「テンジシツプロジェクト展　見えないところでも、いつも何かは起こっている」
+UID:7a8e84eb-6342-4eb9-b5bb-7566d62f9193@7a8e.org
+URL:https://www.tokyoartbeat.com/events/-/Tenjishitsu-Project-Exhibition-Even-when-you-cant-see-it-something-is-always-going-on/5-BF28-E3-D/2026-10-15
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270524
+DESCRIPTION:広島市現代美術館は、タイを拠点に活動するアーティスト、ソム・スパパリンヤの日本初個展「ソム・スパパリンヤ：ノンフィクション」を開催します。 1990年代に初めて映像作品を制作したスパパリンヤは、映像、オブジェ、インスタレーションなど多様なメディアを横断しながら、麺をめぐる食文化、河川や都市景観の変容、発電、禁書、冷戦期のイデオロギーといった主題に関心を寄せてきました。\n\n会場: 広島市現代美術館広島\n\nhttps://artscape.jp/exhibitions/86696/
+LOCATION:広島市現代美術館広島
+SUMMARY:ソム・スパパリンヤ：ノンフィクション
+UID:894162bd-0daf-4799-837c-2ff9b7cb1ea5@8941.org
+URL:https://artscape.jp/exhibitions/86696/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270510
+DESCRIPTION:会場: 水戸芸術館 現代美術ギャラリー\n\nhttps://www.tokyoartbeat.com/events/-/True-Flower-Flower-of-Today/3-CBAD717/2027-02-27
+LOCATION:水戸芸術館 現代美術ギャラリー
+SUMMARY:「まことのはな　いまようのはな―美をめぐる旅　民藝　古道具　現代美術」
+UID:689bc4bb-4f0e-4380-b043-0600095b64c4@689b.org
+URL:https://www.tokyoartbeat.com/events/-/True-Flower-Flower-of-Today/3-CBAD717/2027-02-27
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270323
+DESCRIPTION:国立国際美術館は1977年、万博記念公園（大阪府吹田市）内の旧万国博美術館を譲り受け開館しました。2004年には中之島に新築移転し、2027年に開館50周年を迎えます。この節目を前に、2026年度はコレクション展を２期に分けて、当館の開館年である1977年にいたるまでの美術の動向とその背景を所蔵品によって振り返ります。\n\n会場: 国立国際美術館\n\nhttps://www.nmao.go.jp/events/event/collection20261201/
+LOCATION:大阪府大阪市北区中之島4-2-55
+SUMMARY:開館50周年記念プレ企画 コレクション2：歴史化する現代
+UID:96d2efac-bbdb-46aa-959a-d64089c2381d@96d2.org
+URL:https://www.nmao.go.jp/events/event/collection20261201/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270215
+DESCRIPTION:会場: 大垣市スイトピアセンター\n\nhttps://www.tokyoartbeat.com/events/-/Kosei-Komatsu-Light-and-Shadow-Mobiles-Installation-Overlapping-Becoming-Rain/ogaki-city-suitopia-center/2026-12-19
+LOCATION:大垣市スイトピアセンター
+SUMMARY:小松宏誠 「光と影のモビール 重なって雨になる」
+UID:c05a8043-c46b-414e-aa90-7f3474dda889@c05a.org
+URL:https://www.tokyoartbeat.com/events/-/Kosei-Komatsu-Light-and-Shadow-Mobiles-Installation-Overlapping-Becoming-Rain/ogaki-city-suitopia-center/2026-12-19
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:21000129
+DESCRIPTION:会場: SKAC（SKWAT KAMEARI ART CENTRE）\n\nhttps://www.tokyoartbeat.com/events/-/Me-Space-III/098-E012-E/2026-10-31
+LOCATION:SKAC（SKWAT KAMEARI ART CENTRE）
+SUMMARY:目[mé] 「space III」
+UID:f194a965-ff66-496f-bc60-2185f62cf158@f194.org
+URL:https://www.tokyoartbeat.com/events/-/Me-Space-III/098-E012-E/2026-10-31
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270308
+DESCRIPTION:会場: 別府市美術館\n\nhttps://www.tokyoartbeat.com/events/-/Gensen-Hook/Beppu-City-Art-Museum/2027-01-29
+LOCATION:別府市美術館
+SUMMARY:「GENSEN HOOK」
+UID:a06f49b9-3bca-4ff7-82d5-6e73a1f42f3c@a06f.org
+URL:https://www.tokyoartbeat.com/events/-/Gensen-Hook/Beppu-City-Art-Museum/2027-01-29
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20271126
+DESCRIPTION:会場: ポーラ美術館\n\nhttps://www.tokyoartbeat.com/events/-/Hiraku-Project-Vol18-Shun-Owada/B4-BF1-F55/2027-04-27
+LOCATION:ポーラ美術館
+SUMMARY:「HIRAKU Project Vol.18 大和田俊」
+UID:487f3d12-f8ee-483a-a98a-04968bbab99a@487f.org
+URL:https://www.tokyoartbeat.com/events/-/Hiraku-Project-Vol18-Shun-Owada/B4-BF1-F55/2027-04-27
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270329
+DESCRIPTION:会場: アソビル\n\nhttps://www.tokyoartbeat.com/events/-/World-of-Eric-Carle-Very-Immersive-Experience/8-BC2-FE72/2026-12-25
+LOCATION:アソビル
+SUMMARY:「ワールド・オブ・エリックカール　ベリー・イマーシブ・エクスペリエンス」
+UID:0b64666e-c471-412d-9d5a-ee8b131ade1d@0b64.org
+URL:https://www.tokyoartbeat.com/events/-/World-of-Eric-Carle-Very-Immersive-Experience/8-BC2-FE72/2026-12-25
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20270107
+DESCRIPTION:触察マップのご案内 東京都現代美術館は、戦後美術を中心に約6\,100点の作品を収蔵しています。「MOTコレクション」は、会期ごとにこれらの収蔵作品を多様な切り口で紹介する展覧会です。 今期は、「いつかの光を今みている」と題して、「光」と「時間」に焦点を当て、新収蔵作品を交えて構成します。\n\n会場: 東京都現代美術館\n\nhttps://www.mot-art-museum.jp/exhibitions/mot-collection-260919/
+LOCATION:東京都江東区三好4-1-1
+SUMMARY:いつかの光を今みている
+UID:10351096-7ba4-484b-b2bf-3941cc242cd1@1035.org
+URL:https://www.mot-art-museum.jp/exhibitions/mot-collection-260919/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270118
+DESCRIPTION:会場: 東京藝術大学 横浜校地 元町中華街校舎\n\nhttps://www.tokyoartbeat.com/events/-/Media-Practice-26-27/tokyo-university-of-the-arts-yokohama-campus-motomachi-chukagai-building/2027-01-15
+LOCATION:東京藝術大学 横浜校地 元町中華街校舎
+SUMMARY:「MEDIA PRACTICE 26-27」
+UID:46df0e46-7cb9-4b43-836a-df61f8633a6a@46df.org
+URL:https://www.tokyoartbeat.com/events/-/Media-Practice-26-27/tokyo-university-of-the-arts-yokohama-campus-motomachi-chukagai-building/2027-01-15
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270927
+DESCRIPTION:会場: TOKYO NODE\n\nhttps://www.tokyoartbeat.com/events/-/Mika-Ninagawa-with-Ei-M-Exhibition-The-Desired-World-and-Things-That-Disappear/tokyo-node/2027-04-29
+LOCATION:TOKYO NODE
+SUMMARY:「蜷川実花 with EiM展 望む世界、そして消えるもの Still\, we are longing」
+UID:0575d64b-ea10-4bf4-a6cc-6aba7e7116c1@0575.org
+URL:https://www.tokyoartbeat.com/events/-/Mika-Ninagawa-with-Ei-M-Exhibition-The-Desired-World-and-Things-That-Disappear/tokyo-node/2027-04-29
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261228
+DESCRIPTION:会場: LET'S STAR LOUNGE\n\nhttps://www.tokyoartbeat.com/events/-/Car-Painting-Music-PhotographyLe-Corbusier/Lets-Star-Lounge/2026-11-22
+LOCATION:LET'S STAR LOUNGE
+SUMMARY:「クルマ・絵画・音楽・写真｜ル・コルビュジエ」
+UID:9d750277-f096-4ce8-b79f-230fa0f53c7e@9d75.org
+URL:https://www.tokyoartbeat.com/events/-/Car-Painting-Music-PhotographyLe-Corbusier/Lets-Star-Lounge/2026-11-22
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270201
+DESCRIPTION:会場: 7artscafe\n\nhttps://www.tokyoartbeat.com/events/-/Kohei-Takahashi-7artscafe-subdub/7-Artscafe/2027-01-07
+LOCATION:7artscafe
+SUMMARY:高橋航平 「7artscafe（sub/dub）」
+UID:d8d5f89a-beb3-4955-bcf3-3c8cfe8b0183@d8d5.org
+URL:https://www.tokyoartbeat.com/events/-/Kohei-Takahashi-7artscafe-subdub/7-Artscafe/2027-01-07
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261228
+DESCRIPTION:会場: 仲町の家\n\nhttps://www.tokyoartbeat.com/events/-/Mana-Oishi-Haruto-Kamijo-Ma-What-Lies-Between/nakacho-house/2026-12-12
+LOCATION:仲町の家
+SUMMARY:大石真愛 + 上條晴翔 「間、そこにあるもの」
+UID:4b1104db-f2c4-45c7-b205-bda572fdad12@4b11.org
+URL:https://www.tokyoartbeat.com/events/-/Mana-Oishi-Haruto-Kamijo-Ma-What-Lies-Between/nakacho-house/2026-12-12
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20270110
+DESCRIPTION:会場: AKIINOUE\n\nhttps://www.tokyoartbeat.com/events/-/Matthias-Garcia-Garden-Alchemica/akiinoue/2026-11-21
+LOCATION:AKIINOUE
+SUMMARY:マティアス・ガルシア 「庭アルケミカ」
+UID:e031ba75-1b52-4fb8-ac0b-8a9ca4acfe48@e031.org
+URL:https://www.tokyoartbeat.com/events/-/Matthias-Garcia-Garden-Alchemica/akiinoue/2026-11-21
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270128
+DESCRIPTION:会場: COPYCENTER GALLERY （コピーセンターギャラリー）\n\nhttps://www.tokyoartbeat.com/events/-/Sota-Suzuki-Flimsy-Spot/copycenter-gallery/2027-01-16
+LOCATION:COPYCENTER GALLERY （コピーセンターギャラリー）
+SUMMARY:鈴木創大 「flimsy spot　ペラい場所性について」
+UID:5b409d53-7be7-48d6-afd1-05546d628b95@5b40.org
+URL:https://www.tokyoartbeat.com/events/-/Sota-Suzuki-Flimsy-Spot/copycenter-gallery/2027-01-16
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270206
+DESCRIPTION:会場: NT松戸\n\nhttps://wiki.nicotech.jp/nico_tech/?NT%E6%9D%BE%E6%88%B82027
+LOCATION:NT松戸
+SUMMARY:NT松戸2027
+UID:8feceb1a-7099-4a23-800c-2715d7c99d91@8fec.org
+URL:https://wiki.nicotech.jp/nico_tech/?NT%E6%9D%BE%E6%88%B82027
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270226
+DESCRIPTION:会場: 清須市はるひ美術館\n\nhttps://www.tokyoartbeat.com/events/-/Nobuyuki-Takahashi-Exhibition/kiyosu-city-haruhi-museum-of-art/2027-01-08
+LOCATION:清須市はるひ美術館
+SUMMARY:髙橋伸行 「つむじとへそのお　隔離の海を突き抜けて」
+UID:9c658aa7-c3f5-43b0-804d-b88de236c019@9c65.org
+URL:https://www.tokyoartbeat.com/events/-/Nobuyuki-Takahashi-Exhibition/kiyosu-city-haruhi-museum-of-art/2027-01-08
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270405
+DESCRIPTION:会場: 東京国立博物館\n\nhttps://www.tokyoartbeat.com/events/-/Neverending-Journeys-FINAL-FANTASY-40th-Anniversary-Exhibition/1-DC8-EF86/2027-01-08
+LOCATION:東京国立博物館
+SUMMARY:「終わりなきファンタジーの世界」
+UID:2b5d5512-deb9-42ae-8984-44050a0f93a5@2b5d.org
+URL:https://www.tokyoartbeat.com/events/-/Neverending-Journeys-FINAL-FANTASY-40th-Anniversary-Exhibition/1-DC8-EF86/2027-01-08
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20270112
+DESCRIPTION:会場: 青山｜目黒\n\nhttps://www.tokyoartbeat.com/events/-/Osamu-Matsuda-Surabaya-Kawasaki/51-F0-DCEE/2026-12-12
+LOCATION:青山｜目黒
+SUMMARY:松田修 「泗水｜川崎」
+UID:808587ca-0226-4a54-b930-e5de0b986875@8085.org
+URL:https://www.tokyoartbeat.com/events/-/Osamu-Matsuda-Surabaya-Kawasaki/51-F0-DCEE/2026-12-12
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261230
+DESCRIPTION:会場: lulu HOSTEL & SPACE\n\nhttps://www.tokyoartbeat.com/events/-/Yuchi-Hsiao-Landscape-of-Duvet-Mountain/lulu-hostel-and-space/2026-12-06
+LOCATION:lulu HOSTEL & SPACE
+SUMMARY:蕭禹琦 「Landscape of Duvet Mountain」
+UID:b0c6ea45-23d5-46bb-8e52-9be4ea11d162@b0c6.org
+URL:https://www.tokyoartbeat.com/events/-/Yuchi-Hsiao-Landscape-of-Duvet-Mountain/lulu-hostel-and-space/2026-12-06
 END:VEVENT
 END:VCALENDAR
