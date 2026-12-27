@@ -15,6 +15,7 @@
 
 ## 開発プラン
 
-- [ ] `deploy.yml`: `runs-on` を `ubuntu-24.04` に固定する
-- [ ] Playwright 更新と 26.04 への移行をバックログに記録する
-- [ ] lint・テスト・`uv run python -m scripts.main` で動作確認 (Ubuntu 24.04)
+- [x] `deploy.yml`: `runs-on` を `ubuntu-24.04` に固定する
+- [x] Playwright 更新と 26.04 への移行をバックログに記録する
+- [x] lint・テスト (Ubuntu 24.04)
+- [ ] 実サイトからの収集と公開の確認: 作業環境から展覧会サイトと Playwright の配布元に接続できず未確認。マージ後の Deploy で確認する
