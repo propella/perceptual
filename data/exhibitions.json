@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T11:22:14.014603+00:00",
+  "lastUpdated": "2026-12-27T11:23:21.589952+00:00",
   "exhibitions": [
     {
       "id": "ac127980653ec7a2",
@@ -3818,40 +3818,6 @@
         "インタラクティブ",
         "インスタレーション",
         "テクノロジー",
-        "光"
-      ]
-    },
-    {
-      "id": "04928d1962ec0a32",
-      "title": "ブライアン・イーノ展（仮称）",
-      "description": "半世紀以上にわたり音楽と視覚芸術の境界を拡張し、現代の創造的実践全般に多大な影響を与えてきたブライアン・イーノ（1948－）。本展は、イーノ本人の全面的な協力のもと、そのキャリアの全貌を検証する、世界初の美術館での本格的な回顧展となります。",
-      "venue": "東京都現代美術館",
-      "address": "東京都江東区三好4-1-1",
-      "startDate": "2027-11-03",
-      "endDate": "2028-03-05",
-      "imageUrl": "https://www.mot-art-museum.jp/_assets/images/no_image_json@2x.png",
-      "sourceUrl": "https://www.mot-art-museum.jp/exhibitions/ENO/",
-      "source": "mot",
-      "tags": [],
-      "matchedKeywords": [
-        "音",
-        "光",
-        "空間"
-      ]
-    },
-    {
-      "id": "d9844edb87fb67c4",
-      "title": "いつかの光を今みている",
-      "description": "触察マップのご案内 東京都現代美術館は、戦後美術を中心に約6,100点の作品を収蔵しています。「MOTコレクション」は、会期ごとにこれらの収蔵作品を多様な切り口で紹介する展覧会です。 今期は、「いつかの光を今みている」と題して、「光」と「時間」に焦点を当て、新収蔵作品を交えて構成します。",
-      "venue": "東京都現代美術館",
-      "address": "東京都江東区三好4-1-1",
-      "startDate": "2026-09-19",
-      "endDate": "2027-01-06",
-      "imageUrl": "https://www.mot-art-museum.jp/exhibitions/assets_c/2026/08/3987921524f4dfa53080e0ceb26b535969b0dcb8-thumb-668xauto-26721.jpg",
-      "sourceUrl": "https://www.mot-art-museum.jp/exhibitions/mot-collection-260919/",
-      "source": "mot",
-      "tags": [],
-      "matchedKeywords": [
         "光"
       ]
     },
