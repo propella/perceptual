@@ -5,19 +5,31 @@ from scripts.scrapers.nmao import NMAOScraper
 SAMPLE_HTML = """
 <html>
 <body>
-<div class="exhibition-card">
-  <a href="https://www.nmao.go.jp/events/event/20260314_nakanishi/">
-    <img src="https://www.nmao.go.jp/wp-content/uploads/2025/10/nakanishi-poster.jpg">
-  </a>
-  <h2>中西夏之 緩やかにみつめるためにいつまでも佇む、装置</h2>
-  <p>2026年3月14日（土）– 2026年6月14日（日）</p>
+<div class="ex_poster column3">
+  <div class="imgs">
+    <a href="https://www.nmao.go.jp/events/event/20260314_nakanishi/">
+      <img src="https://www.nmao.go.jp/wp-content/uploads/2025/10/nakanishi-poster.jpg">
+    </a>
+  </div>
+  <div class="txts">
+    <div class="meta"><div class="status on">開催中</div></div>
+    <h2><a href="https://www.nmao.go.jp/events/event/20260314_nakanishi/">
+      中西夏之 緩やかにみつめるためにいつまでも佇む、装置</a></h2>
+    <p>2026年3月14日（土）– 2026年6月14日（日）</p>
+  </div>
 </div>
-<div class="exhibition-card">
-  <a href="https://www.nmao.go.jp/events/event/collection20260314/">
-    <img src="https://www.nmao.go.jp/wp-content/uploads/2025/12/collection-poster.jpg">
-  </a>
-  <h2>コレクション３</h2>
-  <p>2026年3月14日（土）– 2026年6月14日（日）</p>
+<div class="ex_poster column3">
+  <div class="imgs">
+    <a href="https://www.nmao.go.jp/events/event/collection20260314/">
+      <img src="https://www.nmao.go.jp/wp-content/uploads/2025/12/collection-poster.jpg">
+    </a>
+  </div>
+  <div class="txts">
+    <div class="meta"><div class="status on">開催中</div></div>
+    <h2><a href="https://www.nmao.go.jp/events/event/collection20260314/">
+      コレクション３</a></h2>
+    <p>2026年3月14日（土）– 2026年6月14日（日）</p>
+  </div>
 </div>
 <a href="https://www.nmao.go.jp/about/">
   <p>無関係なリンク</p>
@@ -101,12 +113,3 @@ class TestNMAOScraper:
         scraper = NMAOScraper()
         exhibitions = scraper.scrape()
         assert all(e.source == "nmao" for e in exhibitions)
-
-    def test_parse_dates(self):
-        scraper = NMAOScraper()
-        start, end = scraper._parse_dates("2026年3月14日（土）– 2026年6月14日（日）")
-        assert start.year == 2026
-        assert start.month == 3
-        assert start.day == 14
-        assert end.month == 6
-        assert end.day == 14

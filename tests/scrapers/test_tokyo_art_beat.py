@@ -143,19 +143,23 @@ class TestTokyoArtBeatScraper:
         <script id="__NEXT_DATA__" type="application/json">
         {"props":{"pageProps":{"fallback":{"events":{"data":[
             {
-              "slug": "kinetic-art-2026",
+              "slug": "Kinetic-Art/ABC123/2026-03-01",
               "eventName": "キネティックアート展",
-              "startDate": "2026-03-01",
-              "endDate": "2026-05-31",
-              "spaceName": "東京都美術館",
+              "scheduleStartsOn": "2026-03-01",
+              "scheduleEndsOn": "2026-05-31",
+              "venue": {"fields": {"fullName": "東京都美術館"}},
+              "categories": [
+                {"fields": {"name": "彫刻・立体"}},
+                {"fields": {"name": "メディアアート"}}
+              ],
               "imageposter": {"fields": {"file": {"url": "//images.ctfassets.net/poster.jpg"}}}
             },
             {
-              "slug": "sound-installation",
+              "slug": "Sound-Installation/DEF456/2026-04-01",
               "eventName": "サウンドインスタレーション",
-              "startDate": "2026-04-01",
-              "endDate": "2026-06-30",
-              "spaceName": "ICC"
+              "scheduleStartsOn": "2026-04-01",
+              "scheduleEndsOn": "2026-06-30",
+              "venue": {"fields": {"fullName": "ICC"}}
             }
         ]}}}}}
         </script>
@@ -177,10 +181,14 @@ class TestTokyoArtBeatScraper:
         assert exhibitions[0].venue == "東京都美術館"
         assert exhibitions[0].start_date.month == 3
         assert exhibitions[0].end_date.month == 5
-        assert exhibitions[0].source_url == "https://www.tokyoartbeat.com/events/kinetic-art-2026"
+        assert exhibitions[0].source_url == (
+            "https://www.tokyoartbeat.com/events/-/Kinetic-Art/ABC123/2026-03-01"
+        )
+        assert exhibitions[0].tags == ["彫刻・立体", "メディアアート"]
         assert exhibitions[0].image_url == "https://images.ctfassets.net/poster.jpg"
         assert exhibitions[1].title == "サウンドインスタレーション"
         assert exhibitions[1].venue == "ICC"
+        assert exhibitions[1].tags is None
 
     def test_parse_dates(self):
         scraper = TokyoArtBeatScraper()

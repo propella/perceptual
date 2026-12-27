@@ -1,87 +1,67 @@
-from unittest.mock import patch
+from datetime import date, timedelta
 
-from bs4 import BeautifulSoup
+import responses
 
 from scripts.scrapers.mot import MOTScraper
 
-SAMPLE_HTML = """
-<html>
-<body>
-<a href="/exhibitions/test-exhibition/">
-    <article class="l-exhibitions-article">
-        <img src="/images/exhibition1.jpg">
-        <h2>現代美術の新展開</h2>
-        <span>2025.12.3 - 2026.3.29</span>
-        <p class="p-exhibitions-label">開催中</p>
-    </article>
-</a>
-<a href="/exhibitions/another-show/">
-    <article class="l-exhibitions-article">
-        <h2>インスタレーション展</h2>
-        <span>2026年4月1日 - 2026年6月30日</span>
-    </article>
-</a>
-<a href="/exhibitions/">
-    <span>All Exhibitions</span>
-</a>
-</body>
-</html>
-"""
+TODAY = date.today()
 
 
-def _mock_fetch_js(self, url):
-    return BeautifulSoup(SAMPLE_HTML, "lxml")
+def make_item(slug: str, start: date, end: date, **overrides) -> dict:
+    return {
+        "start": start.strftime("%Y%m%d"),
+        "end": end.strftime("%Y%m%d"),
+        "title": "現代美術の新展開",
+        "subTitle": "",
+        "permalink": f"/exhibitions/{slug}/",
+        "imagePc": f"/exhibitions/images/{slug}.jpg",
+        "type": "exhibitions",
+        **overrides,
+    }
+
+
+def scrape(items: list[dict]):
+    with responses.RequestsMock() as mock:
+        mock.add(responses.GET, MOTScraper.events_url, json=items)
+        return MOTScraper().scrape()
 
 
 class TestMOTScraper:
-    def test_scrape_returns_exhibitions(self):
-        with patch.object(MOTScraper, "fetch_js", _mock_fetch_js):
-            scraper = MOTScraper()
-            exhibitions = scraper.scrape()
+    def test_scrape_parses_exhibition(self):
+        start, end = TODAY - timedelta(days=10), TODAY + timedelta(days=10)
+        [exhibition] = scrape([make_item("open", start, end)])
 
-        assert len(exhibitions) == 2
-        assert exhibitions[0].title == "現代美術の新展開"
-        assert exhibitions[0].source == "mot"
+        assert exhibition.title == "現代美術の新展開"
+        assert exhibition.source == "mot"
+        assert exhibition.venue == "東京都現代美術館"
+        assert (exhibition.start_date, exhibition.end_date) == (start, end)
+        assert exhibition.source_url == "https://www.mot-art-museum.jp/exhibitions/open/"
+        assert exhibition.image_url == (
+            "https://www.mot-art-museum.jp/exhibitions/images/open.jpg"
+        )
 
-    def test_scrape_sets_venue(self):
-        with patch.object(MOTScraper, "fetch_js", _mock_fetch_js):
-            scraper = MOTScraper()
-            exhibitions = scraper.scrape()
+    def test_scrape_keeps_current_and_upcoming_only(self):
+        day = timedelta(days=1)
+        exhibitions = scrape(
+            [
+                make_item("past", TODAY - 30 * day, TODAY - day),
+                make_item("last-day", TODAY - 30 * day, TODAY),
+                make_item("upcoming", TODAY + day, TODAY + 30 * day),
+            ]
+        )
+        assert [e.source_url.split("/")[-2] for e in exhibitions] == ["last-day", "upcoming"]
 
-        assert exhibitions[0].venue == "東京都現代美術館"
+    def test_scrape_strips_html_from_title(self):
+        [exhibition] = scrape(
+            [make_item("open", TODAY, TODAY, title="アニュアル<br>島", subTitle="特集 &amp; 展示")]
+        )
+        assert exhibition.title == "アニュアル 島 特集 & 展示"
 
-    def test_scrape_extracts_dates(self):
-        with patch.object(MOTScraper, "fetch_js", _mock_fetch_js):
-            scraper = MOTScraper()
-            exhibitions = scraper.scrape()
-
-        assert exhibitions[0].start_date.year == 2025
-        assert exhibitions[0].start_date.month == 12
-        assert exhibitions[0].end_date.year == 2026
-        assert exhibitions[0].end_date.month == 3
-
-    def test_scrape_builds_full_urls(self):
-        with patch.object(MOTScraper, "fetch_js", _mock_fetch_js):
-            scraper = MOTScraper()
-            exhibitions = scraper.scrape()
-
-        assert exhibitions[0].source_url == "https://www.mot-art-museum.jp/exhibitions/test-exhibition/"
-        assert exhibitions[0].image_url == "https://www.mot-art-museum.jp/images/exhibition1.jpg"
-
-    def test_parse_dates_dot_format(self):
-        scraper = MOTScraper()
-        start, end = scraper._parse_dates("2025.12.3 - 2026.3.29")
-        assert start.year == 2025
-        assert start.month == 12
-        assert start.day == 3
-        assert end.year == 2026
-        assert end.month == 3
-        assert end.day == 29
-
-    def test_parse_dates_japanese_format(self):
-        scraper = MOTScraper()
-        start, end = scraper._parse_dates("2025年12月3日 - 2026年3月29日")
-        assert start.year == 2025
-        assert start.month == 12
-        assert end.year == 2026
-        assert end.month == 3
+    def test_scrape_skips_broken_items(self):
+        exhibitions = scrape(
+            [
+                make_item("broken", TODAY, TODAY, start=""),
+                make_item("ok", TODAY, TODAY),
+            ]
+        )
+        assert len(exhibitions) == 1

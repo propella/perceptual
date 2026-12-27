@@ -1,7 +1,6 @@
 import re
-from datetime import datetime
 
-from scripts.scrapers.base import BaseScraper, Exhibition
+from scripts.scrapers.base import BaseScraper, Exhibition, parse_japanese_date_range
 
 
 class ICCScraper(BaseScraper):
@@ -123,26 +122,8 @@ class ICCScraper(BaseScraper):
         return title if len(title) > 2 else None
 
     def _parse_dates(self, text: str) -> tuple:
-        """Parse Japanese date format like '2025年12月13日（土）—2026年3月8日（日）'."""
-        pattern = (
-            r"(\d{4})年(\d{1,2})月(\d{1,2})日.*?"
-            r"(\d{4})年(\d{1,2})月(\d{1,2})日"
-        )
-        match = re.search(pattern, text)
-        if match:
-            start_date = datetime(
-                int(match.group(1)),
-                int(match.group(2)),
-                int(match.group(3)),
-            ).date()
-            end_date = datetime(
-                int(match.group(4)),
-                int(match.group(5)),
-                int(match.group(6)),
-            ).date()
-            return start_date, end_date
-
-        return None, None
+        """Parse a range such as '2025年12月13日（土）—2026年3月8日（日）'."""
+        return parse_japanese_date_range(text)
 
     def _fetch_detail_image(self, url: str) -> str | None:
         """Fetch exhibition detail page and extract first exhibition image."""

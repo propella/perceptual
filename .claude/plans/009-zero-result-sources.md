@@ -7,9 +7,20 @@
 
 ## 開発プラン
 
-- [ ] `main`: 0 件とエラーの情報源を警告し、GitHub Actions では実行結果の画面にも表示する
-- [ ] `tokyo_art_beat` の原因調査と修正
-- [ ] `icc` の原因調査と修正
-- [ ] `mot` の原因調査と修正
-- [ ] `nmao` の原因調査と修正
-- [ ] lint・テスト・`uv run python -m scripts.main` で動作確認
+- [x] `main`: 0 件とエラーの情報源を警告し、GitHub Actions では実行結果の画面にも表示する
+- [x] `tokyo_art_beat` の原因調査と修正
+- [x] `icc` の原因調査と修正
+- [x] `mot` の原因調査と修正
+- [x] `nmao` の原因調査と修正
+- [x] lint・テスト・`uv run python -m scripts.main` で動作確認
+
+## 調査結果 (2026-12-27 に実際のページで確認)
+
+4 つともサイトには展示があり、取得側の不具合だった。
+
+| 情報源 | 原因 | 修正 |
+|---|---|---|
+| `tokyo_art_beat` | `__NEXT_DATA__` の日付・会場の項目名が違っていた (`scheduleStartsOn` / `scheduleEndsOn` / `venue`) | 実際の項目名で読む。URL に `/events/-/` を付ける。分類を `tags` に入れる |
+| `icc` | 同じ年に終わる展示は終了日の年が省略される (`2026年6月20日（土）—11月8日（日）`) | 年の省略に対応 |
+| `mot` | 同上 | ページの元データの JSON を直接読む (Playwright 不要) |
+| `nmao` | HTML の構造が変わり、題名と日付がリンクの隣になくなった | 展示ごとのカードから読む |
