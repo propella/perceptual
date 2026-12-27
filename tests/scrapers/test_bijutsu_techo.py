@@ -1,3 +1,7 @@
+import time
+from datetime import date
+
+import pytest
 import responses
 
 from scripts.scrapers.bijutsu_techo import BijutsuTechoScraper
@@ -123,3 +127,21 @@ class TestBijutsuTechoScraper:
         assert len(exhibitions) == 2
         urls = [e.source_url for e in exhibitions]
         assert len(urls) == len(set(urls))
+
+    @pytest.mark.parametrize("timezone", ["UTC", "Asia/Tokyo"])
+    def test_nuxt_dates_do_not_depend_on_the_time_zone(self, timezone, monkeypatch):
+        """GitHub Actions runs in UTC, where midnight in Japan is the day before."""
+        item = {
+            "id": 19327,
+            "title": "マティス　黒と白の詩学",
+            "museumName": "国立西洋美術館",
+            "periods": [{"startDate": 1805468400, "endDate": 1815922800}],
+        }
+        with monkeypatch.context() as m:
+            m.setenv("TZ", timezone)
+            time.tzset()
+            exhibition = BijutsuTechoScraper()._parse_nuxt_item(item)
+        time.tzset()
+
+        assert exhibition.start_date == date(2027, 3, 20)
+        assert exhibition.end_date == date(2027, 7, 19)

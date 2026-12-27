@@ -3,9 +3,12 @@ from abc import ABC, abstractmethod
 from dataclasses import dataclass
 from datetime import date
 from typing import Optional
+from zoneinfo import ZoneInfo
 
 import requests
 from bs4 import BeautifulSoup
+
+JST = ZoneInfo("Asia/Tokyo")
 
 
 @dataclass
