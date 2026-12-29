@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T19:35:37.497520+00:00",
+  "lastUpdated": "2026-12-29T16:54:27.696696+00:00",
   "exhibitions": [
     {
       "id": "ac127980653ec7a2",
@@ -1744,26 +1744,6 @@
         "パフォーマンス",
         "パーティー",
         "トーク"
-      ],
-      "matchedKeywords": [
-        "インスタレーション"
-      ]
-    },
-    {
-      "id": "dbe9ad2c97539b13",
-      "title": "蕭禹琦 「Landscape of Duvet Mountain」",
-      "description": null,
-      "venue": "lulu HOSTEL & SPACE",
-      "address": null,
-      "startDate": "2026-12-06",
-      "endDate": "2026-12-29",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/a828043b/8d828c6a-0644-4b09-8d1a-fafa2709912a.jpg",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Yuchi-Hsiao-Landscape-of-Duvet-Mountain/lulu-hostel-and-space/2026-12-06",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "映像・映画",
-        "インスタレーション",
-        "パーティー"
       ],
       "matchedKeywords": [
         "インスタレーション"
@@ -3866,6 +3846,28 @@
       ],
       "matchedKeywords": [
         "光",
+        "インスタレーション"
+      ]
+    },
+    {
+      "id": "205f5a7a8f92978d",
+      "title": "「今日から明日へ 作品を継承すること」",
+      "description": null,
+      "venue": "金沢21世紀美術館",
+      "address": null,
+      "startDate": "2026-10-31",
+      "endDate": "2027-04-18",
+      "imageUrl": null,
+      "sourceUrl": "https://www.tokyoartbeat.com/events/-/From-Today-to-Tomorrow-On-the-Stewardship-of-a-Work/B515249-D/2026-10-31",
+      "source": "tokyo_art_beat",
+      "tags": [
+        "インスタレーション",
+        "メディアアート",
+        "彫刻・立体",
+        "音楽"
+      ],
+      "matchedKeywords": [
+        "メディアアート",
         "インスタレーション"
       ]
     },
