@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T16:54:27.696696+00:00",
+  "lastUpdated": "2026-12-30T18:28:13.450898+00:00",
   "exhibitions": [
     {
       "id": "ac127980653ec7a2",
@@ -3868,6 +3868,49 @@
       ],
       "matchedKeywords": [
         "メディアアート",
+        "インスタレーション"
+      ]
+    },
+    {
+      "id": "77be8200e50bc0b3",
+      "title": "アン・ヴェロニカ・ヤンセン 「東京、銀座5丁目4-1」",
+      "description": null,
+      "venue": "銀座メゾンエルメス",
+      "address": null,
+      "startDate": "2026-09-11",
+      "endDate": "2027-01-11",
+      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-09/9246e056/MAIN .jpg",
+      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Ann-Veronica-Janssens-5-Chome-4-1-Ginza-Tokyo/52276-C8-D/2026-09-11",
+      "source": "tokyo_art_beat",
+      "tags": [
+        "インスタレーション",
+        "映像・映画"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
+      ]
+    },
+    {
+      "id": "735ad26761d0e2d0",
+      "title": "「MOT コレクション いつかの光を今みている」",
+      "description": null,
+      "venue": "東京都現代美術館",
+      "address": null,
+      "startDate": "2026-09-19",
+      "endDate": "2027-01-06",
+      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/transferred/images.ctfassets.net/j05yk38inose/2Vyfr7E3GP2cM9WRIsfo5B/7de4c77ba1d316ab56df0f7b549ae4a4/unnamed__4_.jpg",
+      "sourceUrl": "https://www.tokyoartbeat.com/events/-/MOT-Collection-Past-Light-Present-Sight/4-A4-AABB-8/2026-09-19",
+      "source": "tokyo_art_beat",
+      "tags": [
+        "インスタレーション",
+        "彫刻・立体",
+        "絵画・平面",
+        "映像・映画",
+        "ドローイング",
+        "版画"
+      ],
+      "matchedKeywords": [
+        "光",
         "インスタレーション"
       ]
     },
