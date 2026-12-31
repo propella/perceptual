@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T18:28:13.450898+00:00",
+  "lastUpdated": "2026-12-31T16:54:04.428785+00:00",
   "exhibitions": [
     {
       "id": "ac127980653ec7a2",
@@ -1562,25 +1562,6 @@
       "matchedKeywords": [
         "メディアアート",
         "インスタレーション"
-      ]
-    },
-    {
-      "id": "8c4a6cbfa213b02c",
-      "title": "柄澤知良 + 山本梨々香 「空谷の跫音」",
-      "description": null,
-      "venue": "PARALLEL CROSS GALLERY",
-      "address": null,
-      "startDate": "2026-12-30",
-      "endDate": "2026-12-31",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/789e9a52/f3c48f8e-c3ee-4924-b9df-30314be6fe92.jpg",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Kazuyoshi-Karasawa-Ririka-Yamamoto-Footsteps-in-an-Empty-Valley/parallel-cross-gallery/2026-12-30",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "絵画・平面",
-        "ファッション・テキスタイル"
-      ],
-      "matchedKeywords": [
-        "音"
       ]
     },
     {
@@ -3747,26 +3728,6 @@
       ]
     },
     {
-      "id": "9ff8a00e643d41f7",
-      "title": "田口一枝 「ひかりの音 — Where Light Resounds」",
-      "description": null,
-      "venue": "mh PROJECT ノコギリニ",
-      "address": null,
-      "startDate": "2026-09-26",
-      "endDate": "2026-12-31",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-09/6b5b26c2/unnamed.jpg",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Kazue-Taguchi-Where-Light-Resounds/mh-projectnokogirini/2026-09-26",
-      "source": "tokyo_art_beat",
-      "tags": [
-        "インスタレーション",
-        "トーク"
-      ],
-      "matchedKeywords": [
-        "音",
-        "インスタレーション"
-      ]
-    },
-    {
       "id": "f726516d2edccd9d",
       "title": "「2026年コレクション展Ⅱ　小企画　美術の中のかたち―手で見る造形 青木野枝 動体」",
       "description": null,
@@ -3911,6 +3872,24 @@
       ],
       "matchedKeywords": [
         "光",
+        "インスタレーション"
+      ]
+    },
+    {
+      "id": "025cfcbdc1c93d6e",
+      "title": "チェ・ソンイム 「Beautiful Noises of People」",
+      "description": null,
+      "venue": "SUCHSIZE（サッチサイズ）",
+      "address": null,
+      "startDate": "2027-01-08",
+      "endDate": "2027-03-06",
+      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/1aefa401/50085096-9971-4225-b202-adf0c8d93163.png",
+      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Sungim-Choi-Beautiful-Noises-of-People/suchsize/2027-01-08",
+      "source": "tokyo_art_beat",
+      "tags": [
+        "インスタレーション"
+      ],
+      "matchedKeywords": [
         "インスタレーション"
       ]
     },
