@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T16:54:04.428785+00:00",
+  "lastUpdated": "2027-01-01T17:03:29.354352+00:00",
   "exhibitions": [
     {
       "id": "ac127980653ec7a2",
@@ -1215,24 +1215,6 @@
       "source": "tokyo_art_beat",
       "tags": [
         "映像・映画",
-        "インスタレーション"
-      ],
-      "matchedKeywords": [
-        "インスタレーション"
-      ]
-    },
-    {
-      "id": "a8843ffdf19d64ae",
-      "title": "ホイットニー・E・ジョージ 「AFTER DARK: KYOTO」",
-      "description": null,
-      "venue": "KAGANHOTEL",
-      "address": null,
-      "startDate": "2026-12-28",
-      "endDate": "2027-01-01",
-      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/2178ac17/0f88b5a7-633c-46ec-88a4-6c19ae299457.jpg",
-      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Whitney-E-George-After-Dark-Kyoto/D8-C017-B5/2026-12-28",
-      "source": "tokyo_art_beat",
-      "tags": [
         "インスタレーション"
       ],
       "matchedKeywords": [
@@ -3885,6 +3867,24 @@
       "endDate": "2027-03-06",
       "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/1aefa401/50085096-9971-4225-b202-adf0c8d93163.png",
       "sourceUrl": "https://www.tokyoartbeat.com/events/-/Sungim-Choi-Beautiful-Noises-of-People/suchsize/2027-01-08",
+      "source": "tokyo_art_beat",
+      "tags": [
+        "インスタレーション"
+      ],
+      "matchedKeywords": [
+        "インスタレーション"
+      ]
+    },
+    {
+      "id": "70ac5a930bce5e98",
+      "title": "梅田哲也 「入り口／Still Open」",
+      "description": null,
+      "venue": "熊本市現代美術館",
+      "address": null,
+      "startDate": "2027-01-04",
+      "endDate": "2027-03-26",
+      "imageUrl": "https://cdn.prod.tabdev.net/asset_files/uploaded/2027-01/51b76c8f/cebb4465-06c1-4479-b538-4af6944d0279.webp",
+      "sourceUrl": "https://www.tokyoartbeat.com/events/-/Tetsuya-Umeda-Still-Open/30-F1158-F/2027-01-04",
       "source": "tokyo_art_beat",
       "tags": [
         "インスタレーション"
